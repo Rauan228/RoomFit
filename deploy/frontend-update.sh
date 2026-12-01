@@ -32,7 +32,7 @@ if [[ -e /opt/roomfit/web-current ]]; then
     [[ $previous == /opt/roomfit/web-releases/* ]] || exit 1
     for app in landing platform; do
         if [[ -d $previous/$app/dist/assets ]]; then
-            cp -a --update=none "$previous/$app/dist/assets/." "$release/$app/dist/assets/"
+            cp -an "$previous/$app/dist/assets/." "$release/$app/dist/assets/"
         fi
     done
 fi
