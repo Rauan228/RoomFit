@@ -175,13 +175,16 @@ function Hero() {
   }, []);
   useEffect(() => {
     if (!scene) return;
-    let raf = 0;
-    const tick = () => {
-      bar.current?.style.setProperty("--p", scene.progress.toFixed(3));
-      raf = requestAnimationFrame(tick);
+    // runs only while the scene itself is rendering — no idle frame loop
+    let last = -1;
+    const off = scene.stage.onFrame(() => {
+      const p = Math.round(scene.progress * 200) / 200;
+      if (p !== last) bar.current?.style.setProperty("--p", String((last = p)));
+      return false;
+    });
+    return () => {
+      off();
     };
-    raf = requestAnimationFrame(tick);
-    return () => cancelAnimationFrame(raf);
   }, [scene]);
   const drive = useMemo(() => ({ kind: "intro-scroll" as const, introTo: 0.52, scrollRef: pin, seconds: 3.8 }), []);
   return (
@@ -194,6 +197,7 @@ function Hero() {
           from={{ polar: 30, azimuth: 14, zoom: tier === "compact" ? 0.66 : 0.8 }}
           to={{ polar: 55, azimuth: 38, zoom: tier === "compact" ? 0.68 : 0.8 }}
           fixedView
+          priority
           shiftX={tier === "stacked" ? 0 : tier === "compact" ? 0.27 : 0.21}
           shiftY={tier === "stacked" ? 0.17 : 0}
           label="Чертёж гостиной превращается в 3D-комнату с мебелью"
@@ -420,9 +424,10 @@ const HOW_STEPS = [
 function How() {
   const pin = useRef<HTMLElement>(null);
   const [step, setStep] = useState(0);
-  const [f, setF] = useState(0);
+  const steps = useRef<HTMLOListElement>(null);
   useScrollFraction(pin, (v) => {
-    setF(v);
+    // the progress line is a CSS variable; React only re-renders when the step changes
+    steps.current?.style.setProperty("--f", v.toFixed(3));
     setStep(v < 0.2 ? 0 : v < 0.45 ? 1 : v < 0.8 ? 2 : 3);
   });
   const plan = useMemo(() => planFromTemplate(ROOMS.bedroom), []);
@@ -435,7 +440,7 @@ function How() {
             <Heading title="Как это" accent="работает">
               От плана в реальных размерах до готового 3D — в четыре шага.
             </Heading>
-            <ol className="lp-steps" style={{ ["--f" as string]: f }}>
+            <ol className="lp-steps" ref={steps}>
               {HOW_STEPS.map(([title, text], i) => (
                 <li key={title} className={i === step ? "active" : i < step ? "done" : ""}>
                   <span className="num">{i + 1}</span>
@@ -616,13 +621,16 @@ const PHOTO_STEPS = [
 function Photo() {
   const pin = useRef<HTMLElement>(null);
   const sceneRef = useRef<PhotoScene | null>(null);
-  const [f, setF] = useState(0);
+  const [step, setStep] = useState(0);
+  const ring = useRef<HTMLDivElement>(null);
+  const pctText = useRef<HTMLElement>(null);
   useScrollFraction(pin, (v) => {
-    setF(v);
     sceneRef.current?.setProgress(v);
+    setStep(v < 0.2 ? 0 : v < 0.4 ? 1 : v < 0.72 ? 2 : 3);
+    const pct = Math.round(Math.min(1, Math.max(0, (v - 0.38) / 0.3)) * 100);
+    ring.current?.style.setProperty("--pct", String(pct));
+    if (pctText.current) pctText.current.textContent = `${pct}%`;
   });
-  const step = f < 0.2 ? 0 : f < 0.4 ? 1 : f < 0.72 ? 2 : 3;
-  const pct = Math.round(Math.min(1, Math.max(0, (f - 0.38) / 0.3)) * 100);
   return (
     <section id="photo" ref={pin} className="lp-photo section-dark">
       <div className="lp-photo-sticky">
@@ -674,8 +682,8 @@ function Photo() {
                 Высота <i>78 см</i>
               </span>
             </div>
-            <div className={`photo-ring ${step === 2 ? "on" : ""}`} style={{ ["--pct" as string]: pct }}>
-              <b>{pct}%</b>
+            <div className={`photo-ring ${step === 2 ? "on" : ""}`} ref={ring}>
+              <b ref={pctText}>0%</b>
               <small>Создаём модель…</small>
             </div>
             <span className={`photo-done ${step === 3 ? "on" : ""}`}>

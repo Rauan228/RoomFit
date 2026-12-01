@@ -38,6 +38,7 @@ export default function BlueprintCanvas({
   revealSpan,
   drawSpeed,
   fixedView,
+  priority,
 }: {
   plan: PlanRoom;
   drive: Drive;
@@ -53,6 +54,8 @@ export default function BlueprintCanvas({
   revealSpan?: [number, number];
   drawSpeed?: number;
   fixedView?: boolean;
+  /** build at once (the hero); others are pre-built in idle time on touch devices */
+  priority?: boolean;
 }) {
   const host = useRef<HTMLDivElement>(null);
   const canvas = useRef<HTMLCanvasElement>(null);
@@ -60,15 +63,24 @@ export default function BlueprintCanvas({
   const sceneRef = useRef<BlueprintScene | null>(null);
   const [state, setState] = useState<"idle" | "loading" | "ready" | "fallback">("idle");
   // options are read when the scene is created (after hydration), not at first render
-  const opts = useRef({ from, to, shiftX, shiftY, orbit, revealSpan, drawSpeed, autoRotate, onScene, fixedView });
-  opts.current = { from, to, shiftX, shiftY, orbit, revealSpan, drawSpeed, autoRotate, onScene, fixedView };
+  const opts = useRef({ from, to, shiftX, shiftY, orbit, revealSpan, drawSpeed, autoRotate, onScene, fixedView, priority });
+  opts.current = { from, to, shiftX, shiftY, orbit, revealSpan, drawSpeed, autoRotate, onScene, fixedView, priority };
 
-  // create the scene once the block approaches the viewport
+  // timed intros that already played are not replayed when the scene is rebuilt
+  const played = useRef(false);
+  const nearRef = useRef(false);
+  const warmRef = useRef(false);
+  const [generation, setGeneration] = useState(0);
+  // create the scene when the block approaches the viewport, free the GPU when it is far away
   useEffect(() => {
     const el = host.current;
     if (!el) return;
     let disposed = false;
+    let creating = false;
+    let readyResolve: (() => void) | undefined;
     const start = async () => {
+      if (creating || sceneRef.current) return;
+      creating = true;
       const { webglAvailable } = await import("../three/engine");
       if (disposed) return;
       if (!webglAvailable()) {
@@ -76,7 +88,8 @@ export default function BlueprintCanvas({
         return;
       }
       const { BlueprintScene } = await import("../three/blueprint-scene");
-      if (disposed || !canvas.current) return;
+      creating = false;
+      if (disposed || !canvas.current || (!nearRef.current && !warmRef.current)) return;
       const o = opts.current;
       const scene = new BlueprintScene({
         canvas: canvas.current,
@@ -90,30 +103,58 @@ export default function BlueprintCanvas({
         revealSpan: o.revealSpan,
         drawSpeed: o.drawSpeed,
         fixedView: o.fixedView,
-        onReady: () => !disposed && setState("ready"),
+        onReady: () => {
+          if (disposed) return;
+          setState("ready");
+          readyResolve?.();
+        },
       });
       if (o.autoRotate) scene.autoRotate = o.autoRotate;
       sceneRef.current = scene;
       o.onScene?.(scene);
-      setState((s) => (s === "ready" ? s : "loading"));
-      if (reduced()) scene.setProgress(1, true);
+      setGeneration((g) => g + 1);
+      setState("loading");
+      if (reduced() || played.current) scene.setProgress(1, true);
     };
+    const stop = () => {
+      if (!sceneRef.current) return;
+      sceneRef.current.dispose();
+      sceneRef.current = null;
+      opts.current.onScene?.(null);
+      setState("idle");
+    };
+    // touch devices keep their scenes (rebuilding would recompile shaders mid-scroll);
+    // desktops free far-away scenes and rebuild them a screen and a half ahead
+    const keep = window.matchMedia("(pointer: coarse)").matches;
     const io = new IntersectionObserver(
       ([e]) => {
-        if (e.isIntersecting) {
-          io.disconnect();
-          start();
-        }
+        nearRef.current = e.isIntersecting;
+        if (e.isIntersecting) start();
+        else if (!keep && !warmRef.current) stop();
       },
-      { rootMargin: "500px 0px" },
+      { rootMargin: "150% 0px" },
     );
     io.observe(el);
+    // the hero is built immediately; every other scene is pre-built in idle time
+    if (opts.current.priority) {
+      warmRef.current = true;
+      start();
+    } else if (keep)
+      import("../three/engine").then(({ warmLater }) =>
+        warmLater(
+          () =>
+            new Promise<void>((resolve) => {
+              if (disposed || sceneRef.current) return resolve();
+              warmRef.current = true;
+              readyResolve = resolve;
+              start().then(() => !sceneRef.current && resolve());
+            }),
+        ),
+      );
     return () => {
       disposed = true;
       io.disconnect();
-      sceneRef.current?.dispose();
-      sceneRef.current = null;
-      opts.current.onScene?.(null);
+      stop();
     };
     // the scene is built once per plan
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -150,12 +191,14 @@ export default function BlueprintCanvas({
       };
       raf = requestAnimationFrame(tick);
     };
-    if (d.kind === "inview") {
+    if (d.kind === "inview" && played.current) {
+      scene.setProgress(1, true);
+    } else if (d.kind === "inview") {
       const io = new IntersectionObserver(
         ([e]) => {
           if (e.intersectionRatio > 0.35) {
             io.disconnect();
-            animate(0, 1, d.seconds ?? 4.5);
+            animate(0, 1, d.seconds ?? 4.5, () => (played.current = true));
           }
         },
         { threshold: [0, 0.35, 0.6] },
@@ -173,12 +216,16 @@ export default function BlueprintCanvas({
       if (d.kind === "intro-scroll") {
         const el = d.scrollRef.current;
         const already = el ? scrollFraction(el) : 0;
-        if (already > 0.02) {
+        if (already > 0.02 || played.current) {
           introDone = true;
+          if (opts.current.priority) import("../three/engine").then((e) => e.heroReady());
           onScroll();
         } else
           animate(0, d.introTo, d.seconds ?? 3.6, () => {
             introDone = true;
+            played.current = true;
+            // the intro is over: other scenes may now be pre-built
+            if (opts.current.priority) import("../three/engine").then((e) => e.heroReady());
             onScroll();
           });
       } else onScroll();
@@ -191,7 +238,7 @@ export default function BlueprintCanvas({
       cleanups.forEach((c) => c());
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [active, drive.kind, drive.kind === "value" ? drive.value : 0]);
+  }, [active, generation, drive.kind, drive.kind === "value" ? drive.value : 0]);
 
   return (
     <div

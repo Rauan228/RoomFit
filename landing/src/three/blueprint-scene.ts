@@ -163,8 +163,11 @@ export class BlueprintScene {
   }
 
   setProgress(p: number, immediate = false) {
-    this.target = clamp01(p);
-    if (immediate) this.current = this.target;
+    const t = clamp01(p);
+    // scroll events past the pinned range repeat the same value: don't redraw for them
+    if (t === this.target && (!immediate || t === this.current)) return;
+    this.target = t;
+    if (immediate) this.current = t;
     this.stage.invalidate();
   }
   get progress() {

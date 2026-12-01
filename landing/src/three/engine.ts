@@ -11,7 +11,7 @@ import { LineMaterial } from "three/addons/lines/LineMaterial.js";
 export const GOLD = new THREE.Color("#d4af7c");
 export const LOW_POWER =
   typeof window !== "undefined" &&
-  (window.matchMedia("(max-width: 760px)").matches ||
+  (window.matchMedia("(max-width: 760px), (pointer: coarse)").matches ||
     (navigator.hardwareConcurrency ?? 8) <= 4);
 
 export interface ModelInfo {
@@ -381,6 +381,47 @@ export class Stage {
     });
     this.renderer.dispose();
   }
+}
+
+/* -------------------------------------------------------- warm-up queue */
+
+/**
+ * Scenes are built one at a time in idle time (after the hero is ready), so
+ * GLB parsing and shader compilation — synchronous in mobile Safari — never
+ * happen while the visitor is scrolling.
+ */
+const warmQueue: (() => Promise<unknown>)[] = [];
+let warmGate: Promise<void> | null = null;
+let releaseGate: () => void = () => {};
+let warming = false;
+function gate() {
+  warmGate ??= new Promise<void>((r) => {
+    releaseGate = r;
+    // never wait forever for the hero
+    setTimeout(r, 9000);
+  });
+  return warmGate;
+}
+export function heroReady() {
+  gate();
+  releaseGate();
+}
+const idle = () =>
+  new Promise<void>((r) =>
+    typeof requestIdleCallback === "function" ? requestIdleCallback(() => r(), { timeout: 1500 }) : setTimeout(r, 120),
+  );
+export function warmLater(task: () => Promise<unknown>) {
+  warmQueue.push(task);
+  if (warming) return;
+  warming = true;
+  (async () => {
+    await gate();
+    while (warmQueue.length) {
+      await idle();
+      await warmQueue.shift()!().catch(() => {});
+    }
+    warming = false;
+  })();
 }
 
 export function webglAvailable() {

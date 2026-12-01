@@ -142,6 +142,8 @@ export class ModelScene {
     group.add(l.object);
     lines.push({ ...l, from: 0, to: 1, fade: false });
     this.holder.add(group);
+    // compile and upload now (it may be offscreen), not on the first visible frame
+    await this.stage.warmUp().catch(() => {});
     this.current = { id, group, lines, primary, info, born: this.clock, variant };
     this.fitCamera(info);
     this.o.onChange?.({ ...info, id });

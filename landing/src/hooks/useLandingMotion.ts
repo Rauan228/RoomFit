@@ -108,29 +108,36 @@ export default function useLandingMotion() {
       });
     };
 
-    const updateScroll = () => {
-      const max = document.documentElement.scrollHeight - window.innerHeight;
-      header?.style.setProperty(
-        "--page-progress",
-        `${max > 0 ? Math.min(1, window.scrollY / max) : 0}`,
-      );
-      let active = "";
-      for (const id of ["features", "how", "examples", "faq"]) {
-        const section = document.getElementById(id);
-        if (
-          section &&
-          section.getBoundingClientRect().top <= window.innerHeight * 0.35
-        )
-          active = id;
-      }
-      document
-        .querySelectorAll<HTMLAnchorElement>(".desktop-nav a")
-        .forEach((link) => {
-          if (link.hash === `#${active}`)
-            link.setAttribute("aria-current", "location");
-          else link.removeAttribute("aria-current");
-        });
+    // section offsets and page height are cached (re-measured on resize), so
+    // scrolling never forces a layout read
+    const navIds = ["why", "how", "library", "templates", "faq"];
+    let tops: [string, number][] = [];
+    let maxScroll = 1;
+    let current = "";
+    const measure = () => {
+      maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+      tops = navIds.flatMap((id) => {
+        const el = document.getElementById(id);
+        return el ? [[id, el.getBoundingClientRect().top + window.scrollY] as [string, number]] : [];
+      });
     };
+    const updateScroll = () => {
+      const y = window.scrollY;
+      header?.style.setProperty("--page-progress", (Math.min(1, y / maxScroll)).toFixed(4));
+      let active = "";
+      for (const [id, top] of tops) if (top - y <= window.innerHeight * 0.35) active = id;
+      if (active === current) return;
+      current = active;
+      document.querySelectorAll<HTMLAnchorElement>(".desktop-nav a").forEach((link) => {
+        if (link.hash === `#${active}`) link.setAttribute("aria-current", "location");
+        else link.removeAttribute("aria-current");
+      });
+    };
+    const resizeObserver = new ResizeObserver(() => {
+      measure();
+      updateScroll();
+    });
+    resizeObserver.observe(document.body);
     const scroll = () => {
       cancelAnimationFrame(scrollFrame);
       scrollFrame = requestAnimationFrame(updateScroll);
@@ -189,6 +196,7 @@ export default function useLandingMotion() {
     document.addEventListener("visibilitychange", visibility);
 
     return () => {
+      resizeObserver.disconnect();
       observer?.disconnect();
       cancelEntrances();
       cancelAnimationFrame(scrollFrame);

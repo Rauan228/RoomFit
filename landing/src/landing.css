@@ -2469,3 +2469,37 @@
     font-size: 24px;
   }
 }
+
+/* ------------------------------------------- touch devices: scroll budget */
+/* Blur behind elements that sit over a live WebGL canvas forces a full
+   re-composite every frame in mobile Safari. Use opaque glass instead. */
+@media (hover: none), (pointer: coarse) {
+  .lp *,
+  .lp *::before,
+  .lp *::after {
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+  }
+  .lp .site-header.scrolled {
+    background: #0b0d0df5;
+  }
+  .lp-compare img,
+  .lp-why-room img,
+  .art-dim path,
+  .art-arrow path,
+  .clearance-arrow path {
+    filter: none !important;
+  }
+  .lp-card,
+  .lp-tpl {
+    transition: none;
+  }
+}
+/* sections far below the fold are not laid out or painted until needed */
+.lp-check,
+.lp-templates,
+.lp-faq,
+.site-footer {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 1000px;
+}

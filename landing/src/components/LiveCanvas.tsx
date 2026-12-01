@@ -66,10 +66,13 @@ export default function LiveCanvas<S extends LiveScene>({
     // build scenes in idle time so scrolling never waits for them
     const idle = (fn: () => void) =>
       typeof requestIdleCallback === "function" ? requestIdleCallback(fn, { timeout: 600 }) : setTimeout(fn, 50);
-    const near = new IntersectionObserver(([e]) => (e.isIntersecting ? idle(start) : stop()), {
+    // touch devices: pre-build in the idle warm-up queue and keep the scene
+    const keep = window.matchMedia("(pointer: coarse)").matches;
+    const near = new IntersectionObserver(([e]) => (e.isIntersecting ? idle(start) : keep ? undefined : stop()), {
       rootMargin: "700px 0px",
     });
     near.observe(el);
+    if (keep) import("../three/engine").then(({ warmLater }) => warmLater(() => start()));
     return () => {
       alive = false;
       near.disconnect();

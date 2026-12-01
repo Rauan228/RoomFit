@@ -175,10 +175,12 @@ export class PhotoScene {
     add(rect(0, 0, W + 0.2, D + 0.2), 1.6, 0.6);
     add([...rect(-0.35, 0.52, 1.1, 0.4), ...rect(-0.35, -0.02, 0.55, 0.34), ...rect(-0.4, -0.62, 0.9, 0.22)], 1.1, 0.55);
     this.plan.position.set(0, 0, 0);
+    await this.stage.warmUp().catch(() => {});
     this.stage.invalidate();
   }
 
   setProgress(p: number, immediate = false) {
+    if (clamp01(p) === this.target && !immediate) return;
     this.target = clamp01(p);
     if (immediate) this.current = this.target;
     this.stage.invalidate();
