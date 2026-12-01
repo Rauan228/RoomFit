@@ -79,9 +79,12 @@ function loadSaved(): SavedPlan | null {
 export default function DemoEditor({
   templateKey,
   onStatus,
+  onPlan,
 }: {
   templateKey?: string;
   onStatus?: (status: ReturnType<typeof analyze>) => void;
+  /** current room and furniture, e.g. to mirror the plan in 3D */
+  onPlan?: (template: RoomTemplate) => void;
 }) {
   const initial = (templateKey && ROOMS[templateKey]) || ROOMS.bedroom;
   const [template, setTemplate] = useState(initial);
@@ -131,6 +134,9 @@ export default function DemoEditor({
   useEffect(() => {
     onStatus?.(analyze(template.room, history.current, template.doors));
   }, [template, history.current, onStatus]);
+  useEffect(() => {
+    onPlan?.({ ...template, items: history.current });
+  }, [template, history.current, onPlan]);
   useEffect(() => {
     if (!templateKey || !ROOMS[templateKey]) return;
     const next = ROOMS[templateKey];
@@ -329,9 +335,6 @@ export default function DemoEditor({
         <div className="demo-main">
           <div className="demo-tabs">
             <b>2D план</b>
-            <span>
-              3D <small>скоро</small>
-            </span>
             <span className="demo-tab-hint">Демо</span>
           </div>
           <div ref={canvasRef} className="demo-canvas">

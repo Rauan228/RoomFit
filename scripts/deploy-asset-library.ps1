@@ -1,7 +1,7 @@
 param(
-  [string]$VpsHost = '212.19.134.179',
+  [string]$VpsHost = '178.88.115.213',
   [string]$VpsUser = 'root',
-  [string]$HostKey = 'SHA256:t3a5spxtYvn+xvXckR5aYrA0nYC+IWs80FgHqdSfcZc'
+  [string]$HostKey = 'SHA256:HlgeLGDPQG1UMvF9s+Fws3OPUw5PS7IhKr8q1KRmatQ'
 )
 $ErrorActionPreference = 'Stop'
 $taskRepoRoot = Split-Path -Parent $PSScriptRoot

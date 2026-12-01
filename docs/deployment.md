@@ -1,6 +1,6 @@
 # Деплой RoomFit на VPS
 
-RoomFit размещён на **212.19.134.179**. Namecheap обслуживает DNS; Nginx отдаёт оба React-приложения, FastAPI работает отдельным сервисом, данные хранятся в PostgreSQL.
+RoomFit размещён на **178.88.115.213** (общий VPS с другими проектами; с 2026-12-01, прежний 212.19.134.179 выведен). DNS обслуживает Cloudflare; Nginx отдаёт оба React-приложения, FastAPI работает отдельным сервисом, данные хранятся в PostgreSQL.
 
 Старые Vercel-проекты RoomFit остановлены, автоматические сборки отключены, привязки roomfit.art и platform.roomfit.art удалены из Vercel. Рабочее размещение полностью на VPS.
 
@@ -17,8 +17,8 @@ RoomFit размещён на **212.19.134.179**. Namecheap обслуживае
 
 | Type | Host | Value | TTL |
 | --- | --- | --- | --- |
-| A Record | @ | 212.19.134.179 | Automatic |
-| A Record | platform | 212.19.134.179 | Automatic |
+| A Record | @ | 178.88.115.213 | Automatic |
+| A Record | platform | 178.88.115.213 | Automatic |
 | CNAME Record | www | roomfit.art | Automatic |
 
 Парковочный CNAME и URL Redirect заменены этими записями. Nameservers остаются Namecheap BasicDNS. [Описание DNS-записей Namecheap](https://www.namecheap.com/support/knowledgebase/article.aspx/579/2237/which-record-type-option-should-i-choose-for-the-information-im-about-to-enter/).
@@ -50,6 +50,8 @@ npm run test:landing
 Релизы находятся в /opt/roomfit/web-releases; /opt/roomfit/web-current переключается атомарно после полной распаковки и проверки обоих index.html. Хешированные файлы предыдущих сборок доступны открытым вкладкам. Обновление фронтендов не заменяет API, .env, базу или пользовательские проекты.
 
 ## Nginx и HTTPS
+
+На этом VPS Nginx 1.18: в шаблонах используется `listen 443 ssl http2;`, директива `http2 on;` не поддерживается. До перевода DNS конфиг работает с временным self-signed сертификатом из /etc/ssl/roomfit; после того как домены указывают на VPS, выполнить `bash /opt/roomfit/deploy/switch-to-letsencrypt.sh` — он выпускает сертификат Let's Encrypt и переключает конфиг.
 
 Основной конфиг доменов: /etc/nginx/sites-available/roomfit-domains. Его шаблоны находятся в deploy/nginx-domains-http.conf и deploy/nginx-domains-https.conf.
 

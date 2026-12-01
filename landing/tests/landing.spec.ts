@@ -5,9 +5,9 @@ test("scroll entrances never flash visible before fading in or replay on return"
   page,
 }) => {
   await page.emulateMedia({ reducedMotion: "no-preference" });
-  await page.goto("/");
+  await page.goto("/?no3d");
   await page.evaluate(() => document.fonts.ready);
-  const card = page.locator(".gallery-card").first();
+  const card = page.locator(".lp-tpl").first();
   await expect(card).toHaveCSS("opacity", "0");
   const samples = await card.evaluate(async (el) => {
     const top = el.getBoundingClientRect().top + window.scrollY;
@@ -53,7 +53,7 @@ test("motion can be disabled during use and FAQ closes completely", async ({
   page,
 }, testInfo) => {
   await page.emulateMedia({ reducedMotion: "no-preference" });
-  await page.goto("/");
+  await page.goto("/?no3d");
   await expect
     .poll(() =>
       page.evaluate(
@@ -66,18 +66,7 @@ test("motion can be disabled during use and FAQ closes completely", async ({
       ),
     )
     .toBe(0);
-  if (testInfo.project.name === "desktop") {
-    await page.locator(".hero-visual").hover({ position: { x: 50, y: 50 } });
-    await expect
-      .poll(() =>
-        page
-          .locator(".editor-preview")
-          .evaluate((el) =>
-            (el as HTMLElement).style.getPropertyValue("--preview-x"),
-          ),
-      )
-      .not.toBe("");
-  }
+  void testInfo;
   await page.emulateMedia({ reducedMotion: "reduce" });
   await expect
     .poll(() =>
@@ -88,8 +77,7 @@ test("motion can be disabled during use and FAQ closes completely", async ({
       ),
     )
     .toBe(0);
-  await expect(page.locator(".hero-copy")).toHaveCSS("opacity", "1");
-  await expect(page.locator(".editor-preview")).toHaveCSS("transform", "none");
+  await expect(page.locator(".lp-hero-copy")).toHaveCSS("opacity", "1");
   await page.locator("#faq-q-2").click();
   await page.locator("#faq-q-2").click();
   await expect(page.locator("#faq-a-2")).toHaveAttribute("aria-hidden", "true");
@@ -109,9 +97,9 @@ test("page reflows, assets load and no runtime errors occur", async ({
   page.on("console", (e) => {
     if (e.type() === "error") errors.push(e.text());
   });
-  await page.goto("/");
+  await page.goto("/?no3d");
   await expect(page.getByRole("heading", { level: 1 })).toContainText(
-    "Проверь, поместится ли мебель",
+    "Нарисуй план, расставь мебель",
   );
   for (const width of [320, 340, 360, 375, 430, 768, 1024, 1440]) {
     await page.setViewportSize({ width, height: 1000 });
@@ -123,14 +111,7 @@ test("page reflows, assets load and no runtime errors occur", async ({
     ).toBe(true);
     expect(
       await page
-        .locator(".hero-copy")
-        .evaluate(
-          (el) => el.getBoundingClientRect().right <= window.innerWidth,
-        ),
-    ).toBe(true);
-    expect(
-      await page
-        .locator(".hero-visual")
+        .locator(".lp-hero-copy")
         .evaluate(
           (el) => el.getBoundingClientRect().right <= window.innerWidth,
         ),
@@ -146,7 +127,7 @@ test("page reflows, assets load and no runtime errors occur", async ({
   await page.evaluate(() => document.fonts.ready);
   expect(
     await page
-      .locator("img")
+      .locator("img:not([loading=lazy])")
       .evaluateAll((images) =>
         images.every(
           (img) =>
@@ -169,10 +150,10 @@ test("page reflows, assets load and no runtime errors occur", async ({
   });
 });
 
-test("FAQ, roadmap dialog and mobile navigation are usable", async ({
+test("FAQ, full-screen demo and mobile navigation are usable", async ({
   page,
 }, testInfo) => {
-  await page.goto("/");
+  await page.goto("/?no3d");
   if (testInfo.project.name === "mobile") {
     await page
       .getByRole("button", { name: "Открыть меню", exact: true })
@@ -185,18 +166,11 @@ test("FAQ, roadmap dialog and mobile navigation are usable", async ({
       page.getByRole("navigation", { name: "Мобильная навигация" }),
     ).toHaveCount(0);
   }
-  await page.getByRole("button", { name: "Есть ли 3D-режим?" }).click();
+  await page.getByRole("button", { name: "Есть ли 3D?" }).click();
   await expect(
-    page.getByRole("region", { name: "Есть ли 3D-режим?" }),
-  ).toContainText("базовый 3D-просмотр");
-  await page.getByRole("button", { name: "Что будет в 3D" }).click();
-  await expect(page.getByRole("dialog")).toBeVisible();
-  await page.keyboard.press("Escape");
-  await expect(page.getByRole("dialog")).toHaveCount(0);
-  await expect(
-    page.getByRole("button", { name: "Что будет в 3D" }),
-  ).toBeFocused();
-  await page.getByRole("button", { name: "Открыть демо-редактор" }).click();
+    page.getByRole("region", { name: "Есть ли 3D?" }),
+  ).toContainText("студийной библиотеки");
+  await page.getByRole("button", { name: "Демо на весь экран" }).click();
   await expect(
     page.getByRole("dialog").locator(".furniture-object"),
   ).toHaveCount(4);
@@ -207,7 +181,7 @@ test("FAQ, roadmap dialog and mobile navigation are usable", async ({
 test("demo adds furniture, detects collisions, undoes and exports PNG", async ({
   page,
 }) => {
-  await page.goto("/#demo");
+  await page.goto("/?no3d#demo");
   const editor = page.locator("#demo .demo-editor");
   const items = editor.locator(".furniture-object");
   await expect(items).toHaveCount(4);
@@ -244,7 +218,7 @@ test("demo adds furniture, detects collisions, undoes and exports PNG", async ({
 test("furniture can be dragged, rotated and moved using the keyboard", async ({
   page,
 }, testInfo) => {
-  await page.goto("/#demo");
+  await page.goto("/?no3d#demo");
   const editor = page.locator("#demo .demo-editor");
   const item = editor.getByRole("button", {
     name: "Рабочий стол, 120 на 60 сантиметров",
@@ -297,11 +271,11 @@ test("furniture can be dragged, rotated and moved using the keyboard", async ({
     .not.toBe(width);
 });
 
-test("templates, catalog search and accessible comparison slider work", async ({
+test("templates, catalog search and the 3D view of the demo work", async ({
   page,
 }) => {
-  await page.goto("/");
-  await page.locator(".gallery-card").filter({ hasText: "Детская" }).click();
+  await page.goto("/?no3d");
+  await page.locator(".lp-tpl").filter({ hasText: "Детская" }).click();
   const editor = page.locator("#demo .demo-editor");
   await expect(editor.locator(".demo-project")).toContainText("Детская");
   await editor
@@ -310,12 +284,35 @@ test("templates, catalog search and accessible comparison slider work", async ({
   await expect(editor.getByText("Ничего не найдено")).toBeVisible();
   await editor.getByRole("textbox", { name: "Поиск мебели" }).fill("стол");
   await expect(editor.locator(".catalog-item")).toHaveCount(1);
-  const slider = page.getByRole("slider", {
-    name: "Сравнить 2D-план и 3D-концепцию",
+  const modes = page.getByRole("tablist", { name: "Режим просмотра" });
+  await modes.getByRole("tab", { name: "3D" }).click();
+  await expect(page.locator("#demo .lp-app-3d")).toBeVisible();
+  await modes.getByRole("tab", { name: "2D" }).click();
+  await expect(page.locator("#demo .lp-app-3d")).toHaveCount(0);
+  await expect(editor.locator(".demo-project")).toContainText("Детская");
+});
+
+test("3D scenes render the blueprint story without runtime errors", async ({
+  page,
+}) => {
+  test.setTimeout(90_000);
+  const errors: string[] = [];
+  page.on("pageerror", (e) => errors.push(e.message));
+  page.on("console", (e) => {
+    if (e.type() === "error") errors.push(e.text());
   });
-  await slider.focus();
-  await slider.press("Home");
-  await expect(slider).toHaveValue("0");
-  await slider.press("End");
-  await expect(slider).toHaveValue("100");
+  await page.goto("/");
+  const hero = page.locator(".lp-hero-scene");
+  await expect(hero).toHaveClass(/is-(loading|ready)/, { timeout: 20_000 });
+  await expect(hero).toHaveClass(/is-ready/, { timeout: 30_000 });
+  await expect(hero.locator("canvas")).toHaveCSS("opacity", "1");
+  await expect(hero.locator(".scene-label").first()).toBeAttached();
+  await page.evaluate(() => {
+    document.documentElement.style.scrollBehavior = "auto";
+    document.getElementById("library")!.scrollIntoView();
+  });
+  await expect(page.locator(".lp-showroom")).toHaveClass(/is-ready/, {
+    timeout: 20_000,
+  });
+  expect(errors).toEqual([]);
 });

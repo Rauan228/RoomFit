@@ -1,87 +1,89 @@
-import { useCallback, useEffect, useState, type ReactNode } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import {
-  ArrowDownToLine,
   ArrowRight,
-  Bookmark,
-  BookMarked,
+  Bath,
+  BedDouble,
+  Box,
+  Camera,
   Check,
   CheckCircle2,
   CircleAlert,
+  Download,
   FileImage,
   FileText,
-  Home,
+  Gift,
+  Layers,
+  Link2,
+  Lock,
   Menu,
-  Move,
-  Play,
+  Armchair,
   Plus,
   Ruler,
+  Smartphone,
+  ChevronsLeftRight,
+  ShieldCheck,
+  CopyPlus,
   Sofa,
+  Sparkles,
+  Table2,
+  Leaf,
+  CookingPot,
+  DoorClosed,
   X,
 } from "lucide-react";
-import { CATALOG, ROOMS } from "./lib/data";
+import { ROOMS } from "./lib/data";
 import { analyze } from "./lib/geometry";
-import { Furn, FurnThumb } from "./lib/plan-visuals";
+import type { RoomTemplate } from "./lib/types";
 import DemoEditor from "./components/DemoEditor";
-import EditorPreview, { heroTemplate } from "./components/EditorPreview";
 import PlanPreview from "./components/PlanPreview";
-import ComparisonSlider from "./components/ComparisonSlider";
 import Modal from "./components/Modal";
-import useLandingMotion from "./hooks/useLandingMotion";
 import GuideCards from "./components/GuideCards";
+import BlueprintCanvas, { scrollFraction } from "./components/BlueprintCanvas";
+import LiveCanvas from "./components/LiveCanvas";
+import BlueprintSvg from "./components/BlueprintSvg";
+import useLandingMotion from "./hooks/useLandingMotion";
+import { HERO_PLAN, STUDIO_PLAN } from "./three/plans";
+import { planFromTemplate, type PlanRoom } from "./three/plan";
+import type { ModelScene } from "./three/model-scene";
+import type { PhotoScene } from "./three/photo-scene";
+import type { BlueprintScene } from "./three/blueprint-scene";
 
 const navigation = [
-  ["features", "Возможности"],
+  ["why", "Возможности"],
   ["how", "Как это работает"],
-  ["examples", "Примеры"],
+  ["library", "3D-каталог"],
+  ["templates", "Примеры"],
   ["faq", "FAQ"],
 ];
-const heroFeatures = [
-  [Ruler, "2D-план с размерами"],
-  [Sofa, "Каталог мебели"],
-  [CircleAlert, "Проверка столкновений"],
-  [BookMarked, "Сохранение вариантов"],
-  [ArrowDownToLine, "Экспорт плана"],
-] as const;
-const gallery = [
-  ["bedroom", "Спальня"],
-  ["living", "Гостиная"],
-  ["kids", "Детская"],
-  ["office", "Домашний кабинет"],
-  ["kitchen", "Кухня"],
-  ["studio", "Студия"],
-];
+
 const faq = [
   [
     "Нужно ли устанавливать программу?",
-    "Нет. RoomFit работает прямо в браузере на компьютере и телефоне. Чтобы попробовать демо, не нужно ничего скачивать или регистрироваться.",
+    "Нет. RoomFit работает прямо в браузере на компьютере и телефоне. Демо на этой странице открывается без регистрации и сохраняет план на устройстве.",
   ],
   [
-    "Можно ли пользоваться с телефона?",
-    "Да. Лендинг, демо и платформа адаптированы для телефона. Предметы можно перемещать пальцем, а размеры и проёмы — редактировать через панель свойств.",
-  ],
-  [
-    "Можно ли пользоваться бесплатно?",
-    "Да. Текущая версия платформы доступна бесплатно: создай аккаунт, нарисуй свою комнату и сохраняй проекты. Демо на этой странице работает без регистрации и сохраняет план на устройстве.",
-  ],
-  [
-    "Можно ли загрузить план квартиры?",
-    "Да. В платформе можно загрузить PNG, JPG или PDF как подложку и откалибровать масштаб по известному расстоянию. Затем нарисуй стены, добавь двери и окна и расставь мебель.",
+    "Это бесплатно?",
+    "Да. Текущая версия платформы бесплатна: создай аккаунт, нарисуй комнату, расставь мебель и сохраняй проекты в облаке.",
   ],
   [
     "Насколько точные размеры?",
-    "Размеры мебели и комнаты заданы в сантиметрах и отображаются в одном масштабе. Демо оценивает прямоугольные границы мебели и зону открывания двери. Перед покупкой проверь реальные замеры.",
+    "Комната и мебель задаются в сантиметрах и отображаются в одном масштабе в 2D и 3D. RoomFit проверяет пересечения, проходы и зону открывания дверей. Перед покупкой сверься с реальными замерами.",
   ],
   [
-    "Есть ли 3D-режим?",
-    "Да, в платформе доступен базовый 3D-просмотр: объёмная комната, двери, окна и GLB-мебель по размерам твоего проекта. Детализированный вид сверху и объёмная модель созданы из одной геометрии; материалы меняются в обоих режимах. Перетаскивание в 3D и прогулка по комнате появятся позже. Слайдер на странице показывает концепцию оформления, а не снимок редактора.",
+    "Можно ли загрузить план квартиры?",
+    "Да. Загрузи PNG, JPG или PDF как подложку, откалибруй масштаб по известному расстоянию и обведи стены, двери и окна.",
   ],
   [
-    "Можно ли добавить свою мебель?",
-    "Да. В платформе можно создать свою мебель с точными размерами или изменить габариты предмета из каталога. В демо на лендинге используется ограниченный каталог.",
+    "Есть ли 3D?",
+    "Да. Любой проект переключается в 3D: объёмные стены с настоящими проёмами, мебель из студийной библиотеки, материалы и вращение камеры. Изменения общие для 2D и 3D; перемещать мебель пока удобнее в 2D.",
   ],
   [
-    "Подходит ли RoomFit для профессионалов?",
-    "RoomFit подходит для предварительной проверки размеров и вариантов расстановки. Можно сравнивать планы, экспортировать результат и делиться ссылкой на просмотр. Для строительной документации нужен специализированный инструмент.",
+    "Как добавить свою мебель?",
+    "Задай размеры предмета вручную или создай личную 3D-модель по 1–4 фото: укажи реальные габариты, проверь результат и добавь модель в свой каталог. Личные модели видишь только ты.",
+  ],
+  [
+    "Можно ли пользоваться с телефона?",
+    "Да. Лендинг, демо и платформа адаптированы для телефона: предметы перемещаются пальцем, размеры редактируются в панели свойств.",
   ],
 ];
 
@@ -97,187 +99,770 @@ function Logo() {
 }
 const platformUrl = (
   import.meta.env.VITE_PLATFORM_URL ||
-  (import.meta.env.PROD
-    ? "https://platform.roomfit.art"
-    : "http://127.0.0.1:4181")
+  (import.meta.env.PROD ? "https://platform.roomfit.art" : "http://127.0.0.1:4181")
 )
   .trim()
   .replace(/\/$/, "");
+
 function StartLink({
   children = "Начать бесплатно",
   className = "",
+  href = `${platformUrl}/register`,
 }: {
   children?: ReactNode;
   className?: string;
+  href?: string;
 }) {
   return (
-    <a
-      className={`button button-gold ${className}`}
-      href={`${platformUrl}/register`}
-    >
+    <a className={`button button-gold ${className}`} href={href}>
       {children}
       <ArrowRight size={18} />
     </a>
   );
 }
-function SectionHeading({
-  title,
-  children,
-}: {
-  title: string;
-  children: ReactNode;
-}) {
+
+function Heading({ title, accent, children, center }: { title: string; accent?: string; children?: ReactNode; center?: boolean }) {
   return (
-    <div className="section-heading">
-      <h2>{title}</h2>
-      <p>{children}</p>
+    <div className={`lp-heading ${center ? "center" : ""}`}>
+      <h2>
+        {title} {accent && <span className="gold">{accent}</span>}
+      </h2>
+      {children && <p>{children}</p>}
     </div>
   );
 }
-function Eyebrow({ children }: { children: ReactNode }) {
-  return <span className="eyebrow">{children}</span>;
+
+/** Runs `fn` with the scroll fraction (0..1) of a tall pinned section. */
+function useScrollFraction(ref: React.RefObject<HTMLElement | null>, fn: (f: number) => void) {
+  const fnRef = useRef(fn);
+  fnRef.current = fn;
+  useEffect(() => {
+    let raf = 0;
+    const update = () => {
+      raf = 0;
+      if (ref.current) fnRef.current(scrollFraction(ref.current));
+    };
+    const on = () => {
+      if (!raf) raf = requestAnimationFrame(update);
+    };
+    update();
+    window.addEventListener("scroll", on, { passive: true });
+    window.addEventListener("resize", on);
+    return () => {
+      cancelAnimationFrame(raf);
+      window.removeEventListener("scroll", on);
+      window.removeEventListener("resize", on);
+    };
+  }, [ref]);
 }
 
-function FeatureArt({ index }: { index: number }) {
-  if (index === 3)
-    return (
-      <div className="feature-plans">
-        <PlanPreview template={ROOMS.bedroomB} />
-        <PlanPreview template={ROOMS.bedroom} />
-      </div>
-    );
+/** Pre-rendered 3D image (see scripts/render-stills.mjs); the live page renders no extra WebGL for it. */
+function Still({ id, alt = "", className = "", eager = false }: { id: string; alt?: string; className?: string; eager?: boolean }) {
+  return <img className={className} src={`/stills/${id}.webp`} alt={alt} loading={eager ? "eager" : "lazy"} decoding="async" />;
+}
+
+/* ================================================================ sections */
+
+function Hero() {
+  const pin = useRef<HTMLElement>(null);
+  const bar = useRef<HTMLSpanElement>(null);
+  const [scene, setScene] = useState<BlueprintScene | null>(null);
+  // stacked (phones, portrait tablets), compact (small landscape screens) or wide framing of the room
+  const [tier, setTier] = useState<"stacked" | "compact" | "wide">("wide");
+  useEffect(() => {
+    if (window.matchMedia("(max-width: 760px), (max-width: 1100px) and (orientation: portrait)").matches) setTier("stacked");
+    else if (window.innerWidth < 1240 || window.innerWidth / window.innerHeight < 1.45) setTier("compact");
+  }, []);
+  useEffect(() => {
+    if (!scene) return;
+    let raf = 0;
+    const tick = () => {
+      bar.current?.style.setProperty("--p", scene.progress.toFixed(3));
+      raf = requestAnimationFrame(tick);
+    };
+    raf = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(raf);
+  }, [scene]);
+  const drive = useMemo(() => ({ kind: "intro-scroll" as const, introTo: 0.52, scrollRef: pin, seconds: 3.8 }), []);
   return (
-    <div className={`feature-furniture feature-furniture-${index}`}>
-      <div>
-        <Furn type="sofa" w={122} h={62} tone="#c9c4ba" />
-      </div>
-      {index === 1 && <span className="feature-dimension">95 см</span>}
-      {index === 2 && (
-        <>
-          <div className="feature-dresser">
-            <Furn type="dresser" w={50} h={74} />
+    <section id="top" ref={pin} className="lp-hero section-dark">
+      <div className="lp-hero-sticky">
+        <BlueprintCanvas
+          className="lp-hero-scene"
+          plan={HERO_PLAN}
+          drive={drive}
+          from={{ polar: 30, azimuth: 14, zoom: tier === "compact" ? 0.66 : 0.8 }}
+          to={{ polar: 55, azimuth: 38, zoom: tier === "compact" ? 0.68 : 0.8 }}
+          fixedView
+          shiftX={tier === "stacked" ? 0 : tier === "compact" ? 0.27 : 0.21}
+          shiftY={tier === "stacked" ? 0.17 : 0}
+          label="Чертёж гостиной превращается в 3D-комнату с мебелью"
+          onScene={setScene}
+        />
+        <div className="container lp-hero-grid">
+          <div className="lp-hero-copy" data-reveal="hero">
+            <h1>
+              Нарисуй план, расставь мебель — увидь комнату <span className="gold">в&nbsp;3D</span>
+            </h1>
+            <p>
+              Точный чертёж в 2D, 26 студийных 3D-моделей мебели и проверка, что всё поместится — ещё до покупки.
+            </p>
+            <div className="lp-actions">
+              <StartLink className="button-lg" />
+              <a className="button button-ghost" href="#how">
+                Как это работает
+              </a>
+            </div>
           </div>
-          <span className="feature-collision" />
-        </>
-      )}
-    </div>
+        </div>
+        <div className="container lp-hero-foot">
+          <div className="lp-hero-strip">
+            <div>
+              <b>
+                <Box size={16} /> Материалы
+              </b>
+              <small>песок · графит · орех</small>
+              <span className="swatches">
+                <i style={{ background: "#c8b9a2" }} />
+                <i style={{ background: "#3b3b3d" }} />
+                <i style={{ background: "#6b4a33" }} />
+              </span>
+            </div>
+            <div>
+              <b>
+                <Camera size={16} /> Своя мебель в 3D
+              </b>
+              <small>из 1–4 фото</small>
+            </div>
+            <div>
+              <b>
+                <Ruler size={16} /> Реальные размеры
+              </b>
+              <small>в сантиметрах</small>
+            </div>
+          </div>
+          <span className="lp-hero-progress" ref={bar} aria-hidden="true">
+            <small>2D</small>
+            <span>
+              <i />
+            </span>
+            <small>3D</small>
+          </span>
+        </div>
+      </div>
+    </section>
   );
 }
 
-function HowItWorks() {
-  const steps = [
-    ["Создай комнату", "Введи размеры комнаты и начни с точного плана."],
-    ["Добавь мебель", "Выбери из каталога или задай свои размеры."],
-    ["Проверь расположение", "Перемещай мебель и следи за расстояниями."],
-    ["Сохрани результат", "Возьми план в магазин или покажи семье."],
+function Why() {
+  return (
+    <section id="why" className="lp-section section-dark lp-why">
+      <div className="container">
+        <div className="lp-why-top">
+          <div className="lp-why-intro" data-reveal="hero">
+            <h2>
+              Почему <span className="gold">RoomFit</span>
+            </h2>
+            <p>Покупай мебель, зная, что она встанет.</p>
+            <StartLink className="button-lg" />
+          </div>
+          <PlanCompare />
+        </div>
+        <div className="lp-cards">
+          <article className="lp-card" data-reveal="card">
+            <h3>
+              <Box className="lp-card-icon" size={30} strokeWidth={1.5} />
+              Реальные размеры
+            </h3>
+            <div className="lp-card-art art-tape">
+              <Still id="why-tape" alt="" />
+              <svg className="art-dim" viewBox="0 0 220 60" aria-hidden="true">
+                <path d="M8 50 L212 14" />
+                <path d="M8 50 l10 -9 M8 50 l13 3 M212 14 l-13 -3 M212 14 l-10 9" />
+              </svg>
+              <span className="art-label">200 см</span>
+            </div>
+          </article>
+          <article className="lp-card" data-reveal="card">
+            <h3>
+              <Layers className="lp-card-icon" size={30} strokeWidth={1.5} />
+              План и 3D в&nbsp;одном месте
+            </h3>
+            <div className="lp-card-art art-plan3d">
+              <div className="art-sheet">
+                <BlueprintSvg plan={WHY_PLAN} tilt={false} />
+              </div>
+              <svg className="art-arrow" viewBox="0 0 120 60" aria-hidden="true">
+                <path d="M6 52 C 30 6, 80 4, 110 30" />
+                <path d="M110 30 l-12 -2 M110 30 l-3 -12" />
+              </svg>
+              <Still id="why-plan3d" className="art-room" alt="" />
+            </div>
+          </article>
+          <article className="lp-card" data-reveal="card">
+            <h3>
+              <ShieldCheck className="lp-card-icon" size={30} strokeWidth={1.5} />
+              Проверка столкновений и&nbsp;проходов
+            </h3>
+            <div className="lp-card-art art-clearance">
+              <Still id="why-clearance" alt="" />
+              <span className="art-label ok">70 см</span>
+            </div>
+          </article>
+          <article className="lp-card" data-reveal="card">
+            <h3>
+              <CopyPlus className="lp-card-icon" size={30} strokeWidth={1.5} />
+              Варианты и&nbsp;сравнение
+            </h3>
+            <div className="lp-card-art art-ab">
+              <figure className="ab-a">
+                <Still id="why-a" alt="" />
+                <b>A</b>
+              </figure>
+              <figure className="ab-b">
+                <Still id="why-b" alt="" />
+                <b>B</b>
+              </figure>
+            </div>
+          </article>
+        </div>
+        <div className="lp-trust">
+          <span>
+            <Gift size={26} strokeWidth={1.5} /> Бесплатно
+          </span>
+          <span>
+            <Download size={26} strokeWidth={1.5} /> Без установки
+          </span>
+          <span>
+            <Smartphone size={26} strokeWidth={1.5} /> Работает на телефоне
+          </span>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+/** Drag the gold scan line: the same room as a blueprint (left) and in 3D (right). */
+function PlanCompare() {
+  const box = useRef<HTMLDivElement>(null);
+  const [pos, setPos] = useState(100);
+  const [auto, setAuto] = useState(true);
+  const dragging = useRef(false);
+  useEffect(() => {
+    const el = box.current!;
+    const io = new IntersectionObserver(
+      ([e]) => {
+        if (e.intersectionRatio < 0.45) return;
+        io.disconnect();
+        // one gentle sweep that reveals most of the 3D room
+        requestAnimationFrame(() => setPos(38));
+      },
+      { threshold: [0, 0.45] },
+    );
+    io.observe(el);
+    return () => io.disconnect();
+  }, []);
+  const fromPointer = (clientX: number) => {
+    const r = box.current!.getBoundingClientRect();
+    setPos(Math.min(100, Math.max(0, ((clientX - r.left) / r.width) * 100)));
+  };
+  return (
+    <figure
+      ref={box}
+      className={`lp-compare ${auto ? "auto" : ""}`}
+      data-reveal="card"
+      onPointerDown={(e) => {
+        dragging.current = true;
+        setAuto(false);
+        e.currentTarget.setPointerCapture(e.pointerId);
+        fromPointer(e.clientX);
+      }}
+      onPointerMove={(e) => dragging.current && fromPointer(e.clientX)}
+      onPointerUp={() => (dragging.current = false)}
+      style={{ ["--pos" as string]: `${pos}%` }}
+    >
+      <Still id="why-room-2d" className="cmp-2d" alt="Чертёж гостиной 400 × 480 см" />
+      <Still id="why-room-3d" className="cmp-3d" alt="Та же гостиная в 3D" />
+      <span className="cmp-tag cmp-tag-2d">Чертёж</span>
+      <span className="cmp-tag cmp-tag-3d">3D</span>
+      <span
+        className="cmp-handle"
+        role="slider"
+        tabIndex={0}
+        aria-label="Сравнить чертёж и 3D"
+        aria-valuemin={0}
+        aria-valuemax={100}
+        aria-valuenow={Math.round(pos)}
+        onKeyDown={(e) => {
+          if (e.key !== "ArrowLeft" && e.key !== "ArrowRight") return;
+          e.preventDefault();
+          setAuto(false);
+          setPos((p) => Math.min(100, Math.max(0, p + (e.key === "ArrowLeft" ? -5 : 5))));
+        }}
+      >
+        <i>
+          <ChevronsLeftRight size={18} />
+        </i>
+      </span>
+    </figure>
+  );
+}
+
+const WHY_PLAN: PlanRoom = { ...planFromTemplate(ROOMS.living), dimensions: false };
+
+const HOW_STEPS = [
+  ["Нарисуй комнату", "Задай размеры стен — прямоугольная, Г-образная или своя форма."],
+  ["Добавь двери, окна и мебель", "Выбери из 26 студийных моделей и задай материалы."],
+  ["Переключись в 3D", "Та же комната — объёмно и в реальном масштабе."],
+  ["Проверь и сохрани", "Проверка столкновений и проходов, экспорт PNG/PDF и ссылка."],
+];
+
+function How() {
+  const pin = useRef<HTMLElement>(null);
+  const [step, setStep] = useState(0);
+  const [f, setF] = useState(0);
+  useScrollFraction(pin, (v) => {
+    setF(v);
+    setStep(v < 0.2 ? 0 : v < 0.45 ? 1 : v < 0.8 ? 2 : 3);
+  });
+  const plan = useMemo(() => planFromTemplate(ROOMS.bedroom), []);
+  const drive = useMemo(() => ({ kind: "scroll" as const, scrollRef: pin }), []);
+  return (
+    <section id="how" ref={pin} className="lp-how section-dark">
+      <div className="lp-how-sticky">
+        <div className="container lp-how-grid">
+          <div className="lp-how-copy">
+            <Heading title="Как это" accent="работает">
+              От плана в реальных размерах до готового 3D — в четыре шага.
+            </Heading>
+            <ol className="lp-steps" style={{ ["--f" as string]: f }}>
+              {HOW_STEPS.map(([title, text], i) => (
+                <li key={title} className={i === step ? "active" : i < step ? "done" : ""}>
+                  <span className="num">{i + 1}</span>
+                  <div>
+                    <h3>{title}</h3>
+                    <p>{text}</p>
+                  </div>
+                </li>
+              ))}
+            </ol>
+            <StartLink />
+          </div>
+          <div className="lp-how-visual">
+            <BlueprintCanvas
+              plan={plan}
+              drive={drive}
+              from={{ polar: 4, azimuth: 0, zoom: 1.05 }}
+              to={{ polar: 55, azimuth: -34, zoom: 0.9 }}
+              revealSpan={[0.38, 0.74]}
+              drawSpeed={1.05}
+              label="Спальня 12 м²: чертёж, мебель и 3D"
+            />
+            <div className={`how-badges ${step === 3 ? "on" : ""}`}>
+              <span className="ok">
+                <CheckCircle2 size={17} /> Всё поместится
+              </span>
+              <span>
+                <FileImage size={16} /> PNG
+              </span>
+              <span>
+                <FileText size={16} /> PDF
+              </span>
+              <span>
+                <Link2 size={16} /> Ссылка
+              </span>
+            </div>
+            <div className={`how-toggle ${step >= 2 ? "is-3d" : ""}`} aria-hidden="true">
+              <span>2D</span>
+              <span>3D</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+const LIBRARY = [
+  ["sofa", "Диваны", Sofa],
+  ["bed-double", "Кровати", BedDouble],
+  ["armchair", "Кресла", Armchair],
+  ["table", "Столы", Table2],
+  ["wardrobe", "Шкафы", DoorClosed],
+  ["kitchen", "Кухня", CookingPot],
+  ["bath", "Ванная", Bath],
+  ["plant", "Декор", Leaf],
+] as const;
+
+function Library() {
+  const [scene, setScene] = useState<ModelScene | null>(null);
+  const [model, setModel] = useState<string>("sofa");
+  const [variant, setVariant] = useState("original");
+  const [info, setInfo] = useState<{ width_mm: number; depth_mm: number; height_mm: number; top?: string; material_variants?: { id: string; name: string; color: string }[] }>();
+  const [all, setAll] = useState<[string, { top?: string }][]>([]);
+  useEffect(() => {
+    if (!scene) return;
+    scene.setModel(model, variant);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [scene, model]);
+  useEffect(() => {
+    scene?.setVariant(variant);
+  }, [scene, variant]);
+  useEffect(() => {
+    import("./three/engine")
+      .then((e) => e.loadManifest())
+      .then((m) => {
+        const furniture = Object.entries(m).filter(([, v]) => v.material_variants?.length);
+        setAll(furniture);
+        setInfo(m[model]);
+      })
+      .catch(() => {});
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+  const choose = (id: string) => {
+    setModel(id);
+    setVariant("original");
+    import("./three/engine").then((e) => e.loadManifest()).then((m) => setInfo(m[id])).catch(() => {});
+  };
+  const variants = info?.material_variants ?? [
+    { id: "original", name: "Оригинал", color: "#b3ada6" },
+    { id: "sand", name: "Песочный", color: "#c8b9a2" },
+    { id: "graphite", name: "Графит", color: "#3b3b3d" },
+    { id: "walnut", name: "Орех", color: "#6b4a33" },
   ];
   return (
-    <section id="how" className="how-section section-dark">
-      <div className="container section-space">
-        <SectionHeading title="Как это работает?">
-          Создай свой первый план всего за несколько минут.
-        </SectionHeading>
-        <div className="steps-grid">
-          {steps.map(([title, text], i) => (
-            <article className="step" key={title}>
-              <div className="step-heading">
-                <span>{i + 1}</span>
-                <div>
-                  <h3>{title}</h3>
-                  <p>{text}</p>
-                </div>
+    <section id="library" className="lp-section section-dark lp-library">
+      <div className="container">
+        <div className="lp-library-grid">
+          <div className="lp-library-copy">
+            <Heading title="3D-библиотека:" accent="26 студийных моделей">
+              Мебель с реальными размерами, четырьмя материалами и согласованным видом сверху для плана.
+            </Heading>
+            <div className="lp-cats" role="tablist" aria-label="Категории мебели">
+              {LIBRARY.map(([id, name, Icon]) => (
+                <button key={id} role="tab" aria-selected={model === id} className={model === id ? "on" : ""} onClick={() => choose(id)}>
+                  <Icon size={16} /> {name}
+                </button>
+              ))}
+            </div>
+            <div className="lp-materials">
+              <small>Материал</small>
+              <div>
+                {variants.map((v) => (
+                  <button
+                    key={v.id}
+                    className={variant === v.id ? "on" : ""}
+                    onClick={() => setVariant(v.id)}
+                    aria-pressed={variant === v.id}
+                    aria-label={`Материал: ${v.name}`}
+                  >
+                    <i style={{ background: v.color }} />
+                    <span>{v.name}</span>
+                  </button>
+                ))}
               </div>
-              <div className="step-visual">
-                {i === 0 && (
-                  <div className="step-form">
-                    <b>Размеры комнаты</b>
-                    <div className="step-inputs">
-                      <span>
-                        <small>Ширина</small>
-                        <b>
-                          400 <small>см</small>
-                        </b>
-                      </span>
-                      <span>
-                        <small>Длина</small>
-                        <b>
-                          320 <small>см</small>
-                        </b>
-                      </span>
-                    </div>
-                    <small>Единицы измерения</small>
-                    <div className="step-units">
-                      <span>
-                        <i />
-                        Сантиметры
-                      </span>
-                      <span>Метры</span>
-                    </div>
-                    <span className="step-faux-button">Создать комнату</span>
-                  </div>
-                )}
-                {i === 1 && (
-                  <div className="step-catalog">
-                    <b>Каталог мебели</b>
-                    <div>
-                      {["bed1", "bed2", "sofa2", "sofa3"].map((key, k) => {
-                        const c = CATALOG.find((c) => c.key === key)!;
-                        return (
-                          <span className={k === 1 ? "chosen" : ""} key={key}>
-                            <FurnThumb
-                              type={c.type}
-                              w={c.w}
-                              h={c.h}
-                              size={67}
-                            />
-                            {k === 1 && (
-                              <i>
-                                <Plus size={13} />
-                              </i>
-                            )}
-                          </span>
-                        );
-                      })}
-                    </div>
-                  </div>
-                )}
-                {i === 2 && (
-                  <>
-                    <PlanPreview template={ROOMS.bedroom} selected="b1" />
-                    <span className="pass-badge">
-                      <CheckCircle2 size={27} />
-                      <span>
-                        <b>Проход: 85 см</b>
-                        <small>Всё в порядке</small>
-                      </span>
-                    </span>
-                  </>
-                )}
-                {i === 3 && (
-                  <div className="step-export">
-                    <b>Экспорт</b>
-                    <div>
-                      <FileImage size={25} />
-                      <span>
-                        <b>PNG</b>
-                        <small>План в виде изображения</small>
-                      </span>
-                    </div>
-                    <div>
-                      <FileText size={25} />
-                      <span>
-                        <b>
-                          PDF <em>в планах</em>
-                        </b>
-                        <small>План с размерами и мебелью</small>
-                      </span>
-                    </div>
-                    <span className="step-faux-button">Скачать</span>
-                  </div>
+            </div>
+            {info && (
+              <div className="lp-spec">
+                <span>
+                  <Ruler size={16} /> {Math.round(info.width_mm / 10)} × {Math.round(info.depth_mm / 10)} × {Math.round(info.height_mm / 10)} см
+                </span>
+                {info.top && (
+                  <span className="lp-top">
+                    <img src={info.top.startsWith("/") ? info.top : `/models/${info.top}`} alt="" width={64} height={40} />
+                    вид сверху для 2D
+                  </span>
                 )}
               </div>
-              {i < 3 && <ArrowRight className="step-arrow" size={22} />}
-            </article>
+            )}
+            <StartLink href={`${platformUrl}/furniture`}>Открыть каталог</StartLink>
+          </div>
+          <LiveCanvas<ModelScene>
+            className="lp-showroom"
+            label="Модель мебели из библиотеки на вращающейся подставке"
+            onScene={setScene}
+            fallback={info?.top ? <img className="live-fallback" src={info.top} alt="" /> : undefined}
+            create={async (canvas, overlay) => {
+              const { ModelScene } = await import("./three/model-scene");
+              return new ModelScene({ canvas, overlay, orbit: true, autoRotate: 0.22, elevation: 22, fit: 1.75 });
+            }}
+          >
+            <span className="drag-hint">
+              <Box size={15} /> Покрути модель
+            </span>
+          </LiveCanvas>
+        </div>
+        {all.length > 0 && (
+          <div className="lp-shelf" aria-label="Все модели">
+            {all.map(([id, v]) => (
+              <button key={id} className={model === id ? "on" : ""} onClick={() => choose(id)} aria-label={id}>
+                {v.top && <img src={v.top.startsWith("/") ? v.top : `/models/${v.top}`} alt="" loading="lazy" />}
+              </button>
+            ))}
+          </div>
+        )}
+      </div>
+    </section>
+  );
+}
+
+const PHOTO_STEPS = [
+  ["Загрузи 1–4 фото", "Сфотографируй свою мебель с разных сторон."],
+  ["Укажи размеры", "Ширина, глубина и высота — модель будет точной."],
+  ["Создаём 3D-модель", "Реконструкция, проверка и согласованный вид сверху."],
+  ["Готово — в твоём каталоге", "Ставь модель в план и смотри в 3D."],
+];
+
+function Photo() {
+  const pin = useRef<HTMLElement>(null);
+  const sceneRef = useRef<PhotoScene | null>(null);
+  const [f, setF] = useState(0);
+  useScrollFraction(pin, (v) => {
+    setF(v);
+    sceneRef.current?.setProgress(v);
+  });
+  const step = f < 0.2 ? 0 : f < 0.4 ? 1 : f < 0.72 ? 2 : 3;
+  const pct = Math.round(Math.min(1, Math.max(0, (f - 0.38) / 0.3)) * 100);
+  return (
+    <section id="photo" ref={pin} className="lp-photo section-dark">
+      <div className="lp-photo-sticky">
+        <div className="container lp-photo-grid">
+          <div className="lp-photo-copy">
+            <Heading title="Своя мебель —" accent="в 3D по фото">
+              Загрузи фото своей мебели, укажи реальные размеры — RoomFit создаст 3D-модель для твоих планировок.
+            </Heading>
+            <ol className="lp-steps compact">
+              {PHOTO_STEPS.map(([title, text], i) => (
+                <li key={title} className={i === step ? "active" : i < step ? "done" : ""}>
+                  <span className="num">{i + 1}</span>
+                  <div>
+                    <h3>{title}</h3>
+                    <p>{text}</p>
+                  </div>
+                </li>
+              ))}
+            </ol>
+            <div className="lp-photo-actions">
+              <StartLink>Создать 3D по фото</StartLink>
+              <span className="lp-note">
+                <Lock size={15} /> Модели приватные — видишь только ты
+              </span>
+            </div>
+          </div>
+          <div className="lp-photo-visual">
+            <LiveCanvas<PhotoScene>
+              className="lp-photo-scene"
+              label="Фото кресла превращается в 3D-модель"
+              fallback={<img className="live-fallback photo" src="/textures/armchair-photo.webp" alt="" />}
+              create={async (canvas) => {
+                const { PhotoScene } = await import("./three/photo-scene");
+                const s = new PhotoScene(canvas);
+                if (pin.current) s.setProgress(scrollFraction(pin.current), true);
+                return s;
+              }}
+              onScene={(s) => (sceneRef.current = s)}
+            />
+            <div className={`photo-dims ${step === 1 ? "on" : ""}`}>
+              <b>Реальные размеры</b>
+              <span>
+                Ширина <i>82 см</i>
+              </span>
+              <span>
+                Глубина <i>85 см</i>
+              </span>
+              <span>
+                Высота <i>78 см</i>
+              </span>
+            </div>
+            <div className={`photo-ring ${step === 2 ? "on" : ""}`} style={{ ["--pct" as string]: pct }}>
+              <b>{pct}%</b>
+              <small>Создаём модель…</small>
+            </div>
+            <span className={`photo-done ${step === 3 ? "on" : ""}`}>
+              <CheckCircle2 size={16} /> В моём каталоге
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function freeArea(t: RoomTemplate) {
+  const used = t.items.filter((i) => i.type !== "rug").reduce((s, i) => s + i.w * i.h, 0);
+  return Math.round((1 - used / (t.room.w * t.room.h)) * 100);
+}
+
+function Check3D() {
+  const [variant, setVariant] = useState<"a" | "b">("a");
+  const bad = ROOMS.bedroomB,
+    good = ROOMS.bedroom;
+  const statusBad = analyze(bad.room, bad.items, bad.doors);
+  const statusGood = analyze(good.room, good.items, good.doors);
+  const firstIssue = statusBad.issues[0]?.text ?? "Кресло мешает открыть дверь";
+  return (
+    <section id="check" className="lp-section section-dark lp-check">
+      <div className="container">
+        <div className="lp-check-head">
+          <Heading title="Проверка и" accent="варианты">
+            RoomFit проверяет столкновения и ширину проходов, предлагает варианты расстановки и помогает выбрать лучший.
+          </Heading>
+          <div className="lp-check-chips">
+            <span>
+              <Box size={16} /> Что сюда поместится?
+            </span>
+            <span>
+              <Sparkles size={16} /> Умная расстановка — 3 предложения
+            </span>
+          </div>
+        </div>
+        <div className="lp-check-grid">
+          <div className="lp-fix" data-reveal="card">
+            <div className="lp-fix-plan bad">
+              <PlanPreview template={bad} dimensions status={statusBad.status} />
+              <span className="pill err">
+                <CircleAlert size={15} /> {firstIssue}
+              </span>
+            </div>
+            <ArrowRight className="lp-fix-arrow" size={26} />
+            <div className="lp-fix-plan good">
+              <PlanPreview template={good} dimensions status={statusGood.status} />
+              <span className="pill ok">
+                <CheckCircle2 size={15} /> Проходы от 60 см
+              </span>
+            </div>
+          </div>
+          <div className="lp-variants" data-reveal="card">
+            <div className="lp-seg" role="tablist" aria-label="Вариант расстановки">
+              {(["a", "b"] as const).map((v) => (
+                <button key={v} role="tab" aria-selected={variant === v} className={variant === v ? "on" : ""} onClick={() => setVariant(v)}>
+                  Вариант {v.toUpperCase()}
+                </button>
+              ))}
+            </div>
+            <div className="lp-variant-shot">
+              <Still id="variant-a" className={variant === "a" ? "on" : ""} alt="Вариант A в 3D" />
+              <Still id="variant-b" className={variant === "b" ? "on" : ""} alt="Вариант B в 3D" />
+            </div>
+            <dl>
+              <div>
+                <dt>Свободная площадь</dt>
+                <dd>{freeArea(variant === "a" ? good : bad)}%</dd>
+              </div>
+              <div>
+                <dt>Проходы</dt>
+                <dd className={(variant === "a" ? statusGood : statusBad).errors ? "err" : "ok"}>
+                  {(variant === "a" ? statusGood : statusBad).errors ? <CircleAlert size={18} /> : <Check size={18} />}
+                </dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function Demo({ templateKey }: { templateKey?: string }) {
+  const [mode, setMode] = useState<"2d" | "3d">("2d");
+  const latest = useRef<RoomTemplate>(ROOMS.bedroom);
+  const [plan3d, setPlan3d] = useState<PlanRoom>();
+  const [status, setStatus] = useState(() => analyze(ROOMS.bedroom.room, [], ROOMS.bedroom.doors));
+  const onPlan = useCallback((t: RoomTemplate) => (latest.current = t), []);
+  const onStatus = useCallback((s: ReturnType<typeof analyze>) => setStatus(s), []);
+  const show3d = () => {
+    setPlan3d(planFromTemplate(latest.current));
+    setMode("3d");
+  };
+  const statusText = status.issues.find((i) => i.level === "error")?.text ?? status.issues[0]?.text ?? "Столкновений нет, проходы от 60 см";
+  const drive = useMemo(() => ({ kind: "inview" as const, seconds: 2.6 }), []);
+  return (
+    <section id="demo" className="lp-section section-dark lp-demo">
+      <div className="container">
+        <Heading title="Попробуй прямо" accent="здесь" center>
+          Перетащи мебель, добавь предметы из каталога — и посмотри ту же комнату в 3D. Без регистрации.
+        </Heading>
+        <div className="lp-app" data-reveal="card">
+          <div className="lp-app-bar">
+            <Logo />
+            <div className="lp-seg small" role="tablist" aria-label="Режим просмотра">
+              <button role="tab" aria-selected={mode === "2d"} className={mode === "2d" ? "on" : ""} onClick={() => setMode("2d")}>
+                2D
+              </button>
+              <button role="tab" aria-selected={mode === "3d"} className={mode === "3d" ? "on" : ""} onClick={show3d}>
+                3D
+              </button>
+            </div>
+            <span className={`lp-app-status ${status.errors ? "err" : status.warnings ? "warn" : "ok"}`} role="status">
+              {status.errors || status.warnings ? <CircleAlert size={16} /> : <CheckCircle2 size={16} />}
+              {statusText}
+            </span>
+          </div>
+          <div className={`lp-app-body mode-${mode}`}>
+            <div className="lp-app-2d" inert={mode === "3d"}>
+              <DemoEditor templateKey={templateKey} onStatus={onStatus} onPlan={onPlan} />
+            </div>
+            {mode === "3d" && plan3d && (
+              <div className="lp-app-3d">
+                <BlueprintCanvas plan={plan3d} drive={drive} from={{ polar: 20, azimuth: -10 }} to={{ polar: 54, azimuth: -34 }} orbit label="Твой план в 3D" />
+                <span className="drag-hint">
+                  <Box size={15} /> Потяни, чтобы повернуть
+                </span>
+              </div>
+            )}
+          </div>
+        </div>
+        <p className="lp-demo-note">Без регистрации. Работает в браузере. План сохраняется на этом устройстве.</p>
+      </div>
+    </section>
+  );
+}
+
+const GALLERY = [
+  ["bedroom", "Спальня"],
+  ["living", "Гостиная"],
+  ["kids", "Детская"],
+  ["office", "Кабинет"],
+  ["kitchen", "Кухня"],
+  ["studio", "Студия"],
+] as const;
+
+function TemplateCard({ id, name, onPick }: { id: string; name: string; onPick: () => void }) {
+  const t = ROOMS[id];
+  const area = Math.round((t.room.w * t.room.h) / 10000);
+  return (
+    <a className="lp-tpl" href="#demo" onClick={onPick} data-reveal="card">
+      <div className="lp-tpl-media">
+        <Still id={`tpl-${id}`} className="tpl-3d" alt={`${name}: 3D-вид шаблона`} />
+        <div className="tpl-2d">
+          <PlanPreview template={t} dimensions />
+        </div>
+      </div>
+      <div className="lp-tpl-caption">
+        <div>
+          <h3>{name}</h3>
+          <span>
+            {area} м² · {(t.room.w / 100).toFixed(1).replace(".", ",")} × {(t.room.h / 100).toFixed(1).replace(".", ",")} м
+          </span>
+        </div>
+        <span className="lp-tpl-open">
+          Открыть <ArrowRight size={16} />
+        </span>
+      </div>
+    </a>
+  );
+}
+
+function Templates({ onPick }: { onPick: (key: string) => void }) {
+  return (
+    <section id="templates" className="lp-section section-dark lp-templates">
+      <div className="container">
+        <Heading title="Начни с готовой" accent="комнаты">
+          Выбери шаблон, открой его в демо и настрой под себя: реальные размеры, 2D-план и 3D.
+        </Heading>
+        <div className="lp-tpl-grid">
+          {GALLERY.map(([id, name]) => (
+            <TemplateCard key={id} id={id} name={name} onPick={() => onPick(id)} />
           ))}
         </div>
       </div>
@@ -285,49 +870,83 @@ function HowItWorks() {
   );
 }
 
-function DeviceComposition() {
+function Faq() {
+  const [open, setOpen] = useState<number | null>(0);
   return (
-    <div
-      className="devices"
-      aria-label="RoomFit адаптируется к компьютеру, планшету и телефону"
-    >
-      <div className="device-laptop">
-        <div className="device-top">
-          <Logo />
+    <section id="faq" className="lp-section section-dark lp-faq">
+      <div className="container lp-faq-grid">
+        <div>
+          <Heading title="Вопросы" />
+          <div className="faq-list">
+            {faq.map(([question, answer], i) => (
+              <div className={`faq-item ${open === i ? "open" : ""}`} key={question}>
+                <h3>
+                  <button
+                    id={`faq-q-${i}`}
+                    onClick={() => setOpen(open === i ? null : i)}
+                    aria-expanded={open === i}
+                    aria-controls={`faq-a-${i}`}
+                  >
+                    {question}
+                    <Plus size={20} />
+                  </button>
+                </h3>
+                <div className="faq-answer" id={`faq-a-${i}`} role="region" aria-labelledby={`faq-q-${i}`} aria-hidden={open !== i} inert={open !== i}>
+                  <div className="faq-answer-inner">
+                    <p>{answer}</p>
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
         </div>
-        <PlanPreview template={heroTemplate} dimensions />
+        <div className="lp-guides">
+          <Heading title="Руководства">
+            Разбираем размеры, двери и мебель на конкретных примерах. <a href="/rukovodstva/">Все планы и инструкции →</a>
+          </Heading>
+          <GuideCards />
+        </div>
       </div>
-      <div className="device-base" />
-      <div className="device-tablet">
-        <PlanPreview template={ROOMS.bedroom} />
+    </section>
+  );
+}
+
+function FinalCta() {
+  const drive = useMemo(() => ({ kind: "inview" as const, seconds: 5 }), []);
+  return (
+    <section className="lp-cta section-dark">
+      <div className="container lp-cta-copy">
+        <h2>
+          Твоя комната. В правильных <span className="gold">размерах.</span>
+        </h2>
+        <p>Создай первый план за 5 минут — бесплатно.</p>
+        <StartLink className="button-lg">Создать первую комнату</StartLink>
       </div>
-      <div className="device-phone">
-        <span />
-        <PlanPreview template={ROOMS.bedroom} />
-        <i />
-      </div>
-    </div>
+      <BlueprintCanvas
+        className="lp-cta-scene"
+        plan={STUDIO_PLAN}
+        drive={drive}
+        from={{ polar: 36, azimuth: -10 }}
+        to={{ polar: 58, azimuth: -30, zoom: 1.12 }}
+        label="Студия поднимается из чертежа в 3D"
+      />
+    </section>
   );
 }
 
 export default function App() {
   const mainRef = useLandingMotion();
   const [scrolled, setScrolled] = useState(false);
+  const [pastHero, setPastHero] = useState(false);
   const [menu, setMenu] = useState(false);
-  const [openFaq, setOpenFaq] = useState<number | null>(0);
-  const [modal, setModal] = useState<
-    "login" | "roadmap" | "about" | "privacy" | "terms" | "editor" | null
-  >(null);
+  const [modal, setModal] = useState<"editor" | null>(null);
   const [templateKey, setTemplateKey] = useState<string | undefined>();
-  const [demoStatus, setDemoStatus] = useState(() =>
-    analyze(ROOMS.bedroom.room, [], ROOMS.bedroom.doors),
-  );
-  const handleStatus = useCallback(
-    (status: ReturnType<typeof analyze>) => setDemoStatus(status),
-    [],
-  );
   useEffect(() => {
-    const update = () => setScrolled(window.scrollY > 20);
+    const update = () => {
+      setScrolled(window.scrollY > 20);
+      const hero = document.getElementById("top");
+      setPastHero(!!hero && window.scrollY > hero.offsetHeight - window.innerHeight * 0.4);
+    };
     update();
     window.addEventListener("scroll", update, { passive: true });
     return () => window.removeEventListener("scroll", update);
@@ -339,12 +958,8 @@ export default function App() {
     window.addEventListener("keydown", close);
     return () => window.removeEventListener("keydown", close);
   }, []);
-  const statusText =
-    demoStatus.issues.find((i) => i.level === "error")?.text ??
-    demoStatus.issues[0]?.text ??
-    "Столкновений нет, проходы от 60 см";
   return (
-    <>
+    <div className="lp">
       <a className="skip-link" href="#main">
         Перейти к содержимому
       </a>
@@ -362,10 +977,7 @@ export default function App() {
             ))}
           </nav>
           <div className="header-actions">
-            <a
-              className="button button-outline login-button"
-              href={`${platformUrl}/login`}
-            >
+            <a className="button button-outline login-button" href={`${platformUrl}/login`}>
               Войти
             </a>
             <StartLink className="header-start" />
@@ -381,11 +993,7 @@ export default function App() {
           </div>
         </div>
         {menu && (
-          <nav
-            className="mobile-nav"
-            id="mobile-navigation"
-            aria-label="Мобильная навигация"
-          >
+          <nav className="mobile-nav" id="mobile-navigation" aria-label="Мобильная навигация">
             {navigation.map(([id, label]) => (
               <a key={id} href={`#${id}`} onClick={() => setMenu(false)}>
                 {label}
@@ -403,359 +1011,17 @@ export default function App() {
           </nav>
         )}
       </header>
-      <main
-        id="main"
-        ref={mainRef}
-        data-prerendered={import.meta.env.PROD ? "true" : undefined}
-      >
-        <section id="top" className="hero section-dark">
-          <img
-            className="hero-background"
-            src="/assets/living-room.webp"
-            srcSet={
-              import.meta.env.PROD
-                ? "/assets/living-room-400.webp 400w, /assets/living-room-800.webp 800w, /assets/living-room-1200.webp 1200w, /assets/living-room-1600.webp 1600w"
-                : undefined
-            }
-            sizes="100vw"
-            alt=""
-            fetchPriority="high"
-            width={1672}
-            height={941}
-          />
-          <div className="hero-scrim" />
-          <div className="container hero-grid">
-            <div className="hero-copy">
-              <div className="hero-tag">
-                Планируй
-                <i />
-                Проверяй
-                <i />
-                Создавай уют
-              </div>
-              <h1>
-                <span className="hero-title-desktop">
-                  Проверь, поместится ли мебель в{" "}
-                </span>
-                <span className="hero-title-mobile">
-                  Поместится ли мебель в{" "}
-                </span>
-                <span className="hero-title-accent">
-                  твою комнату<span className="hero-title-mobile">?</span>
-                </span>
-              </h1>
-              <p>
-                Планировщик комнаты онлайн: создай план, расставь мебель в
-                реальных размерах и убедись, что всё влезет — ещё до покупки.
-              </p>
-              <div className="hero-actions">
-                <StartLink />
-                <a className="watch-link" href="#demo">
-                  <span>
-                    <Play size={18} fill="currentColor" />
-                  </span>
-                  Смотреть, как работает
-                </a>
-              </div>
-              <div className="hero-features">
-                {heroFeatures.map(([Icon, text]) => (
-                  <div key={text}>
-                    <Icon size={26} strokeWidth={1.5} />
-                    <span>{text}</span>
-                  </div>
-                ))}
-              </div>
-            </div>
-            <div className="hero-visual">
-              <EditorPreview />
-              <div className="hero-float">
-                <span>
-                  <Check size={16} />
-                </span>
-                <div>
-                  <b>Всё поместится</b>
-                  <small>Столкновений нет</small>
-                </div>
-              </div>
-            </div>
-            <div className="mobile-hero-benefits">
-              <span>
-                <Ruler size={17} />
-                Точные размеры
-              </span>
-              <span>
-                <Sofa size={17} />
-                Каталог мебели
-              </span>
-              <span>
-                <CheckCircle2 size={17} />
-                Без пересечений
-              </span>
-            </div>
-          </div>
-        </section>
-        <section id="features" className="section-light">
-          <div className="container section-space">
-            <SectionHeading title="Почему RoomFit?">
-              Простой инструмент для реальных задач. Экономь время, деньги и
-              нервы.
-            </SectionHeading>
-            <div className="features-grid">
-              {[
-                [
-                  Home,
-                  "Реальные размеры",
-                  "Вся мебель и комнаты отображаются в точном масштабе.",
-                ],
-                [
-                  Move,
-                  "Удобный 2D-редактор",
-                  "Перемещай, поворачивай и изменяй расположение предметов.",
-                ],
-                [
-                  CircleAlert,
-                  "Проверка пространства",
-                  "Узнавай, где мебель пересекается и сколько места остаётся.",
-                ],
-                [
-                  Bookmark,
-                  "Сохраняй варианты",
-                  "Планируй разные расстановки и выбирай удобную.",
-                ],
-              ].map(([Icon, title, description], i) => {
-                const ArtIcon = Icon as typeof Home;
-                return (
-                  <article className="feature-card" key={String(title)}>
-                    <div className="feature-art">
-                      <span className="feature-icon">
-                        <ArtIcon size={24} strokeWidth={1.6} />
-                      </span>
-                      <FeatureArt index={i} />
-                    </div>
-                    <h3>{String(title)}</h3>
-                    <p>{String(description)}</p>
-                  </article>
-                );
-              })}
-            </div>
-          </div>
-        </section>
-        <HowItWorks />
-        <section id="demo" className="demo-section section-light">
-          <div className="container split-layout section-space">
-            <div className="section-copy">
-              <Eyebrow>Попробуй прямо сейчас</Eyebrow>
-              <h2>Интерактивное демо</h2>
-              <p>
-                Перетащи кровать, шкаф или стол и посмотри, сколько места
-                останется. Двойной клик поворачивает предмет, а нажатие на
-                карточку в каталоге добавляет новый.
-              </p>
-              <p className="demo-description">
-                Это демоверсия редактора RoomFit. План можно сохранить на этом
-                устройстве.
-              </p>
-              <div
-                className={`status-card ${demoStatus.errors ? "error" : demoStatus.warnings ? "warning" : "ok"}`}
-                role="status"
-              >
-                {demoStatus.errors || demoStatus.warnings ? (
-                  <CircleAlert size={21} />
-                ) : (
-                  <CheckCircle2 size={21} />
-                )}
-                <span>{statusText}</span>
-              </div>
-              <button
-                className="button button-gold"
-                onClick={() => setModal("editor")}
-              >
-                Открыть демо-редактор
-                <ArrowRight size={18} />
-              </button>
-            </div>
-            <DemoEditor templateKey={templateKey} onStatus={handleStatus} />
-          </div>
-        </section>
-        <section id="examples" className="examples-section section-light">
-          <div className="container section-space">
-            <SectionHeading title="Примеры комнат">
-              Готовые решения для разных помещений. Используй как шаблон или
-              вдохновение.
-            </SectionHeading>
-            <div className="gallery-grid">
-              {gallery.map(([key, name]) => {
-                const t = ROOMS[key];
-                return (
-                  <a
-                    className="gallery-card"
-                    key={key}
-                    href="#demo"
-                    onClick={() => setTemplateKey(key)}
-                  >
-                    <PlanPreview template={t} />
-                    <div className="gallery-caption">
-                      <div>
-                        <h3>{name}</h3>
-                        <span>
-                          {(t.room.w / 100).toFixed(1).replace(".", ",")} ×{" "}
-                          {(t.room.h / 100).toFixed(1).replace(".", ",")} м
-                        </span>
-                      </div>
-                      <span className="gallery-arrow">
-                        <ArrowRight size={17} />
-                      </span>
-                    </div>
-                  </a>
-                );
-              })}
-            </div>
-          </div>
-        </section>
-        <section className="compare-section section-dark">
-          <div className="container compare-layout section-space">
-            <div className="section-copy">
-              <Eyebrow>Сравнивай и выбирай</Eyebrow>
-              <h2>Несколько вариантов одной комнаты</h2>
-              <p>
-                Сравни разные расстановки и выбери лучший вариант. Удобно для
-                семьи, ремонта или покупки новой мебели.
-              </p>
-              <StartLink>Попробовать расстановку</StartLink>
-            </div>
-            <div className="compare-cards">
-              {[false, true].map((good) => {
-                const t = ROOMS[good ? "bedroom" : "bedroomB"];
-                return (
-                  <article
-                    className={`compare-card ${good ? "good" : "bad"}`}
-                    key={String(good)}
-                  >
-                    <span className="compare-badge">
-                      {good ? (
-                        <CheckCircle2 size={16} />
-                      ) : (
-                        <CircleAlert size={16} />
-                      )}
-                      {good ? "Оптимально" : "Неудобно"}
-                    </span>
-                    <PlanPreview
-                      template={t}
-                      dimensions
-                      status={
-                        good
-                          ? undefined
-                          : analyze(t.room, t.items, t.doors).status
-                      }
-                    />
-                    <div className="compare-notes">
-                      <span>
-                        {good ? <CheckCircle2 /> : <CircleAlert />}
-                        {good
-                          ? "Все проходы от 60 см"
-                          : "Проход 40 см — слишком мало"}
-                      </span>
-                      <span>
-                        {good ? <CheckCircle2 /> : <CircleAlert />}
-                        {good
-                          ? "Дверь свободно открывается"
-                          : "Кресло мешает открыть дверь"}
-                      </span>
-                    </div>
-                  </article>
-                );
-              })}
-            </div>
-          </div>
-        </section>
-        <section className="roadmap-section section-dark">
-          <div className="container split-layout section-space">
-            <div className="section-copy">
-              <Eyebrow>3D · ранний доступ</Eyebrow>
-              <h2>Увидь свою комнату в&nbsp;3D</h2>
-              <p>
-                Построй точный план в 2D и переключись в 3D внутри своего
-                проекта. Вращай обзор, выбирай мебель и меняй размеры через
-                общую панель свойств.
-              </p>
-              <p className="roadmap-note">
-                Слайдер показывает концепцию оформления. Базовый 3D-просмотр уже
-                работает в платформе вместе с каталогом GLB-мебели.
-              </p>
-              <button
-                className="button button-gold"
-                onClick={() => setModal("roadmap")}
-              >
-                Что будет в 3D
-                <ArrowRight size={18} />
-              </button>
-            </div>
-            <ComparisonSlider />
-          </div>
-        </section>
-        <section id="faq" className="faq-section section-light">
-          <div className="container section-space">
-            <SectionHeading title="Часто задаваемые вопросы">
-              Всё, что нужно знать перед первым планом.
-            </SectionHeading>
-            <div className="faq-grid">
-              {faq.map(([question, answer], i) => (
-                <div
-                  className={`faq-item ${openFaq === i ? "open" : ""}`}
-                  key={question}
-                >
-                  <h3>
-                    <button
-                      id={`faq-q-${i}`}
-                      onClick={() => setOpenFaq(openFaq === i ? null : i)}
-                      aria-expanded={openFaq === i}
-                      aria-controls={`faq-a-${i}`}
-                    >
-                      {question}
-                      <Plus size={20} />
-                    </button>
-                  </h3>
-                  <div
-                    className="faq-answer"
-                    id={`faq-a-${i}`}
-                    role="region"
-                    aria-labelledby={`faq-q-${i}`}
-                    aria-hidden={openFaq !== i}
-                    inert={openFaq !== i}
-                  >
-                    <div className="faq-answer-inner">
-                      <p>{answer}</p>
-                    </div>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
-        <section className="landing-guides section-light">
-          <div className="container section-space">
-            <SectionHeading title="Планы, которые можно примерить">
-              Разбираем размеры, двери и мебель на конкретных примерах.{" "}
-              <a href="/rukovodstva/">Все планы и инструкции →</a>
-            </SectionHeading>
-            <GuideCards />
-          </div>
-        </section>
-        <section className="final-cta section-dark">
-          <div className="container split-layout section-space">
-            <div className="section-copy">
-              <h2>
-                Твоя идеальная расстановка{" "}
-                <span>начинается с точного плана</span>
-              </h2>
-              <p>
-                Создай первую комнату бесплатно и убедись, что всё поместится.
-              </p>
-              <StartLink>Создать первую комнату</StartLink>
-            </div>
-            <DeviceComposition />
-          </div>
-        </section>
+      <main id="main" ref={mainRef} data-prerendered={import.meta.env.PROD ? "true" : undefined}>
+        <Hero />
+        <Why />
+        <How />
+        <Library />
+        <Photo />
+        <Check3D />
+        <Demo templateKey={templateKey} />
+        <Templates onPick={setTemplateKey} />
+        <Faq />
+        <FinalCta />
       </main>
       <footer className="site-footer">
         <div className="container footer-inner">
@@ -766,11 +1032,13 @@ export default function App() {
             <p>Твой дом в правильных размерах.</p>
           </div>
           <nav aria-label="Навигация внизу страницы">
-            <a href="/o-proekte/">О проекте</a>
-            <a href="#features">Возможности</a>
-            <a href="#examples">Примеры</a>
-            <a href="#faq">Помощь</a>
+            <a href="#why">Возможности</a>
+            <a href="#library">3D-каталог</a>
             <a href="/rukovodstva/">Планы и инструкции</a>
+            <a href="/o-proekte/">О проекте</a>
+            <button className="link-button" onClick={() => setModal("editor")}>
+              Демо на весь экран
+            </button>
           </nav>
           <div className="footer-legal">
             <span>© 2026 RoomFit</span>
@@ -781,110 +1049,14 @@ export default function App() {
           </div>
         </div>
       </footer>
-      {modal && (
-        <Modal
-          title={
-            modal === "editor"
-              ? "План комнаты · демо"
-              : modal === "login"
-                ? "Добро пожаловать в RoomFit"
-                : modal === "roadmap"
-                  ? "3D: сейчас и дальше"
-                  : modal === "privacy"
-                    ? "Конфиденциальность демо"
-                    : modal === "terms"
-                      ? "Условия использования демо"
-                      : "О проекте RoomFit"
-          }
-          wide={modal === "editor"}
-          onClose={() => setModal(null)}
-        >
-          {modal === "editor" ? (
-            <DemoEditor templateKey={templateKey} />
-          ) : (
-            <div className="modal-copy">
-              {modal === "login" && (
-                <>
-                  <p>
-                    Сейчас RoomFit можно попробовать без регистрации. Аккаунты и
-                    облачное сохранение появятся вместе с полноценной
-                    платформой.
-                  </p>
-                  <p>
-                    В демо уже доступны расстановка мебели, проверка пересечений
-                    и скачивание плана.
-                  </p>
-                </>
-              )}
-              {modal === "roadmap" && (
-                <>
-                  <p>
-                    Уже доступен базовый 3D-просмотр комнаты, стен, дверей, окон
-                    и мебели. Размеры, выбор предметов, Undo/Redo и сохранение
-                    общие с 2D.
-                  </p>
-                  <p>
-                    Каталог уже использует GLB и согласованные виды сверху.
-                    Следующие этапы — перетаскивание мебели в 3D, прогулка по
-                    комнате и совместный вид 2D/3D.
-                    Точной даты пока нет. Для текущего 3D открой свой проект в
-                    платформе и нажми «3D».
-                  </p>
-                </>
-              )}
-              {modal === "about" && (
-                <>
-                  <p>
-                    RoomFit — пет-проект для планирования комнат и расстановки
-                    мебели. Его главная задача — помочь ответить на вопрос:
-                    «Поместится ли эта мебель в мою комнату?»
-                  </p>
-                  <p>
-                    Создай план, добавь мебель, проверь расстояния и сохрани
-                    результат. Просто. Точно. Удобно.
-                  </p>
-                </>
-              )}
-              {modal === "privacy" && (
-                <>
-                  <p>
-                    Эта версия работает в твоём браузере. При нажатии
-                    «Сохранить» план записывается в локальное хранилище этого
-                    устройства и не отправляется на сервер.
-                  </p>
-                  <p>
-                    Чтобы удалить сохранённый план, очисти данные сайта в
-                    настройках браузера. Форм регистрации, аналитики и подписки
-                    на рассылку в демо нет.
-                  </p>
-                </>
-              )}
-              {modal === "terms" && (
-                <>
-                  <p>
-                    Демо предназначено для предварительной проверки расстановки.
-                    Размеры задаются в сантиметрах; пересечения оцениваются по
-                    прямоугольным границам предметов.
-                  </p>
-                  <p>
-                    Перед покупкой мебели проверь замеры комнаты, дверей и
-                    предметов. Аккаунты, PDF, загрузка планов и базовый
-                    3D-просмотр доступны в отдельной платформе.
-                  </p>
-                </>
-              )}
-              <a
-                className="button button-gold"
-                href="#demo"
-                onClick={() => setModal(null)}
-              >
-                Попробовать демо
-                <ArrowRight size={18} />
-              </a>
-            </div>
-          )}
+      <div className={`lp-sticky-cta ${pastHero ? "on" : ""}`}>
+        <StartLink>Создать первую комнату</StartLink>
+      </div>
+      {modal === "editor" && (
+        <Modal title="План комнаты · демо" wide onClose={() => setModal(null)}>
+          <DemoEditor templateKey={templateKey} />
         </Modal>
       )}
-    </>
+    </div>
   );
 }

@@ -50,7 +50,7 @@ export default function useLandingMotion() {
       cancelEntrances();
       resetTilt();
       const targets = root.querySelectorAll<HTMLElement>(
-        ".hero-copy, .hero-visual, .section-heading, .section-copy, .feature-card, .step, .gallery-card, .compare-card, .demo-editor, .comparison-slider, .devices",
+        ".lp-hero-copy, .lp-heading, [data-reveal], .lp-trust, .lp-cta-copy",
       );
       if (preference.matches) {
         targets.forEach((el) => seen.add(el));
@@ -79,20 +79,18 @@ export default function useLandingMotion() {
           seen.add(el);
           return;
         }
-        const staggered = el.matches(
-          ".feature-card, .step, .gallery-card, .compare-card",
-        );
+        const staggered = el.matches('[data-reveal="card"]');
         const index = staggered
           ? Array.from(el.parentElement!.children).indexOf(el)
           : 0;
         const animation = el.animate(
           [
-            { opacity: 0, translate: "0 12px" },
-            { opacity: 1, translate: "0 0" },
+            { opacity: 0, translate: "0 28px", scale: "0.985" },
+            { opacity: 1, translate: "0 0", scale: "1" },
           ],
           {
             duration: 720,
-            delay: Math.min(index * 40, 160),
+            delay: Math.min(index * 70, 280),
             easing,
             fill: "both",
             id: "roomfit-reveal",

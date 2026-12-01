@@ -50,7 +50,7 @@ export default function EditorPreview() {
         <div className="preview-main">
           <div className="preview-toolbar">
             <b>2D план</b>
-            <span>3D (скоро)</span>
+            <span>3D</span>
             <div />
             <Undo2 size={13} />
             <Redo2 size={13} />

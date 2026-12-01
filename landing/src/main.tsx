@@ -5,6 +5,7 @@ import Site from "./Site";
 import "./styles.css";
 import "./motion.css";
 import "./guides.css";
+import "./landing.css";
 import { initializeAnalytics } from "../../shared/analytics";
 
 const root = document.getElementById("root")!;
