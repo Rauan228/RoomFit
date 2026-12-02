@@ -1,0 +1,82 @@
+{
+ "asset_id": "rug-shaggy-160x230",
+ "name": "Ковёр шегги 160×230",
+ "catalog_category": "Декор",
+ "type": "rug",
+ "type_proposed": null,
+ "dimensions": {
+  "width_mm": 2313,
+  "depth_mm": 1611,
+  "height_mm": 50
+ },
+ "installation": "floor",
+ "elevation_mm": 0,
+ "clearance_mm": 0,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Молочный",
+   "color": "#e7e1d6",
+   "roughness": 1.0
+  },
+  {
+   "id": "grey",
+   "name": "Серый",
+   "color": "#a9a8a6",
+   "roughness": 1.0
+  },
+  {
+   "id": "beige",
+   "name": "Бежевый",
+   "color": "#cdb99b",
+   "roughness": 1.0
+  },
+  {
+   "id": "graphite",
+   "name": "Графит",
+   "color": "#4e5054",
+   "roughness": 1.0
+  },
+  {
+   "id": "blush",
+   "name": "Розовый",
+   "color": "#dbb8b0",
+   "roughness": 1.0
+  }
+ ],
+ "tags": [
+  "ковёр",
+  "шегги",
+  "длинный ворс",
+  "мягкий",
+  "160x230"
+ ],
+ "style": "modern",
+ "description_ru": "Мягкий ковёр шегги с длинным ворсом 40 мм и скруглённым пушистым краем.",
+ "license": "CC0-1.0",
+ "sources": [
+  "procedural"
+ ],
+ "inspiration": "Plain high-pile shaggy rug with a soft rounded, slightly irregular edge",
+ "tris": 22932,
+ "bytes": 274836,
+ "nodes": [
+  "rug"
+ ],
+ "pivot": "bottom_center",
+ "bounds_mm": {
+  "min": [
+   -1156,
+   0,
+   -806
+  ],
+  "max": [
+   1156,
+   50,
+   806
+  ]
+ },
+ "materials": [
+  "primary"
+ ]
+}

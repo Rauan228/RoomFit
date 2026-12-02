@@ -1,0 +1,14 @@
+{
+  "asset_id": "bed-crib-120x60",
+  "generation_version": "v1-a780e26e40eb",
+  "files": {
+    "3d/model.glb": "6629d3db929e27167b63e216eb88d492f9fad2caae7f6879d05b09cdb5f8a82d",
+    "validation/coordinates.png": "58e80723c4f1023cc55f451bfa153c493f98ba8b5ae2c50aab4a317604ff61eb",
+    "2d/original/top_view_1024.webp": "305a36c333a8d8db708a3d7a43834bef08c38ab7624f68524bff497255abb0fc",
+    "2d/white/top_view_1024.webp": "6926d4ffc6a9e185cfe39dab7d6036b24cb4520ccab9322f73b7c13e42db38ef",
+    "2d/grey/top_view_1024.webp": "bf3f1a35d566f115cb603592f0ad291809985cff4b25970029fd17dc24db1bd9",
+    "2d/walnut/top_view_1024.webp": "360344de3870711df560722c3ba265630fcd054c5616f9acf8258f15ea2947dd",
+    "2d/ivory/top_view_1024.webp": "0e6893b67e6af6f089e86ebe0b3d717fd9e109809d8619166220684b4cb7c194",
+    "2d/sage/top_view_1024.webp": "cb4f4463735af015b4027b13d4cc34329f27b198c71b9dc689bf89dbc66289c9"
+  }
+}

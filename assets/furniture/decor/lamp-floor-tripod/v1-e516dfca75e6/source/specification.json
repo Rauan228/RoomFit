@@ -1,0 +1,86 @@
+{
+  "asset_id": "lamp-floor-tripod",
+  "name": "Торшер-тренога",
+  "category": "decor",
+  "catalog_category": "Декор",
+  "type": "lamp",
+  "dimensions": {
+    "width_mm": 590.8,
+    "depth_mm": 572.7,
+    "height_mm": 1565.1
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 0,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Лён натуральный",
+      "color": "#e6dccb",
+      "roughness": 0.95
+    },
+    {
+      "id": "white",
+      "name": "Белый",
+      "color": "#f1eee8",
+      "roughness": 0.95
+    },
+    {
+      "id": "grey",
+      "name": "Серый",
+      "color": "#a3a19c",
+      "roughness": 0.95
+    },
+    {
+      "id": "terracotta",
+      "name": "Терракота",
+      "color": "#b9785a",
+      "roughness": 0.95
+    },
+    {
+      "id": "black",
+      "name": "Чёрный",
+      "color": "#2d2d2f",
+      "roughness": 0.95
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-e516dfca75e6",
+  "tags": [
+    "торшер",
+    "тренога",
+    "дуб",
+    "абажур"
+  ],
+  "style": "scandinavian",
+  "description_ru": "Торшер на трёх дубовых ножках с льняным абажуром-цилиндром Ø46 см, высота 156 см.",
+  "sources": [
+    "polyhaven:oak_veneer_01",
+    "polyhaven:rough_linen",
+    "procedural"
+  ],
+  "nodes": [
+    "bulb",
+    "hub",
+    "leg_0",
+    "shade",
+    "trim_1.26"
+  ],
+  "light_mm": [
+    0,
+    1397,
+    53.0
+  ]
+}

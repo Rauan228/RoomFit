@@ -1,0 +1,84 @@
+{
+ "asset_id": "sofa-3-seat-track",
+ "name": "Диван трёхместный, широкие подлокотники",
+ "catalog_category": "Диваны",
+ "type": "sofa",
+ "type_proposed": null,
+ "dimensions": {
+  "width_mm": 2313,
+  "depth_mm": 1006,
+  "height_mm": 882
+ },
+ "installation": "floor",
+ "elevation_mm": 0,
+ "clearance_mm": 650,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Тёмно-синий",
+   "color": "#3c4a5f",
+   "roughness": 0.9
+  },
+  {
+   "id": "greige",
+   "name": "Грейж",
+   "color": "#a39a8c",
+   "roughness": 0.9
+  },
+  {
+   "id": "olive",
+   "name": "Оливковый",
+   "color": "#666a4a",
+   "roughness": 0.9
+  },
+  {
+   "id": "graphite",
+   "name": "Графит",
+   "color": "#4b4d51",
+   "roughness": 0.88
+  },
+  {
+   "id": "cream",
+   "name": "Кремовый",
+   "color": "#d8cfbe",
+   "roughness": 0.9
+  },
+  {
+   "id": "cognac",
+   "name": "Коньячный",
+   "color": "#8a5a36",
+   "roughness": 0.9
+  }
+ ],
+ "tags": [
+  "трёхместный",
+  "прямой",
+  "широкие подлокотники",
+  "на цоколе"
+ ],
+ "style": "contemporary",
+ "description_ru": "Глубокий трёхместный диван с широкими прямыми подлокотниками-полками, кантом по швам и утопленным цоколем. Обивка — микровелюр.",
+ "license": "CC0-1.0",
+ "sources": [
+  "polyhaven:poly_wool_herringbone",
+  "polyhaven:scuba_suede",
+  "polyhaven:velour_velvet",
+  "procedural"
+ ],
+ "inspiration": "Deep three-seater with wide square track arms, welted seams and a recessed plinth base",
+ "tris": 58494,
+ "bytes": 529712,
+ "nodes": [
+  "cushion_back_1",
+  "cushion_back_2",
+  "cushion_back_3",
+  "cushion_seat_1",
+  "cushion_seat_2",
+  "cushion_seat_3",
+  "frame",
+  "pillow_1",
+  "pillow_2",
+  "pillow_3",
+  "plinth"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+  "asset_id": "lamp-floor-arc",
+  "generation_version": "v1-277c19b0ac6b",
+  "files": {
+    "3d/model.glb": "58c172c1940753136dbc1cfadd784f445f01e775d5175c9d5d0f6843becb8f0a",
+    "validation/coordinates.png": "6fcd0cf6fd836899016692b9a676d5e9b5011f1e564ef7c72c871585f4f543bf",
+    "2d/original/top_view_1024.webp": "be2a72387bd41974d1e4be41d19493d984dae17cd6dcbc7693d8a6143d92eaef",
+    "2d/brass/top_view_1024.webp": "68eccf4aa8a5785122d64065562f2b49864b87693de61a16dadf464e1bd2dae0",
+    "2d/white/top_view_1024.webp": "27e9a492882b916e41edf57e31c7431c202fd21dd6d2113fdbd26327b8d81ce2",
+    "2d/chrome/top_view_1024.webp": "9a0e8d55f78e3dc3a87f9ef453a49a4fb4006974b22da06d57ce841e90e5fd66",
+    "2d/green/top_view_1024.webp": "1d5d06f3e6474985b75a98388352a47cba165aee89ca87d3b5e4dbd351b37343"
+  }
+}

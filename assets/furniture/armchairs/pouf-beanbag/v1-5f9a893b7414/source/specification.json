@@ -1,0 +1,78 @@
+{
+  "asset_id": "pouf-beanbag",
+  "name": "Кресло-мешок",
+  "category": "armchairs",
+  "catalog_category": "Кресла",
+  "type": "armchair",
+  "dimensions": {
+    "width_mm": 937.8,
+    "depth_mm": 952.5,
+    "height_mm": 645.9
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 500,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Карамельный вельвет",
+      "color": "#b07a45",
+      "roughness": 0.92
+    },
+    {
+      "id": "grey",
+      "name": "Серый",
+      "color": "#8a8b8c",
+      "roughness": 0.92
+    },
+    {
+      "id": "forest",
+      "name": "Лесной зелёный",
+      "color": "#4f6048",
+      "roughness": 0.9
+    },
+    {
+      "id": "cream",
+      "name": "Сливочный",
+      "color": "#e3d8c4",
+      "roughness": 0.92
+    },
+    {
+      "id": "brick",
+      "name": "Кирпичный",
+      "color": "#8d4a36",
+      "roughness": 0.9
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-5f9a893b7414",
+  "tags": [
+    "бескаркасное",
+    "мешок",
+    "вельвет",
+    "детская",
+    "лаунж"
+  ],
+  "style": "casual",
+  "description_ru": "Бескаркасное кресло-мешок из вельвета с наполнителем: принимает форму тела, мягкая спинка.",
+  "type_proposed": "beanbag",
+  "sources": [
+    "polyhaven:ribbed_corduroy",
+    "procedural"
+  ],
+  "nodes": [
+    "body"
+  ]
+}

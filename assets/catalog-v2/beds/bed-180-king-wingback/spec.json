@@ -1,0 +1,86 @@
+{
+  "asset_id": "bed-180-king-wingback",
+  "name": "Кровать 180×200 «кинг» с изголовьем-крыльями",
+  "catalog_category": "Кровати",
+  "type": "bed",
+  "type_proposed": null,
+  "dimensions": {
+    "width_mm": 2168,
+    "depth_mm": 2258,
+    "height_mm": 1372
+  },
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 700,
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Оригинальный",
+      "color": "#5d6b72",
+      "roughness": 0.8
+    },
+    {
+      "id": "graphite",
+      "name": "Графит",
+      "color": "#45484c",
+      "roughness": 0.8
+    },
+    {
+      "id": "sand",
+      "name": "Песочный",
+      "color": "#c2ab8b",
+      "roughness": 0.85
+    },
+    {
+      "id": "emerald",
+      "name": "Изумрудный",
+      "color": "#2d5747",
+      "roughness": 0.8
+    },
+    {
+      "id": "mustard",
+      "name": "Горчичный",
+      "color": "#b38a3a",
+      "roughness": 0.8
+    },
+    {
+      "id": "ivory",
+      "name": "Молочный",
+      "color": "#e4dccd",
+      "roughness": 0.85
+    }
+  ],
+  "tags": [
+    "двуспальная",
+    "180×200",
+    "king size",
+    "мягкая",
+    "велюр",
+    "крылья"
+  ],
+  "style": "contemporary",
+  "description_ru": "Большая мягкая кровать 180×200 с высоким изголовьем-«крыльями» и горизонтальной стёжкой, на скрытом цоколе.",
+  "license": "CC0-1.0",
+  "sources": [
+    "polyhaven:cotton_jersey",
+    "polyhaven:curly_teddy_natural",
+    "polyhaven:hessian_380",
+    "polyhaven:rough_linen",
+    "polyhaven:velour_velvet",
+    "procedural"
+  ],
+  "inspiration": "wingback upholstered king bed with horizontally channelled headboard",
+  "tris": 57996,
+  "bytes": 902792,
+  "nodes": [
+    "bed"
+  ],
+  "materials": [
+    "primary",
+    "plinth",
+    "sheet",
+    "pillow_deco",
+    "cover",
+    "throw"
+  ]
+}

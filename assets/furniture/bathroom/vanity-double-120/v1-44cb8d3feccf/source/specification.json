@@ -1,0 +1,88 @@
+{
+  "asset_id": "vanity-double-120",
+  "name": "Тумба двойная 120 с накладными раковинами",
+  "category": "bathroom",
+  "catalog_category": "Ванная",
+  "type": "sink",
+  "dimensions": {
+    "width_mm": 1210.0,
+    "depth_mm": 488.8,
+    "height_mm": 1118.5
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 800,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Дуб натуральный",
+      "color": "#b78f63",
+      "roughness": 0.6
+    },
+    {
+      "id": "white",
+      "name": "Белый матовый",
+      "color": "#eeece7",
+      "roughness": 0.5
+    },
+    {
+      "id": "graphite",
+      "name": "Графит",
+      "color": "#4a4c50",
+      "roughness": 0.5
+    },
+    {
+      "id": "sand",
+      "name": "Песочный",
+      "color": "#cdbb9c",
+      "roughness": 0.55
+    },
+    {
+      "id": "walnut",
+      "name": "Орех",
+      "color": "#7a5a40",
+      "roughness": 0.55
+    },
+    {
+      "id": "sage",
+      "name": "Шалфей",
+      "color": "#9aa592",
+      "roughness": 0.5
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-44cb8d3feccf",
+  "tags": [
+    "двойная",
+    "две раковины",
+    "120 см",
+    "столешница",
+    "накладная раковина"
+  ],
+  "style": "contemporary",
+  "description_ru": "Напольная тумба 120 см с четырьмя ящиками, мраморной столешницей и двумя накладными овальными раковинами с высокими смесителями.",
+  "sources": [
+    "polyhaven:marble_01",
+    "polyhaven:oak_veneer_01",
+    "procedural"
+  ],
+  "nodes": [
+    "drawer_left_bottom",
+    "drawer_left_top",
+    "drawer_right_bottom",
+    "drawer_right_top"
+  ],
+  "notes": "Double vanity 120 on black legs: four oak drawers (`drawer_<left|right>_<top|bottom>`), marble top (`stone`), two oval glossy vessel basins, tall chrome mixers. `primary` = oak."
+}

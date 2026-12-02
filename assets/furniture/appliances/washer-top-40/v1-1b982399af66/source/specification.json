@@ -1,0 +1,59 @@
+{
+  "asset_id": "washer-top-40",
+  "name": "Стиральная машина с вертикальной загрузкой 40 см, 6 кг",
+  "category": "appliances",
+  "catalog_category": "Техника",
+  "type": "washer",
+  "dimensions": {
+    "width_mm": 400.0,
+    "depth_mm": 601.5,
+    "height_mm": 895.8
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 600,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Белый",
+      "color": "#f3f3f1",
+      "roughness": 0.22
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-1b982399af66",
+  "tags": [
+    "стиральная машина",
+    "вертикальная загрузка",
+    "6 кг",
+    "40 см",
+    "Electrolux"
+  ],
+  "style": "modern",
+  "description_ru": "Узкая стиральная машина с вертикальной загрузкой 40×60×89 см на 6 кг: откидная крышка сверху, наклонная панель управления с дисплеем и селектором у задней кромки.",
+  "sources": [
+    "procedural"
+  ],
+  "nodes": [
+    "lid"
+  ],
+  "reference": {
+    "brand": "Electrolux",
+    "model": "EW6TN4261",
+    "url": "https://expertcen.ru/"
+  },
+  "notes": "",
+  "mounting": "freestanding"
+}

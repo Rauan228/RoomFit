@@ -1,0 +1,13 @@
+{
+  "asset_id": "desk-corner-l-140x120",
+  "generation_version": "v1-3dd5a60488b5",
+  "files": {
+    "3d/model.glb": "2b86bd59c5ccf666651438612d66de31756b842589c484c1813f694e128159f4",
+    "validation/coordinates.png": "99e30c842941e620375502ac5b793ebe40fa86ac3df52dea71cd43e1f29cb7e4",
+    "2d/original/top_view_1024.webp": "c56d64756245c11340ac12a5f2484ef079bdf6689e87b48148b69ae87441d6ab",
+    "2d/walnut/top_view_1024.webp": "50ea6af8b83a3c8a25b05c012c62d29e68ac607252e3cabcdfb51da739f9ff3d",
+    "2d/white/top_view_1024.webp": "3f3c9ed1426b511883ef2f171d0b5a6789dfe25009de07d3a7d0ac8853b73020",
+    "2d/black/top_view_1024.webp": "62688ea734e715ea4fc6977beb006cbb822d37f47803bb5e4eb58a1e73260957",
+    "2d/bleached/top_view_1024.webp": "19385f4ec6072442bc72cccb130c0d103c2e5a3eade553bc0a66097bfd2fcc26"
+  }
+}

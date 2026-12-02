@@ -1,0 +1,82 @@
+{
+ "asset_id": "lamp-wall-sconce",
+ "name": "Бра с опаловым шаром",
+ "catalog_category": "Декор",
+ "type": "lamp",
+ "type_proposed": null,
+ "dimensions": {
+  "width_mm": 170,
+  "depth_mm": 285,
+  "height_mm": 356
+ },
+ "installation": "wall",
+ "elevation_mm": 1500,
+ "clearance_mm": 0,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Латунь",
+   "color": "#c4a06b",
+   "roughness": 0.3
+  },
+  {
+   "id": "black",
+   "name": "Чёрный",
+   "color": "#252527",
+   "roughness": 0.45
+  },
+  {
+   "id": "chrome",
+   "name": "Хром",
+   "color": "#d5d6d8",
+   "roughness": 0.12
+  },
+  {
+   "id": "white",
+   "name": "Белый",
+   "color": "#eeece8",
+   "roughness": 0.45
+  }
+ ],
+ "tags": [
+  "бра",
+  "настенный",
+  "шар",
+  "латунь"
+ ],
+ "style": "modern",
+ "description_ru": "Настенное бра: круглое латунное основание, изогнутый кронштейн и опаловый шар Ø17 см. Рекомендуемая высота низа 1,5 м.",
+ "license": "CC0-1.0",
+ "sources": [
+  "procedural"
+ ],
+ "inspiration": "Wall sconce with a round backplate, curved arm and an opal glass globe",
+ "tris": 2924,
+ "bytes": 19076,
+ "nodes": [
+  "arm",
+  "globe"
+ ],
+ "pivot": "wall_bottom_center",
+ "bounds_mm": {
+  "min": [
+   -85,
+   0,
+   0
+  ],
+  "max": [
+   85,
+   356,
+   285
+  ]
+ },
+ "materials": [
+  "primary",
+  "opal"
+ ],
+ "light_mm": [
+  0,
+  271,
+  200
+ ]
+}

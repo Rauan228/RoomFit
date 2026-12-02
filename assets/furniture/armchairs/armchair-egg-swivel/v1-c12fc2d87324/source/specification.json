@@ -1,0 +1,80 @@
+{
+  "asset_id": "armchair-egg-swivel",
+  "name": "Кресло-кокон поворотное",
+  "category": "armchairs",
+  "catalog_category": "Кресла",
+  "type": "armchair",
+  "dimensions": {
+    "width_mm": 818.7,
+    "depth_mm": 755.7,
+    "height_mm": 1067.8
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 600,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Песочная замша",
+      "color": "#bfa587",
+      "roughness": 0.9
+    },
+    {
+      "id": "camel",
+      "name": "Кэмел",
+      "color": "#a37548",
+      "roughness": 0.88
+    },
+    {
+      "id": "moss",
+      "name": "Мох",
+      "color": "#6e7254",
+      "roughness": 0.9
+    },
+    {
+      "id": "blue_grey",
+      "name": "Сине-серый",
+      "color": "#6b7884",
+      "roughness": 0.9
+    },
+    {
+      "id": "ink",
+      "name": "Чернильный",
+      "color": "#2f3138",
+      "roughness": 0.88
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-c12fc2d87324",
+  "tags": [
+    "кокон",
+    "поворотное",
+    "яйцо",
+    "высокая спинка"
+  ],
+  "style": "contemporary",
+  "description_ru": "Поворотное кресло-кокон: обтянутая тканью оболочка с высокой спинкой, подушки сиденья и спинки, круглое основание из стали.",
+  "type_proposed": "swivel-chair",
+  "sources": [
+    "polyhaven:scuba_suede",
+    "procedural"
+  ],
+  "nodes": [
+    "base",
+    "cushion_back",
+    "cushion_seat",
+    "shell"
+  ]
+}

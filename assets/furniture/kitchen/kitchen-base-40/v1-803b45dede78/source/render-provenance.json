@@ -1,0 +1,14 @@
+{
+  "asset_id": "kitchen-base-40",
+  "generation_version": "v1-803b45dede78",
+  "files": {
+    "3d/model.glb": "1694068c8032be0a6e9b60320fc12fc7f55bfe4234d06b071682900f1c17a7ad",
+    "validation/coordinates.png": "3d8fc77b5d4f740d56ffdffe0bd01c72ef73514b2f51263032df45c3cebcf691",
+    "2d/original/top_view_1024.webp": "57b5ee14b7f8343cea19c5c1cc24a572b07f6fd02fa9bdd8793399894b6bb25b",
+    "2d/graphite/top_view_1024.webp": "7927e933aa34832d487dd939cfeb0a897d9219cd9d792611e92b6603f52b4c44",
+    "2d/oak/top_view_1024.webp": "8a719eac3b606c466acc6128ae9e1032f32941104caf5fae07b39b95adaa243c",
+    "2d/sage/top_view_1024.webp": "315d7eb263ac498459c8899aa8e8070377f1b2f6e5614ba8698ca4cff241e3ae",
+    "2d/navy/top_view_1024.webp": "0067b18d034a6ebb45bc91c4d586f93181d04e64e694fa15f280365373845f27",
+    "2d/cashmere/top_view_1024.webp": "57b5ee14b7f8343cea19c5c1cc24a572b07f6fd02fa9bdd8793399894b6bb25b"
+  }
+}

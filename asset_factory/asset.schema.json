@@ -9,7 +9,7 @@
     "dimensions": {"type": "object", "required": ["width_mm", "depth_mm", "height_mm"], "properties": {"width_mm": {"type": "number", "exclusiveMinimum": 0}, "depth_mm": {"type": "number", "exclusiveMinimum": 0}, "height_mm": {"type": "number", "exclusiveMinimum": 0}}},
     "orientation": {"type": "object", "required": ["front", "up", "pivot", "units"], "properties": {"front": {"const": "+Z"}, "up": {"const": "+Y"}, "pivot": {"const": "bottom_center"}, "units": {"const": "meters"}}},
     "resizing": {"enum": ["fixed", "scalable", "parametric"]},
-    "installation": {"enum": ["floor", "wall"]},
+    "installation": {"enum": ["floor", "wall", "ceiling"]},
     "elevation_mm": {"type": "number", "minimum": 0},
     "license": {"type": "string", "minLength": 1},
     "validation_status": {"enum": ["approved", "rejected"]},

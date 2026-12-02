@@ -1,0 +1,13 @@
+{
+  "asset_id": "sofa-loveseat-compact",
+  "generation_version": "v1-1db5e46b5417",
+  "files": {
+    "3d/model.glb": "3bff123cb5dc2ff2be1fe21170df36bffcc4baf471ae65e40dedf0407c156e5c",
+    "validation/coordinates.png": "45859266cbc6a136b5dcc2c0ce8a4f9f5daca24507969e7c64f12e2b2dbbfb62",
+    "2d/original/top_view_1024.webp": "565f5cf96d5276a905e53727593eeff990ae0471cb50a14f2325cae26b323e22",
+    "2d/rust/top_view_1024.webp": "c9d6a0d4162ddd57675105ee1b693f73b6de7dcc37657dbb0342dd62ebd2d581",
+    "2d/moss/top_view_1024.webp": "44c374de38bdd73e724ca45b062427a1b966972365023df5cefd52db8ab1a8b3",
+    "2d/caramel/top_view_1024.webp": "3f4399306fb21440b5c74e403b53e4714ab22578372108a87a402be37bca7aff",
+    "2d/stone/top_view_1024.webp": "bf21b333a23e5e8f9894bd85646ca2fa8c341a0444ff8f92e9b43e4938965a52"
+  }
+}

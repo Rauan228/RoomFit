@@ -1,0 +1,14 @@
+{
+  "asset_id": "dresser-3-drawer",
+  "generation_version": "v1-c8660eae640f",
+  "files": {
+    "3d/model.glb": "b41e05b1a7971d53bff02be25dbc850d4864d2f8fe3595a85ab3a2c5f894c967",
+    "validation/coordinates.png": "b5b4aafd64514eab592aa748056ea8b3037dc55fd0202751d4d55b83dd296e21",
+    "2d/original/top_view_1024.webp": "09179b2c98cd950efbadb58c78566993021de94c6d1ecbd27952dc4bc4ad59e8",
+    "2d/cashmere/top_view_1024.webp": "6f0565b137ad9f5da9dcce389d01374943ca08c0f14775bb9dde8408ab59789f",
+    "2d/sage/top_view_1024.webp": "94f7ff8ddc21a84ee9a5c8c3bd8b243e519b0356c79461139f88a85ae28bfc86",
+    "2d/oak/top_view_1024.webp": "bce244e2623307391425ea2079bc6c3baa0e5de2f0e852aa779317ad17f3c7ba",
+    "2d/graphite/top_view_1024.webp": "a33bb232540f175025b4ebc70fcdc9861cfa688c22f96e910c984a3835e993b0",
+    "2d/clay/top_view_1024.webp": "7ed038a2c621a00af43e632ae2fba3604a606fb78efc3952b9b9a0018a2dfe4a"
+  }
+}

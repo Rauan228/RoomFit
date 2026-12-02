@@ -1,0 +1,80 @@
+{
+  "asset_id": "chair-office-task",
+  "name": "Офисное кресло",
+  "category": "armchairs",
+  "catalog_category": "Кресла",
+  "type": "chair",
+  "dimensions": {
+    "width_mm": 658.4,
+    "depth_mm": 626.2,
+    "height_mm": 1067.0
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 700,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Графит",
+      "color": "#45484d",
+      "roughness": 0.85
+    },
+    {
+      "id": "light_grey",
+      "name": "Светло-серый",
+      "color": "#a9abac",
+      "roughness": 0.88
+    },
+    {
+      "id": "blue",
+      "name": "Синий",
+      "color": "#3b5578",
+      "roughness": 0.85
+    },
+    {
+      "id": "sage",
+      "name": "Шалфей",
+      "color": "#7f8c78",
+      "roughness": 0.88
+    },
+    {
+      "id": "black",
+      "name": "Чёрный",
+      "color": "#252628",
+      "roughness": 0.85
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-49389fef5c6c",
+  "tags": [
+    "офисное",
+    "компьютерное",
+    "сетка",
+    "на колёсиках"
+  ],
+  "style": "modern",
+  "description_ru": "Рабочее кресло: сетчатая спинка с поясничной поддержкой, мягкое сиденье, подлокотники, газлифт и пятилучье с колёсиками.",
+  "type_proposed": "office-chair",
+  "sources": [
+    "polyhaven:waffle_pique_cotton",
+    "procedural"
+  ],
+  "nodes": [
+    "arms",
+    "back",
+    "base",
+    "cushion_seat"
+  ]
+}

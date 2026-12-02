@@ -1,0 +1,82 @@
+{
+ "asset_id": "sofa-2-seat-classic",
+ "name": "Диван двухместный, классический",
+ "catalog_category": "Диваны",
+ "type": "sofa",
+ "type_proposed": null,
+ "dimensions": {
+  "width_mm": 1733,
+  "depth_mm": 925,
+  "height_mm": 867
+ },
+ "installation": "floor",
+ "elevation_mm": 0,
+ "clearance_mm": 600,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Овсяный лён",
+   "color": "#c9bca2",
+   "roughness": 0.92
+  },
+  {
+   "id": "sand",
+   "name": "Песочный",
+   "color": "#bda882",
+   "roughness": 0.92
+  },
+  {
+   "id": "graphite",
+   "name": "Графит",
+   "color": "#55585c",
+   "roughness": 0.9
+  },
+  {
+   "id": "sage",
+   "name": "Шалфей",
+   "color": "#8d9a85",
+   "roughness": 0.92
+  },
+  {
+   "id": "terracotta",
+   "name": "Терракота",
+   "color": "#a5654a",
+   "roughness": 0.92
+  },
+  {
+   "id": "navy",
+   "name": "Тёмно-синий",
+   "color": "#3a4a63",
+   "roughness": 0.9
+  }
+ ],
+ "tags": [
+  "двухместный",
+  "прямой",
+  "лён",
+  "на ножках"
+ ],
+ "style": "modern",
+ "description_ru": "Компактный двухместный диван с мягкими округлыми подлокотниками, съёмными подушками и деревянными ножками. Обивка — фактурный лён.",
+ "license": "CC0-1.0",
+ "sources": [
+  "polyhaven:curly_teddy_natural",
+  "polyhaven:rough_linen",
+  "polyhaven:velour_velvet",
+  "polyhaven:walnut_veneer",
+  "procedural"
+ ],
+ "inspiration": "Classic two-seater with rounded arms, loose seat and back cushions, short wooden block legs",
+ "tris": 42052,
+ "bytes": 394600,
+ "nodes": [
+  "cushion_back_1",
+  "cushion_back_2",
+  "cushion_seat_1",
+  "cushion_seat_2",
+  "frame",
+  "legs",
+  "pillow_1",
+  "pillow_2"
+ ]
+}

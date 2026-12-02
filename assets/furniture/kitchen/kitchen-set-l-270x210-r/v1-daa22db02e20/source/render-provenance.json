@@ -1,0 +1,14 @@
+{
+  "asset_id": "kitchen-set-l-270x210-r",
+  "generation_version": "v1-daa22db02e20",
+  "files": {
+    "3d/model.glb": "4fd3c50e531c9379a7f12d0176ab7e102c07ba61347287616a703b0423b9b361",
+    "validation/coordinates.png": "e0f97ea4f1905ccc2835bcd20f57848e070f970a61984ef5d332d0bd5cf12fff",
+    "2d/original/top_view_1024.webp": "b0646d5ca1dca5566caaefea962fd6334e179e6bb4b4053a6ab05113a7979cdd",
+    "2d/white/top_view_1024.webp": "bf618e9654ae0b633e9a0487eb022a1c825f1c20a851945d5d93d17b8ad81c6a",
+    "2d/oak/top_view_1024.webp": "1054dd2c7703f3a64930d5bafb8ec4da0d098de92d23ceea72ebd1b1e03e0e65",
+    "2d/sage/top_view_1024.webp": "9117bb1c19a624f22abcfddcf98f53c8d1f5487f55d3f0828e2f21288ed2c9a0",
+    "2d/navy/top_view_1024.webp": "20cfa67abb72a525675785238704348e11f165d59dc4bd7868db3107bd7d48c6",
+    "2d/cashmere/top_view_1024.webp": "4fb97b1db06cf51e80c32e270fa7acb613fa2507e6af1cf0acdb375620513402"
+  }
+}

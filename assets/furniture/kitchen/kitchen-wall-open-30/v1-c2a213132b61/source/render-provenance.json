@@ -1,0 +1,12 @@
+{
+  "asset_id": "kitchen-wall-open-30",
+  "generation_version": "v1-c2a213132b61",
+  "files": {
+    "3d/model.glb": "bafd60bd3e7de0e09bdc7ed00e3f4b5d3c58e29e5303d747fe650172c73446ee",
+    "validation/coordinates.png": "d23faee6798591f638fdd2be60f1c6e83842bb681e08475256fbf08f44b4a11c",
+    "2d/original/top_view_1024.webp": "f762dcf8fbdd3ea24e1e4cc9a43506beb7cbda2703f807114de824f8ff45f915",
+    "2d/white/top_view_1024.webp": "97b3af4640b91b12922dd6ed0e7a6169d1e34e68d0498ca0060b7cafe6bba35e",
+    "2d/walnut/top_view_1024.webp": "43600429c9bf0c85bbc4161d37e0de036662b0e5106fb05b9343c64b00519b44",
+    "2d/black/top_view_1024.webp": "554584cb54fa7594f7b885894e70b711d187758229b26ec1664cc4813899ec85"
+  }
+}

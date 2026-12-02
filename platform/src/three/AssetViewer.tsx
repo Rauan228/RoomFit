@@ -2,7 +2,13 @@ import { useMemo } from "react";
 import { Canvas } from "@react-three/fiber";
 import { OrbitControls } from "@react-three/drei";
 import { ACESFilmicToneMapping, PCFSoftShadowMap } from "three";
-import { CATALOG, instantiate, type AssetMetadata } from "@roomfit/core";
+import {
+  CATALOG,
+  assetCatalogFields,
+  instantiate,
+  type AssetMetadata,
+  type CatalogItem,
+} from "@roomfit/core";
 import AssetModel from "./AssetModel";
 import { SceneResourceProvider } from "./resources";
 import StudioLighting from "./StudioLighting";
@@ -23,7 +29,20 @@ export default function AssetViewer({
     depth = d.depth_mm / 1000;
   const span = Math.max(w, h, depth);
   const item = useMemo(() => {
-    const catalog = CATALOG.find((c) => c.id === asset.asset_id)!;
+    // catalog v2 models are not in the built-in template catalogue
+    const catalog: CatalogItem = CATALOG.find(
+      (c) => c.id === asset.asset_id,
+    ) ?? {
+      id: asset.asset_id,
+      name: asset.name,
+      category: asset.catalog_category,
+      type: asset.type,
+      tags: [],
+      ...(assetCatalogFields(asset.asset_id) as Omit<
+        CatalogItem,
+        "id" | "name" | "category" | "type" | "tags"
+      >),
+    };
     return {
       ...instantiate(catalog, crypto.randomUUID(), { x: 0, y: 0 }),
       materialVariant: variant,

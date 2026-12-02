@@ -1,0 +1,11 @@
+{
+  "asset_id": "cooker-gas-50",
+  "generation_version": "v1-8b6fa0d1ca5b",
+  "files": {
+    "3d/model.glb": "7ea8e97d337e53b754ba051c29b7fb106e9137ce19ebc3dbdaa6ffbed5b45c52",
+    "validation/coordinates.png": "969945253088cc7c0dfec13ec6ace2b6ea6cb53ec58ec3166fcd37c277cde187",
+    "2d/original/top_view_1024.webp": "cc98cc998511435a7924633513580788e1e6dce75fab3d7634091c10821c5bb1",
+    "2d/brown/top_view_1024.webp": "b6f9d6241ab51b894e36c2e8b83eb0471c4bafbda46e781df047762a27feb6e4",
+    "2d/silver/top_view_1024.webp": "320b0721b1d17d06d3d17eeebfff3e4222cb1129b97a30aa6646a5ead23b6006"
+  }
+}

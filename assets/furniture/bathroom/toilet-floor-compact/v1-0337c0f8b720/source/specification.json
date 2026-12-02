@@ -1,0 +1,74 @@
+{
+  "asset_id": "toilet-floor-compact",
+  "name": "Унитаз-компакт напольный",
+  "category": "bathroom",
+  "catalog_category": "Ванная",
+  "type": "toilet",
+  "dimensions": {
+    "width_mm": 370.0,
+    "depth_mm": 657.0,
+    "height_mm": 807.8
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 600,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Белый глянец",
+      "color": "#f4f3ef",
+      "roughness": 0.07
+    },
+    {
+      "id": "matte-white",
+      "name": "Белый матовый",
+      "color": "#eceae5",
+      "roughness": 0.45
+    },
+    {
+      "id": "black-matte",
+      "name": "Чёрный матовый",
+      "color": "#2a2a2c",
+      "roughness": 0.5
+    },
+    {
+      "id": "grey-stone",
+      "name": "Серый камень",
+      "color": "#9c9a95",
+      "roughness": 0.55
+    },
+    {
+      "id": "beige",
+      "name": "Бежевый",
+      "color": "#d8ccb8",
+      "roughness": 0.3
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-0337c0f8b720",
+  "tags": [
+    "напольный",
+    "компакт",
+    "бачок",
+    "микролифт"
+  ],
+  "style": "modern",
+  "description_ru": "Напольный унитаз-компакт с бачком и двухрежимной кнопкой смыва, сиденье с микролифтом. Глянцевая санфаянсовая керамика.",
+  "sources": [
+    "procedural"
+  ],
+  "nodes": [],
+  "notes": "Close-coupled floor toilet: lofted pedestal/bowl, slim seat with closed lid, cistern with dual-flush chrome button. `primary` = ceramic."
+}

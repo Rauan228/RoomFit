@@ -1,0 +1,13 @@
+{
+  "asset_id": "nightstand-classic",
+  "generation_version": "v1-21e0e9b3778e",
+  "files": {
+    "3d/model.glb": "8d03a445c4890565776c88311ee38e778558e3b48b72fefe70e06c27b06af830",
+    "validation/coordinates.png": "0574cb1197f69ad250d9b236280b525ea8844073e9c2447970a893e0297ccd8c",
+    "2d/original/top_view_1024.webp": "68263b6b92921d3218d55dd14199848936dd86a9b0f3b90ec53a8cb9fbcebaf6",
+    "2d/oak/top_view_1024.webp": "b5b9a09e8d8b0d19073f2583004a13c8678c3abdc234dafc0786096fdee46cd5",
+    "2d/white/top_view_1024.webp": "c5e853d155663884925defcc982e28d13f24d3c5fe581aa941898467cd29ca0d",
+    "2d/graphite/top_view_1024.webp": "3d5bd5c83186af32c734b67e92def487ef3bd168ca73c72278193d3a8744f10a",
+    "2d/sage/top_view_1024.webp": "5460188c22461fa83bab116f22dba4463adbc08eab9d6b60e99747a352d6abfe"
+  }
+}

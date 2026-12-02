@@ -1,0 +1,14 @@
+{
+  "asset_id": "kitchen-wall-60",
+  "generation_version": "v1-22985880c570",
+  "files": {
+    "3d/model.glb": "86d1e286fa91594ee6bbc51ce9f18b442da3603060d9dcd3969af16936ed2d01",
+    "validation/coordinates.png": "e5fbc67a94c539a5259684571416fc8fe5c40327b4858467cd89927fcf2d37c9",
+    "2d/original/top_view_1024.webp": "49b4fbc1433d69a32d60e629b2eba343a00bf2b47a898f2d086e0055b7e35e97",
+    "2d/graphite/top_view_1024.webp": "87328ab44a6059c1156f5a9c45694151d9befcd3f58912f88f72f3e462d17c4b",
+    "2d/oak/top_view_1024.webp": "c9693720dcf874bcac69969f57bd249ca4c4735a0d8b3c8912711f4d14ca1e86",
+    "2d/sage/top_view_1024.webp": "d6d7fb0d7b37797abb8349d0b2f37ed7f6cf5d472ef4127cd679c6868d95c506",
+    "2d/navy/top_view_1024.webp": "c45bffec90c2eea38625ae12f01cbbc285601123de1c947888d2d684034b39b5",
+    "2d/cashmere/top_view_1024.webp": "79c168db24774f15e2accb0b9f24b9d09e7d36e23866a2c2f844155393e81112"
+  }
+}

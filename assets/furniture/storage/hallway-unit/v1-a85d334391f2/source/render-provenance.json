@@ -1,0 +1,14 @@
+{
+  "asset_id": "hallway-unit",
+  "generation_version": "v1-a85d334391f2",
+  "files": {
+    "3d/model.glb": "3a18507e14ba20d136c56cae0dba45d612128c8d8ed191b2aea7eac12e6dcfb7",
+    "validation/coordinates.png": "9821b40e75d4fd3bb80c90c8fa5d1d3dea8d7bb13ac4b1f66e1ed3b1672c9ee6",
+    "2d/original/top_view_1024.webp": "050185a8d653e66b8744a640724b776afe97125ac60bb14ec2b7ec938967b97a",
+    "2d/white/top_view_1024.webp": "50a5bc9246517229776e1aa6c2fcf78a376b2d691e2d6b275d03b75d7eaa6222",
+    "2d/walnut/top_view_1024.webp": "15bdff13ec89bc52fc81d0ab57b00c9be777d82917dfc09a28290bba5f87c864",
+    "2d/graphite/top_view_1024.webp": "73782f2e18e5ce5d4bfef86d65940f94283312b128979fc09172fb982a0ccb83",
+    "2d/sonoma/top_view_1024.webp": "508f74712eefd78e5740dd2a6e15a41b97b8db65f376433f544369cf0d128508",
+    "2d/sage/top_view_1024.webp": "aa6c0280af01f54a923d4f707aae4945fa93e134c62743ffc841b5787fa6388a"
+  }
+}

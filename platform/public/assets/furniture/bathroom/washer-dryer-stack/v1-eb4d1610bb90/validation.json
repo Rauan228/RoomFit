@@ -1,0 +1,75 @@
+{
+  "asset_id": "washer-dryer-stack",
+  "generation_version": "v1-eb4d1610bb90",
+  "status": "approved",
+  "checks": {
+    "renderer_provenance": true,
+    "dimensions": true,
+    "pivot": true,
+    "silhouettes": true,
+    "variant_geometry": true,
+    "orientation_not_mirrored": true,
+    "material": true,
+    "rotation": true,
+    "geometry_budget": true,
+    "valid_footprints": true,
+    "structural_parts_connected": true
+  },
+  "dimension_error_mm": 4.8e-05,
+  "pivot_error_mm": 7e-06,
+  "material_error": 0.0,
+  "coordinate_pass_max_error": 0.004368,
+  "triangles": 8888,
+  "glb_bytes": 106508,
+  "model_sha256": "536cd51eef893eaf6713c5747245347e5206c7304b3c50568cd60b754f725736",
+  "variants": [
+    {
+      "id": "original",
+      "silhouette_iou": 0.99813,
+      "transparent_background": true,
+      "geometry_mask_sha256": "ef5621b7a6dbc80b1961c6b381eaa57b325589e97be00a2e13e0af4becd1a0f4"
+    },
+    {
+      "id": "silver",
+      "silhouette_iou": 0.99813,
+      "transparent_background": true,
+      "geometry_mask_sha256": "ef5621b7a6dbc80b1961c6b381eaa57b325589e97be00a2e13e0af4becd1a0f4"
+    },
+    {
+      "id": "graphite",
+      "silhouette_iou": 0.99813,
+      "transparent_background": true,
+      "geometry_mask_sha256": "ef5621b7a6dbc80b1961c6b381eaa57b325589e97be00a2e13e0af4becd1a0f4"
+    },
+    {
+      "id": "black",
+      "silhouette_iou": 0.99813,
+      "transparent_background": true,
+      "geometry_mask_sha256": "ef5621b7a6dbc80b1961c6b381eaa57b325589e97be00a2e13e0af4becd1a0f4"
+    }
+  ],
+  "rotations": [
+    {
+      "angle": 0,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 45,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 90,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 180,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 270,
+      "max_error_mm": 0.0
+    }
+  ],
+  "renderer": "Blender orthographic / transparent / no ground shadow",
+  "blender_version": "4.5.14 LTS"
+}

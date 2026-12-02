@@ -1,0 +1,536 @@
+{
+  "asset_id": "kitchen-dishwasher-60",
+  "name": "Посудомоечная машина 60 см, частично встраиваемая",
+  "category": "kitchen",
+  "catalog_category": "Кухня",
+  "type": "kitchen",
+  "dimensions": {
+    "width_mm": 600.0,
+    "depth_mm": 600.0,
+    "height_mm": 870.0
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 1100,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Белый матовый",
+      "color": "#ebe9e3",
+      "roughness": 0.62,
+      "top_2d": "2d/original/top_view_512.webp",
+      "top_128": "2d/original/top_view_128.webp",
+      "top_256": "2d/original/top_view_256.webp",
+      "top_1024": "2d/original/top_view_1024.webp"
+    },
+    {
+      "id": "graphite",
+      "name": "Графит",
+      "color": "#45484c",
+      "roughness": 0.58,
+      "top_2d": "2d/graphite/top_view_512.webp",
+      "top_128": "2d/graphite/top_view_128.webp",
+      "top_256": "2d/graphite/top_view_256.webp",
+      "top_1024": "2d/graphite/top_view_1024.webp"
+    },
+    {
+      "id": "oak",
+      "name": "Дуб натуральный",
+      "color": "#b48a5e",
+      "roughness": 0.66,
+      "top_2d": "2d/oak/top_view_512.webp",
+      "top_128": "2d/oak/top_view_128.webp",
+      "top_256": "2d/oak/top_view_256.webp",
+      "top_1024": "2d/oak/top_view_1024.webp"
+    },
+    {
+      "id": "sage",
+      "name": "Шалфей",
+      "color": "#9aa58c",
+      "roughness": 0.6,
+      "top_2d": "2d/sage/top_view_512.webp",
+      "top_128": "2d/sage/top_view_128.webp",
+      "top_256": "2d/sage/top_view_256.webp",
+      "top_1024": "2d/sage/top_view_1024.webp"
+    },
+    {
+      "id": "navy",
+      "name": "Тёмно-синий",
+      "color": "#2f3c52",
+      "roughness": 0.55,
+      "top_2d": "2d/navy/top_view_512.webp",
+      "top_128": "2d/navy/top_view_128.webp",
+      "top_256": "2d/navy/top_view_256.webp",
+      "top_1024": "2d/navy/top_view_1024.webp"
+    },
+    {
+      "id": "cashmere",
+      "name": "Кашемир",
+      "color": "#cfc3b1",
+      "roughness": 0.6,
+      "top_2d": "2d/cashmere/top_view_512.webp",
+      "top_128": "2d/cashmere/top_view_128.webp",
+      "top_256": "2d/cashmere/top_view_256.webp",
+      "top_1024": "2d/cashmere/top_view_1024.webp"
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-7fc771d9cf7a",
+  "tags": [
+    "посудомойка",
+    "60 см",
+    "встраиваемая",
+    "панель управления"
+  ],
+  "style": "modern",
+  "description_ru": "Частично встраиваемая посудомоечная машина 60 см: стальная панель управления сверху, дверца в цвет фасадов.",
+  "type_proposed": "dishwasher",
+  "sources": [
+    "polyhaven:ash_veneer",
+    "procedural"
+  ],
+  "nodes": [
+    "door_0"
+  ],
+  "assets": {
+    "model_3d": "3d/model.glb",
+    "top_2d": "2d/original/top_view_512.webp",
+    "technical_2d": "2d/technical.svg",
+    "preview": "previews/isometric.webp",
+    "comparison": "comparison.jpg"
+  },
+  "top_frame_mm": {
+    "frame_width_mm": 604.8000454902649,
+    "frame_depth_mm": 604.8000454902649
+  },
+  "footprints": {
+    "visual": [
+      {
+        "outer": [
+          {
+            "x": 0,
+            "y": 0
+          },
+          {
+            "x": 0,
+            "y": 1
+          },
+          {
+            "x": 1,
+            "y": 1
+          },
+          {
+            "x": 1,
+            "y": 0
+          }
+        ],
+        "holes": []
+      }
+    ],
+    "collision": [
+      {
+        "outer": [
+          {
+            "x": 0,
+            "y": 0
+          },
+          {
+            "x": 0,
+            "y": 1
+          },
+          {
+            "x": 1,
+            "y": 1
+          },
+          {
+            "x": 1,
+            "y": 0
+          }
+        ],
+        "holes": []
+      }
+    ],
+    "volumes": [
+      {
+        "min_height_mm": 0.0,
+        "max_height_mm": 109.0,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.00167,
+                "y": 0.83917
+              },
+              {
+                "x": 0.99583,
+                "y": 0.84167
+              },
+              {
+                "x": 0.99833,
+                "y": 0.0525
+              },
+              {
+                "x": 0.00417,
+                "y": 0.05
+              }
+            ],
+            "holes": []
+          }
+        ]
+      },
+      {
+        "min_height_mm": 112.0,
+        "max_height_mm": 828.5,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.005,
+                "y": 0.03378
+              },
+              {
+                "x": 0.00583,
+                "y": 0.96167
+              },
+              {
+                "x": 0.99652,
+                "y": 0.96069
+              },
+              {
+                "x": 0.99622,
+                "y": 0.035
+              }
+            ],
+            "holes": []
+          }
+        ]
+      },
+      {
+        "min_height_mm": 783.0,
+        "max_height_mm": 807.0,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.12522,
+                "y": 0.96583
+              },
+              {
+                "x": 0.24,
+                "y": 0.96667
+              },
+              {
+                "x": 0.24167,
+                "y": 0.96333
+              },
+              {
+                "x": 0.12667,
+                "y": 0.96167
+              }
+            ],
+            "holes": []
+          },
+          {
+            "outer": [
+              {
+                "x": 0.72667,
+                "y": 0.965
+              },
+              {
+                "x": 0.765,
+                "y": 0.96667
+              },
+              {
+                "x": 0.76667,
+                "y": 0.96333
+              },
+              {
+                "x": 0.72833,
+                "y": 0.96167
+              }
+            ],
+            "holes": []
+          },
+          {
+            "outer": [
+              {
+                "x": 0.78667,
+                "y": 0.96333
+              },
+              {
+                "x": 0.78833,
+                "y": 0.96667
+              },
+              {
+                "x": 0.82667,
+                "y": 0.965
+              },
+              {
+                "x": 0.825,
+                "y": 0.96167
+              }
+            ],
+            "holes": []
+          },
+          {
+            "outer": [
+              {
+                "x": 0.66667,
+                "y": 0.965
+              },
+              {
+                "x": 0.705,
+                "y": 0.96667
+              },
+              {
+                "x": 0.70667,
+                "y": 0.96333
+              },
+              {
+                "x": 0.66833,
+                "y": 0.96167
+              }
+            ],
+            "holes": []
+          },
+          {
+            "outer": [
+              {
+                "x": 0.60667,
+                "y": 0.96333
+              },
+              {
+                "x": 0.60833,
+                "y": 0.96667
+              },
+              {
+                "x": 0.64667,
+                "y": 0.965
+              },
+              {
+                "x": 0.645,
+                "y": 0.96167
+              }
+            ],
+            "holes": []
+          },
+          {
+            "outer": [
+              {
+                "x": 0.54667,
+                "y": 0.965
+              },
+              {
+                "x": 0.585,
+                "y": 0.96667
+              },
+              {
+                "x": 0.58667,
+                "y": 0.96333
+              },
+              {
+                "x": 0.54833,
+                "y": 0.96167
+              }
+            ],
+            "holes": []
+          }
+        ]
+      },
+      {
+        "min_height_mm": 790.5,
+        "max_height_mm": 799.5,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.21167,
+                "y": 0.96617
+              },
+              {
+                "x": 0.155,
+                "y": 0.96783
+              },
+              {
+                "x": 0.21167,
+                "y": 0.96783
+              }
+            ],
+            "holes": []
+          }
+        ]
+      },
+      {
+        "min_height_mm": 832.0,
+        "max_height_mm": 870.0,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "holes": []
+          }
+        ]
+      },
+      {
+        "min_height_mm": 115.5,
+        "max_height_mm": 758.5,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.0055,
+                "y": 0.92667
+              },
+              {
+                "x": 0.0055,
+                "y": 0.95667
+              },
+              {
+                "x": 0.9975,
+                "y": 0.95367
+              },
+              {
+                "x": 0.9945,
+                "y": 0.92667
+              }
+            ],
+            "holes": []
+          }
+        ]
+      },
+      {
+        "min_height_mm": 704.5,
+        "max_height_mm": 715.5,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.23553,
+                "y": 0.9978
+              },
+              {
+                "x": 0.75917,
+                "y": 1
+              },
+              {
+                "x": 0.76667,
+                "y": 0.99083
+              },
+              {
+                "x": 0.75917,
+                "y": 0.98333
+              },
+              {
+                "x": 0.24083,
+                "y": 0.98333
+              },
+              {
+                "x": 0.23333,
+                "y": 0.99083
+              }
+            ],
+            "holes": []
+          },
+          {
+            "outer": [
+              {
+                "x": 0.7275,
+                "y": 0.95583
+              },
+              {
+                "x": 0.72917,
+                "y": 0.9825
+              },
+              {
+                "x": 0.74417,
+                "y": 0.9825
+              },
+              {
+                "x": 0.74583,
+                "y": 0.95583
+              }
+            ],
+            "holes": []
+          },
+          {
+            "outer": [
+              {
+                "x": 0.25684,
+                "y": 0.9825
+              },
+              {
+                "x": 0.27083,
+                "y": 0.9825
+              },
+              {
+                "x": 0.2725,
+                "y": 0.95583
+              },
+              {
+                "x": 0.25417,
+                "y": 0.95583
+              }
+            ],
+            "holes": []
+          }
+        ]
+      }
+    ],
+    "technical_features": [],
+    "clearance_zones": [
+      {
+        "kind": "front_access",
+        "depth_mm": 1100,
+        "points": [
+          {
+            "x": 0,
+            "y": 1
+          },
+          {
+            "x": 1,
+            "y": 1
+          },
+          {
+            "x": 1,
+            "y": 2.833333333333333
+          },
+          {
+            "x": 0,
+            "y": 2.833333333333333
+          }
+        ]
+      }
+    ]
+  },
+  "validation_status": "approved",
+  "triangles": 1836,
+  "glb_bytes": 238940
+}

@@ -1,0 +1,87 @@
+{
+  "asset_id": "sofa-chesterfield",
+  "name": "Диван «честерфилд», кожа",
+  "category": "sofas",
+  "catalog_category": "Диваны",
+  "type": "sofa",
+  "dimensions": {
+    "width_mm": 2225.8,
+    "depth_mm": 943.7,
+    "height_mm": 780.5
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 600,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Коньячная кожа",
+      "color": "#6b3b22",
+      "roughness": 0.7
+    },
+    {
+      "id": "oxblood",
+      "name": "Бордо",
+      "color": "#5a1f1c",
+      "roughness": 0.65
+    },
+    {
+      "id": "black",
+      "name": "Чёрная",
+      "color": "#262321",
+      "roughness": 0.6
+    },
+    {
+      "id": "tan",
+      "name": "Светло-коричневая",
+      "color": "#9a6a40",
+      "roughness": 0.7
+    },
+    {
+      "id": "bottle",
+      "name": "Бутылочный зелёный",
+      "color": "#2c4a3a",
+      "roughness": 0.65
+    },
+    {
+      "id": "ivory",
+      "name": "Слоновая кость",
+      "color": "#d9cfbd",
+      "roughness": 0.7
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-ff858c9c3d36",
+  "tags": [
+    "классический",
+    "каретная стяжка",
+    "кожа",
+    "трёхместный"
+  ],
+  "style": "classic",
+  "description_ru": "Классический трёхместный диван с каретной стяжкой на спинке и подлокотниках одной высоты, скруглёнными подлокотниками-валиками и точёными ножками. Обивка — кожа.",
+  "sources": [
+    "polyhaven:brown_leather",
+    "polyhaven:walnut_veneer",
+    "procedural"
+  ],
+  "nodes": [
+    "cushion_seat_1",
+    "cushion_seat_2",
+    "cushion_seat_3",
+    "frame",
+    "legs"
+  ]
+}

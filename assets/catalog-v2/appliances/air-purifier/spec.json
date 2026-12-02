@@ -1,0 +1,55 @@
+{
+ "asset_id": "air-purifier",
+ "name": "Очиститель воздуха напольный, круговой забор воздуха",
+ "catalog_category": "Техника",
+ "type": "lamp",
+ "type_proposed": "air-purifier",
+ "dimensions": {
+  "width_mm": 250,
+  "depth_mm": 250,
+  "height_mm": 555
+ },
+ "installation": "floor",
+ "elevation_mm": 0,
+ "clearance_mm": 300,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Белый",
+   "color": "#f2f2f0",
+   "roughness": 0.38
+  }
+ ],
+ "tags": [
+  "очиститель воздуха",
+  "HEPA",
+  "умный дом",
+  "Xiaomi"
+ ],
+ "style": "minimal",
+ "description_ru": "Напольный очиститель воздуха 25×25×55,5 см: колонна со скруглёнными углами, перфорированный корпус для забора воздуха по кругу, круглая решётка выхода сверху с OLED-дисплеем.",
+ "license": "CC0-1.0",
+ "sources": [
+  "procedural"
+ ],
+ "inspiration": "Xiaomi Smart Air Purifier 4: white rounded-square column, 360° perforated intake, circular top outlet grille with round display.",
+ "tris": 6574,
+ "bytes": 184932,
+ "nodes": [],
+ "reference": {
+  "brand": "Xiaomi",
+  "model": "Smart Air Purifier 4 (AC-M16-SC)",
+  "url": "https://www.mi.com/global/product/xiaomi-smart-air-purifier-4/specs"
+ },
+ "mounting": "freestanding",
+ "materials": [
+  "primary",
+  "intake",
+  "dark",
+  "outlet_grille",
+  "display",
+  "rubber"
+ ],
+ "notes": "",
+ "generator": "asset_factory/catalog_v2/appliances/build.py"
+}

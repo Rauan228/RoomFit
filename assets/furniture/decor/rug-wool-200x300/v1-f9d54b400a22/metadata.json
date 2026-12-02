@@ -1,0 +1,246 @@
+{
+  "asset_id": "rug-wool-200x300",
+  "name": "Ковёр шерстяной 200×300",
+  "category": "decor",
+  "catalog_category": "Декор",
+  "type": "rug",
+  "dimensions": {
+    "width_mm": 3000.0,
+    "depth_mm": 2000.1,
+    "height_mm": 12.8
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 0,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Натуральный",
+      "color": "#d8ccb8",
+      "roughness": 0.95,
+      "top_2d": "2d/original/top_view_512.webp",
+      "top_128": "2d/original/top_view_128.webp",
+      "top_256": "2d/original/top_view_256.webp",
+      "top_1024": "2d/original/top_view_1024.webp"
+    },
+    {
+      "id": "grey",
+      "name": "Серый меланж",
+      "color": "#a9a7a2",
+      "roughness": 0.95,
+      "top_2d": "2d/grey/top_view_512.webp",
+      "top_128": "2d/grey/top_view_128.webp",
+      "top_256": "2d/grey/top_view_256.webp",
+      "top_1024": "2d/grey/top_view_1024.webp"
+    },
+    {
+      "id": "sand",
+      "name": "Песок",
+      "color": "#cdb48f",
+      "roughness": 0.95,
+      "top_2d": "2d/sand/top_view_512.webp",
+      "top_128": "2d/sand/top_view_128.webp",
+      "top_256": "2d/sand/top_view_256.webp",
+      "top_1024": "2d/sand/top_view_1024.webp"
+    },
+    {
+      "id": "charcoal",
+      "name": "Уголь",
+      "color": "#55575a",
+      "roughness": 0.95,
+      "top_2d": "2d/charcoal/top_view_512.webp",
+      "top_128": "2d/charcoal/top_view_128.webp",
+      "top_256": "2d/charcoal/top_view_256.webp",
+      "top_1024": "2d/charcoal/top_view_1024.webp"
+    },
+    {
+      "id": "terracotta",
+      "name": "Терракота",
+      "color": "#b67a5e",
+      "roughness": 0.95,
+      "top_2d": "2d/terracotta/top_view_512.webp",
+      "top_128": "2d/terracotta/top_view_128.webp",
+      "top_256": "2d/terracotta/top_view_256.webp",
+      "top_1024": "2d/terracotta/top_view_1024.webp"
+    },
+    {
+      "id": "sage",
+      "name": "Шалфей",
+      "color": "#a3ad98",
+      "roughness": 0.95,
+      "top_2d": "2d/sage/top_view_512.webp",
+      "top_128": "2d/sage/top_view_128.webp",
+      "top_256": "2d/sage/top_view_256.webp",
+      "top_1024": "2d/sage/top_view_1024.webp"
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-f9d54b400a22",
+  "tags": [
+    "ковёр",
+    "шерсть",
+    "короткий ворс",
+    "200x300",
+    "кайма"
+  ],
+  "style": "modern",
+  "description_ru": "Шерстяной ковёр с коротким ворсом 12 мм, вырезанной тональной двойной каймой и обшитым краем.",
+  "sources": [
+    "polyhaven:cotton_jersey",
+    "procedural"
+  ],
+  "nodes": [
+    "rug"
+  ],
+  "assets": {
+    "model_3d": "3d/model.glb",
+    "top_2d": "2d/original/top_view_512.webp",
+    "technical_2d": "2d/technical.svg",
+    "preview": "previews/isometric.webp",
+    "comparison": "comparison.jpg"
+  },
+  "top_frame_mm": {
+    "frame_width_mm": 3024.0001678466797,
+    "frame_depth_mm": 2016.984462738037
+  },
+  "footprints": {
+    "visual": [
+      {
+        "outer": [
+          {
+            "x": 0,
+            "y": 0
+          },
+          {
+            "x": 0,
+            "y": 1
+          },
+          {
+            "x": 1,
+            "y": 1
+          },
+          {
+            "x": 1,
+            "y": 0
+          }
+        ],
+        "holes": []
+      }
+    ],
+    "collision": [
+      {
+        "outer": [
+          {
+            "x": 0,
+            "y": 0
+          },
+          {
+            "x": 0,
+            "y": 1
+          },
+          {
+            "x": 1,
+            "y": 1
+          },
+          {
+            "x": 1,
+            "y": 0
+          }
+        ],
+        "holes": []
+      }
+    ],
+    "volumes": [
+      {
+        "min_height_mm": 11.17,
+        "max_height_mm": 12.818,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.00427,
+                "y": 0.0064
+              },
+              {
+                "x": 0.00427,
+                "y": 0.9936
+              },
+              {
+                "x": 0.99573,
+                "y": 0.9936
+              },
+              {
+                "x": 0.99573,
+                "y": 0.0064
+              }
+            ],
+            "holes": []
+          }
+        ]
+      },
+      {
+        "min_height_mm": 0.0,
+        "max_height_mm": 12.635,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              }
+            ],
+            "holes": [
+              [
+                {
+                  "x": 0.99573,
+                  "y": 0.9936
+                },
+                {
+                  "x": 0.00427,
+                  "y": 0.9936
+                },
+                {
+                  "x": 0.00427,
+                  "y": 0.0064
+                },
+                {
+                  "x": 0.99573,
+                  "y": 0.0064
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "technical_features": [],
+    "clearance_zones": []
+  },
+  "validation_status": "approved",
+  "triangles": 16050,
+  "glb_bytes": 228412
+}

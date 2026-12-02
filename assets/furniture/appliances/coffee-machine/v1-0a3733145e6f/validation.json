@@ -1,0 +1,63 @@
+{
+  "asset_id": "coffee-machine",
+  "generation_version": "v1-0a3733145e6f",
+  "status": "approved",
+  "checks": {
+    "renderer_provenance": true,
+    "dimensions": true,
+    "pivot": true,
+    "silhouettes": true,
+    "variant_geometry": true,
+    "orientation_not_mirrored": true,
+    "material": true,
+    "rotation": true,
+    "geometry_budget": true,
+    "valid_footprints": true,
+    "structural_parts_connected": true
+  },
+  "dimension_error_mm": 0.024209,
+  "pivot_error_mm": 0.000121,
+  "material_error": 0.0,
+  "coordinate_pass_max_error": 0.004368,
+  "triangles": 4560,
+  "glb_bytes": 177292,
+  "model_sha256": "5c36d167246e26e8ea590357fc67259f928d784cbc619ad85c50c88be9e339de",
+  "variants": [
+    {
+      "id": "original",
+      "silhouette_iou": 0.9969,
+      "transparent_background": true,
+      "geometry_mask_sha256": "c034256b9210d771082740e85f655d6d54d4d8416f163af672a6506a19ad94b3"
+    },
+    {
+      "id": "silver-black",
+      "silhouette_iou": 0.9969,
+      "transparent_background": true,
+      "geometry_mask_sha256": "c034256b9210d771082740e85f655d6d54d4d8416f163af672a6506a19ad94b3"
+    }
+  ],
+  "rotations": [
+    {
+      "angle": 0,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 45,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 90,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 180,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 270,
+      "max_error_mm": 0.0
+    }
+  ],
+  "renderer": "Blender orthographic / transparent / no ground shadow",
+  "blender_version": "4.5.14 LTS"
+}

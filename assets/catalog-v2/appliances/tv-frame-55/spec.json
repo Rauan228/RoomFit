@@ -1,0 +1,81 @@
+{
+ "asset_id": "tv-frame-55",
+ "name": "Телевизор-картина 55\" настенный, рама",
+ "catalog_category": "Техника",
+ "type": "wall-shelf",
+ "type_proposed": "tv",
+ "dimensions": {
+  "width_mm": 1238,
+  "depth_mm": 25,
+  "height_mm": 709
+ },
+ "installation": "wall",
+ "elevation_mm": 900,
+ "clearance_mm": 0,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Белая рамка",
+   "color": "#efede8",
+   "roughness": 0.55
+  },
+  {
+   "id": "black",
+   "name": "Чёрная рамка",
+   "color": "#1e1f21",
+   "roughness": 0.5
+  },
+  {
+   "id": "teak",
+   "name": "Тик",
+   "color": "#9a6b44",
+   "roughness": 0.55
+  },
+  {
+   "id": "beige",
+   "name": "Бежевая рамка",
+   "color": "#d9ccb4",
+   "roughness": 0.55
+  },
+  {
+   "id": "brown",
+   "name": "Коричневая рамка",
+   "color": "#5b4231",
+   "roughness": 0.55
+  }
+ ],
+ "tags": [
+  "телевизор",
+  "55 дюймов",
+  "телевизор-картина",
+  "настенный",
+  "QLED",
+  "Samsung"
+ ],
+ "style": "modern",
+ "description_ru": "Телевизор-картина 55\" 123,8×70,9×2,5 см, вплотную к стене: сменная магнитная рамка, матовый антибликовый экран в режиме «Арт» (абстрактный пейзаж с паспарту).",
+ "license": "CC0-1.0",
+ "sources": [
+  "procedural"
+ ],
+ "inspiration": "Samsung The Frame LS03D 55\": flush no-gap wall mount, magnetic square-profile bezel (white/teak/beige/brown/black), matte screen showing art with a digital mat.",
+ "tris": 576,
+ "bytes": 57900,
+ "nodes": [
+  "screen"
+ ],
+ "reference": {
+  "brand": "Samsung",
+  "model": "The Frame QE55LS03D",
+  "url": "https://www.samsung.com/kz_ru/tvs/the-frame/"
+ },
+ "mounting": "freestanding",
+ "materials": [
+  "screen",
+  "passepartout",
+  "back_plastic",
+  "primary"
+ ],
+ "notes": "",
+ "generator": "asset_factory/catalog_v2/appliances/build.py"
+}

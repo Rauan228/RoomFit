@@ -1,0 +1,14 @@
+{
+  "asset_id": "kitchen-base-60-shaker",
+  "generation_version": "v1-62dff51bb4b3",
+  "files": {
+    "3d/model.glb": "02f800963b91f1fe2dbc736adf3218c48176c58e349a57e5a39a2d4b9166e3fa",
+    "validation/coordinates.png": "42b0d10f5bf4bef74e4cad76b131117016f417e845df5e42f05c9e4da2c0ca02",
+    "2d/original/top_view_1024.webp": "e5e2f73ec5ba418ac1b27a8d2a98f16360d131688724493099f6eae1466d609a",
+    "2d/white/top_view_1024.webp": "105d8193cb6e3285c917ab0127ca95d43c5735f959b428be19baaa6438ab0b2c",
+    "2d/graphite/top_view_1024.webp": "ec3b1af9cb40595e024d2d95f331b9174d2081667e84cd44411d91c098536f38",
+    "2d/oak/top_view_1024.webp": "82600c3df4bd2ecafc49248c193ccc13554b506ecd24a679010c8cf20e742405",
+    "2d/navy/top_view_1024.webp": "ce4a739af1a74377c0e51cd4c2d48b3334c2a49c3e3d038d0ea84b6a038f0d31",
+    "2d/cashmere/top_view_1024.webp": "c89cae7e743aa20c17acc3caa40f5dcb46a669edf01137fb789c60738bc996dd"
+  }
+}

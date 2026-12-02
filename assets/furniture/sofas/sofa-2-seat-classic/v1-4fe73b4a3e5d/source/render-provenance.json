@@ -1,0 +1,14 @@
+{
+  "asset_id": "sofa-2-seat-classic",
+  "generation_version": "v1-4fe73b4a3e5d",
+  "files": {
+    "3d/model.glb": "a448274a0a77ca22e66b7687acfdf32350cdc4ce17350f37df4a8b27003db117",
+    "validation/coordinates.png": "0c74fc4b95cae71306cf8a56b91e2a8be23605eff4e3a76ef67531b1e52cb03a",
+    "2d/original/top_view_1024.webp": "7c699f1d47eb9ca0398281cc98cbb51eee21fcae84cf0f472d5dff3f09277b9b",
+    "2d/sand/top_view_1024.webp": "d30cefdcd90bf2cf84db2bafc51be193f3d394546d491d4e8cf24fa467eb89b3",
+    "2d/graphite/top_view_1024.webp": "2b54770318cc41fab87d7bae5b449007de62a67f3dff919338443de810d8fa0f",
+    "2d/sage/top_view_1024.webp": "cc7e24c3414734ffae168e8b60421ee83f376d2eaf6781d4288dd549795a11d9",
+    "2d/terracotta/top_view_1024.webp": "c53a8506c4d10274b6d2aa77a2efe869fa38a42eb6a3ffc59730e0ecbeec02c8",
+    "2d/navy/top_view_1024.webp": "3124903c53aa8a43efd032a3b86ac853d73b82c7b7fb5645fc8b2a8de2ef35fe"
+  }
+}

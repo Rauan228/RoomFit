@@ -1,0 +1,88 @@
+{
+  "asset_id": "bed-loft-90-desk",
+  "name": "Кровать-чердак 90×200 со столом",
+  "catalog_category": "Кровати",
+  "type": "bed",
+  "type_proposed": "loft-bed",
+  "dimensions": {
+    "width_mm": 2080,
+    "depth_mm": 1051,
+    "height_mm": 1860
+  },
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 800,
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Белый",
+      "color": "#efebe4",
+      "roughness": 0.55
+    },
+    {
+      "id": "oak",
+      "name": "Дуб",
+      "color": "#b48d62",
+      "roughness": 0.6
+    },
+    {
+      "id": "grey",
+      "name": "Серый",
+      "color": "#8f8f8c",
+      "roughness": 0.55
+    },
+    {
+      "id": "black",
+      "name": "Чёрный",
+      "color": "#2b2826",
+      "roughness": 0.5
+    },
+    {
+      "id": "sage",
+      "name": "Шалфей",
+      "color": "#9caa90",
+      "roughness": 0.55
+    },
+    {
+      "id": "walnut",
+      "name": "Орех",
+      "color": "#6a4a34",
+      "roughness": 0.55
+    }
+  ],
+  "tags": [
+    "чердак",
+    "90×200",
+    "детская",
+    "подростковая",
+    "со столом",
+    "лестница"
+  ],
+  "style": "modern",
+  "description_ru": "Кровать-чердак 90×200 с рабочим столом и открытым стеллажом под спальным местом, лестница сбоку.",
+  "license": "CC0-1.0",
+  "sources": [
+    "polyhaven:cotton_jersey",
+    "polyhaven:oak_veneer_01",
+    "polyhaven:rough_linen",
+    "polyhaven:white_oak_veneer",
+    "procedural"
+  ],
+  "inspiration": "loft bed with a full-length desk and open shelving underneath",
+  "tris": 35584,
+  "bytes": 541864,
+  "nodes": [
+    "bed"
+  ],
+  "materials": [
+    "primary",
+    "desk_top",
+    "book_0",
+    "book_1",
+    "book_2",
+    "book_3",
+    "book_4",
+    "sheet",
+    "cover"
+  ]
+}

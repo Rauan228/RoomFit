@@ -1,0 +1,75 @@
+{
+  "asset_id": "kitchen-wall-open-30",
+  "generation_version": "v1-c2a213132b61",
+  "status": "approved",
+  "checks": {
+    "renderer_provenance": true,
+    "dimensions": true,
+    "pivot": true,
+    "silhouettes": true,
+    "variant_geometry": true,
+    "orientation_not_mirrored": true,
+    "material": true,
+    "rotation": true,
+    "geometry_budget": true,
+    "valid_footprints": true,
+    "structural_parts_connected": true
+  },
+  "dimension_error_mm": 2.9e-05,
+  "pivot_error_mm": 0.0,
+  "material_error": 0.0,
+  "coordinate_pass_max_error": 0.004368,
+  "triangles": 2452,
+  "glb_bytes": 282060,
+  "model_sha256": "bafd60bd3e7de0e09bdc7ed00e3f4b5d3c58e29e5303d747fe650172c73446ee",
+  "variants": [
+    {
+      "id": "original",
+      "silhouette_iou": 0.99804,
+      "transparent_background": true,
+      "geometry_mask_sha256": "e36b1b48a37d80cfc7114874729a7de12c3b164e7cae91ef7210c62f9944ee7e"
+    },
+    {
+      "id": "white",
+      "silhouette_iou": 0.99804,
+      "transparent_background": true,
+      "geometry_mask_sha256": "e36b1b48a37d80cfc7114874729a7de12c3b164e7cae91ef7210c62f9944ee7e"
+    },
+    {
+      "id": "walnut",
+      "silhouette_iou": 0.99804,
+      "transparent_background": true,
+      "geometry_mask_sha256": "e36b1b48a37d80cfc7114874729a7de12c3b164e7cae91ef7210c62f9944ee7e"
+    },
+    {
+      "id": "black",
+      "silhouette_iou": 0.99804,
+      "transparent_background": true,
+      "geometry_mask_sha256": "e36b1b48a37d80cfc7114874729a7de12c3b164e7cae91ef7210c62f9944ee7e"
+    }
+  ],
+  "rotations": [
+    {
+      "angle": 0,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 45,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 90,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 180,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 270,
+      "max_error_mm": 0.0
+    }
+  ],
+  "renderer": "Blender orthographic / transparent / no ground shadow",
+  "blender_version": "4.5.14 LTS"
+}

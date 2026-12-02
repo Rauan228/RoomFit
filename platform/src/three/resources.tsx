@@ -7,6 +7,7 @@ import {
 } from "react";
 import { useThree } from "@react-three/fiber";
 import {
+  BufferAttribute,
   BoxGeometry,
   CylinderGeometry,
   Group,
@@ -25,6 +26,7 @@ import {
 } from "three";
 import { GLTFLoader, type GLTF } from "three/addons/loaders/GLTFLoader.js";
 import { mergeGeometries } from "three/addons/utils/BufferGeometryUtils.js";
+import { MeshoptDecoder } from "three/addons/libs/meshopt_decoder.module.js";
 import type { Room } from "@roomfit/core";
 
 class SceneResources {
@@ -58,7 +60,8 @@ class SceneResources {
       const entry: { promise: Promise<GLTF>; value?: GLTF; failed?: boolean } =
         { promise: Promise.resolve(null as unknown as GLTF) };
       entry.promise = new Promise((resolve, reject) =>
-        new GLTFLoader().load(
+        // catalog models are meshopt-compressed (EXT_meshopt_compression)
+        new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).load(
           url,
           (value) => {
             value.scene = mergeByMaterial(value.scene);
@@ -87,11 +90,7 @@ class SceneResources {
     collision = false,
   ) {
     // Wood grain and weave are viewed at grazing angles: filter them anisotropically.
-    for (const map of [
-      original.map,
-      original.normalMap,
-      original.roughnessMap,
-    ])
+    for (const map of [original.map, original.normalMap, original.roughnessMap])
       if (map && map.anisotropy < 4) {
         map.anisotropy = 4;
         map.needsUpdate = true;
@@ -202,8 +201,7 @@ function mergeByMaterial(root: Object3D): Group {
       kept.push(mesh);
       return;
     }
-    const geometry = mesh.geometry.clone();
-    geometry.applyMatrix4(mesh.matrixWorld);
+    const geometry = bakeTransform(mesh.geometry.clone(), mesh.matrixWorld);
     const list = groups.get(mesh.material) ?? [];
     list.push(geometry);
     groups.set(mesh.material, list);
@@ -231,6 +229,47 @@ function mergeByMaterial(root: Object3D): Group {
     if (mesh.isMesh && !kept.includes(mesh)) mesh.geometry.dispose();
   });
   return merged;
+}
+/**
+ * Applies a node transform to a geometry. Quantised attributes (KHR_mesh_quantization)
+ * are widened to float first, since their normalised integer range cannot hold the
+ * transformed values; a mirroring transform also reverses the triangle winding.
+ */
+function bakeTransform(
+  geometry: BufferGeometry,
+  matrix: Object3D["matrixWorld"],
+) {
+  for (const [name, attribute] of Object.entries(geometry.attributes)) {
+    if (
+      attribute.array instanceof Float32Array &&
+      !("isInterleavedBufferAttribute" in attribute)
+    )
+      continue;
+    const size = attribute.itemSize,
+      values = new Float32Array(attribute.count * size),
+      read = [
+        attribute.getX.bind(attribute),
+        attribute.getY.bind(attribute),
+        attribute.getZ.bind(attribute),
+        attribute.getW.bind(attribute),
+      ];
+    for (let i = 0; i < attribute.count; i++)
+      for (let k = 0; k < size; k++) values[i * size + k] = read[k](i);
+    geometry.setAttribute(name, new BufferAttribute(values, size));
+  }
+  geometry.applyMatrix4(matrix);
+  if (matrix.determinant() < 0) {
+    if (!geometry.index)
+      geometry.setIndex([...Array(geometry.attributes.position.count).keys()]);
+    const index = geometry.index!;
+    for (let i = 0; i < index.count; i += 3) {
+      const b = index.getX(i + 1);
+      index.setX(i + 1, index.getX(i + 2));
+      index.setX(i + 2, b);
+    }
+    index.needsUpdate = true;
+  }
+  return geometry;
 }
 function disposeModel(model: GLTF) {
   const geometries = new Set<Mesh["geometry"]>(),

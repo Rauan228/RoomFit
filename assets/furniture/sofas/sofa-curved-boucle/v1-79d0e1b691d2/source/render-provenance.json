@@ -1,0 +1,13 @@
+{
+  "asset_id": "sofa-curved-boucle",
+  "generation_version": "v1-79d0e1b691d2",
+  "files": {
+    "3d/model.glb": "3b3b9340fd985b4a0593a5ab2b2d6e0be4a50451fb3bfa6a7bb6e0aa5031f5ef",
+    "validation/coordinates.png": "3235b7758c296ec61b6b8f14b1c213f94f13144ab282530a8ad2863c96ce64b8",
+    "2d/original/top_view_1024.webp": "c5ca7da834250ce8c0743892e4bf8bdff65d891bc633cfe9ec9e09d932d58013",
+    "2d/oat/top_view_1024.webp": "29e6c7fc5ff7e4e1d9d6438df86ee817c904059cb01bc9709b86d1aabd7b35dd",
+    "2d/cloud_grey/top_view_1024.webp": "9e13eb07ef3572bab15c52149f6c3eb1ec719b75b9d7ce269d5315e157a99e62",
+    "2d/caramel/top_view_1024.webp": "8829d26cc71a806a74410804671942c97325ad4e868876ec883a429ac1d80ff5",
+    "2d/chocolate/top_view_1024.webp": "6562bbddacddc783dedf7e670bd23f52521c04dcdc435fb3e052d350eceb1130"
+  }
+}

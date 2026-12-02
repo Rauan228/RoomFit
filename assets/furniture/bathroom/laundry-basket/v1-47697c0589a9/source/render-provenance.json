@@ -1,0 +1,13 @@
+{
+  "asset_id": "laundry-basket",
+  "generation_version": "v1-47697c0589a9",
+  "files": {
+    "3d/model.glb": "d8f0b7a562e5b81e8d218e79c04b7392a1d69fda0457b1d4a30603a1bd99d712",
+    "validation/coordinates.png": "83e9c2f4f700c582e18578071822d220dcef886cac091f6a3ce87062097c5dc3",
+    "2d/original/top_view_1024.webp": "c00b9fd8f5f8f15427dfdeffdb7c4f4e8251aa9ac3a4c3317c1c398bf67aae35",
+    "2d/light-grey/top_view_1024.webp": "18ee4bd807a7c0b049322cf49ae4802edba27b2e2ff8e420570feb30d592d950",
+    "2d/graphite/top_view_1024.webp": "608f6d9f65d225164a016e3b530e507db104b1b75def9d5ae506dda2ac8ce2a8",
+    "2d/cream/top_view_1024.webp": "61241d7634771f9a9bfb9d724ab60568d02c7e3fe232a98d2887085c2007be37",
+    "2d/olive/top_view_1024.webp": "1758b7e0b486b5089b3c1a674bf181c236cdb4b05c57a90ed7ea5895338a1bcc"
+  }
+}

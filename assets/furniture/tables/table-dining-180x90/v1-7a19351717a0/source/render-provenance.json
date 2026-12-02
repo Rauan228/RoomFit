@@ -1,0 +1,13 @@
+{
+  "asset_id": "table-dining-180x90",
+  "generation_version": "v1-7a19351717a0",
+  "files": {
+    "3d/model.glb": "e9f2d82fbee510cc020fe2c5a98760c90af5530319a05391df3deb4f4fe791fa",
+    "validation/coordinates.png": "dd7d81f308b457fdaa5e847d1dd2242ce002c4bd70c03773a6e9db60c08cfcf7",
+    "2d/original/top_view_1024.webp": "d01c3fa81d6195864698d1e777cd9ece07c62433aeadf1becf0ff41436dbc612",
+    "2d/oak/top_view_1024.webp": "50e7100762981b90aeac90c8070f9207b0fd996cae051b15eec0e40825f8d667",
+    "2d/white/top_view_1024.webp": "8d0c6414a0c6f3552a05ff416b09ff3593473f65bd84b9a04a42737c8e509ef8",
+    "2d/black/top_view_1024.webp": "5a5c90b8a2bca3cf1e3b1c49ca28e3c1dc15536ff9803edbc9a9406443655e0d",
+    "2d/grey/top_view_1024.webp": "3c48b43405050e91ff682578720e9373b3d0b0ccb4fb46421c81737750734ce6"
+  }
+}

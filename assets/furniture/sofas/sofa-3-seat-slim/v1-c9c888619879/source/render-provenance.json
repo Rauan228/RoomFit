@@ -1,0 +1,13 @@
+{
+  "asset_id": "sofa-3-seat-slim",
+  "generation_version": "v1-c9c888619879",
+  "files": {
+    "3d/model.glb": "61ef13fce17e1f2ae3dc9cd3c4813e5cf2846c9756f9b85a9c183dd2676c45e6",
+    "validation/coordinates.png": "50283b7d4b33c7bd2acf3c1ce8d9853d71faaab41c14d86b34eb27ad1d98e17b",
+    "2d/original/top_view_1024.webp": "ab443b30452003563aa0d17a9c53c1405c53035b24a3b1eeb7af50269f86b39e",
+    "2d/charcoal/top_view_1024.webp": "c7f2712ec3fca77b84b4414d971b13de8eaa1d861ae77aa7cbe2c7b7f4fe4901",
+    "2d/ivory/top_view_1024.webp": "5258258e91c0c4493256cf8460a3681f352e55a128f535a9ce5c264af813ff14",
+    "2d/ocean/top_view_1024.webp": "93c6b35e2e14a117e64f30f63740e3c1dc246aecd1aff3c058faa3254e960f10",
+    "2d/mustard/top_view_1024.webp": "19d825ecd8549948d70ce18348714996aba2286dfe7d451bd1f914cfbfb568fd"
+  }
+}

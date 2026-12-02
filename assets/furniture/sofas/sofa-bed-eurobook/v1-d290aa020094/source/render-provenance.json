@@ -1,0 +1,14 @@
+{
+  "asset_id": "sofa-bed-eurobook",
+  "generation_version": "v1-d290aa020094",
+  "files": {
+    "3d/model.glb": "b385ed294287fd10915b2ca92a3df6cc5c2ae1f0b62ec25e03287fdaf8c2ef13",
+    "validation/coordinates.png": "c982ffe29d6badab82d21ba36460e12a5c04635b239514de128bddf2168b8850",
+    "2d/original/top_view_1024.webp": "df236b532250f9f5d0a79e7270b706148bbe4cbe6a0df02125ee4ffaf763869d",
+    "2d/beige/top_view_1024.webp": "dde653236bd8315c9acc304fccd9e73fcea8c67c2ebb3c28a06b5bb8bb2ae5cc",
+    "2d/mocha/top_view_1024.webp": "c7ae2f388fb82d121f0af629a3847f98438275f29ba27a06b16d0ecc07ea0fbd",
+    "2d/emerald/top_view_1024.webp": "560cb07b7c774572b983a7670feb345f7f02f2bb9b8ab7e645952f0ab92162c0",
+    "2d/light_grey/top_view_1024.webp": "00aece0ff13a4330943c577991a18f276b2d1ca1a4322ea4c614614f5480826b",
+    "2d/blue/top_view_1024.webp": "3b5e9c2a460b8fdf57d21e68b4c0fadbabc9158e924fa9439dcda680dc261d24"
+  }
+}

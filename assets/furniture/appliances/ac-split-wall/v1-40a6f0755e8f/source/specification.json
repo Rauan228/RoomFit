@@ -1,0 +1,59 @@
+{
+  "asset_id": "ac-split-wall",
+  "name": "Кондиционер настенный, внутренний блок 9000 BTU",
+  "category": "appliances",
+  "catalog_category": "Техника",
+  "type": "wall-shelf",
+  "dimensions": {
+    "width_mm": 805.0,
+    "depth_mm": 197.5,
+    "height_mm": 284.6
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "wall",
+  "elevation_mm": 2150,
+  "clearance_mm": 300,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Белый",
+      "color": "#f4f4f1",
+      "roughness": 0.32
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-40a6f0755e8f",
+  "tags": [
+    "кондиционер",
+    "сплит-система",
+    "внутренний блок",
+    "9000 BTU",
+    "настенный",
+    "Samsung"
+  ],
+  "style": "modern",
+  "description_ru": "Внутренний блок настенной сплит-системы 80,5×19,4×28,5 см (9000 BTU, до 25 м²): глянцевая белая лицевая панель, широкие жалюзи снизу, LED-индикатор температуры справа. Высота монтажа ~2,15 м до низа блока, 15 см до потолка.",
+  "type_proposed": "air-conditioner",
+  "sources": [
+    "procedural"
+  ],
+  "nodes": [],
+  "reference": {
+    "brand": "Samsung",
+    "model": "AR09TXHQASINUA (AR35)",
+    "url": "https://www.samsung-climatesolutions.com/"
+  },
+  "notes": "",
+  "mounting": "freestanding"
+}

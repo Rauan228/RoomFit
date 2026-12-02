@@ -1,0 +1,83 @@
+{
+ "asset_id": "dresser-6-drawer",
+ "name": "Комод с шестью ящиками, 120 см",
+ "catalog_category": "Шкафы",
+ "type": "dresser",
+ "type_proposed": null,
+ "dimensions": {
+  "width_mm": 1216,
+  "depth_mm": 492,
+  "height_mm": 815
+ },
+ "installation": "floor",
+ "elevation_mm": 0,
+ "clearance_mm": 800,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Оригинальный",
+   "color": "#c9a57c",
+   "roughness": 0.55
+  },
+  {
+   "id": "white",
+   "name": "Белый матовый",
+   "color": "#ebe8e1",
+   "roughness": 0.6
+  },
+  {
+   "id": "walnut",
+   "name": "Тёплый орех",
+   "color": "#7b5639",
+   "roughness": 0.5
+  },
+  {
+   "id": "graphite",
+   "name": "Графит",
+   "color": "#4b4d50",
+   "roughness": 0.55
+  },
+  {
+   "id": "sand",
+   "name": "Песочный",
+   "color": "#c9b696",
+   "roughness": 0.6
+  },
+  {
+   "id": "sage",
+   "name": "Шалфей",
+   "color": "#9aa38c",
+   "roughness": 0.6
+  }
+ ],
+ "tags": [
+  "комод",
+  "6 ящиков",
+  "120 см",
+  "металлическое основание"
+ ],
+ "style": "modern",
+ "description_ru": "Широкий комод 120 см: шесть ящиков в две колонки, накладные торцевые ручки и стальное основание-полозья.",
+ "license": "CC0-1.0",
+ "sources": [
+  "polyhaven:oak_veneer_01",
+  "procedural"
+ ],
+ "inspiration": "generic wide six-drawer dresser on a steel sled base with edge pulls",
+ "tris": 3540,
+ "bytes": 480952,
+ "nodes": [
+  "drawer_1",
+  "drawer_2",
+  "drawer_3",
+  "drawer_4",
+  "drawer_5",
+  "drawer_6"
+ ],
+ "materials": [
+  "primary",
+  "steel_black",
+  "drawer_box"
+ ],
+ "generator": "asset_factory/catalog_v2/storage/build.py"
+}

@@ -1,0 +1,10 @@
+{
+  "asset_id": "fridge-cross-door-91",
+  "generation_version": "v1-9bd3a3137f0c",
+  "files": {
+    "3d/model.glb": "5f40727b9523c7fe7824f325032ee41c1067fccc31f6061469ea10bc8f6ef3fc",
+    "validation/coordinates.png": "56bf903681b9daa078c39729f7950e1b477bc349704d70528e18746ac72d805c",
+    "2d/original/top_view_1024.webp": "a7ea83523e37d4f960cbfcafed08153c4558bacc4d78ef3496f054060bf2ca2f",
+    "2d/black/top_view_1024.webp": "901b00762b183e4dfb4a63fbf100f6301cafbf9f8038f58718253f9f75a39b80"
+  }
+}

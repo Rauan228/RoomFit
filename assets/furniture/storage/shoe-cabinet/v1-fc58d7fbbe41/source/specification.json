@@ -1,0 +1,80 @@
+{
+  "asset_id": "shoe-cabinet",
+  "name": "Обувница с откидными секциями",
+  "category": "storage",
+  "catalog_category": "Шкафы",
+  "type": "dresser",
+  "dimensions": {
+    "width_mm": 810.0,
+    "depth_mm": 267.0,
+    "height_mm": 1050.0
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 600,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Оригинальный",
+      "color": "#e4ddd1",
+      "roughness": 0.6
+    },
+    {
+      "id": "cashmere",
+      "name": "Кашемир",
+      "color": "#d3c5b3",
+      "roughness": 0.6
+    },
+    {
+      "id": "graphite",
+      "name": "Графит",
+      "color": "#4b4d50",
+      "roughness": 0.55
+    },
+    {
+      "id": "sage",
+      "name": "Шалфей",
+      "color": "#9aa38c",
+      "roughness": 0.6
+    },
+    {
+      "id": "oak",
+      "name": "Светлый дуб",
+      "color": "#d2b48c",
+      "roughness": 0.55
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-fc58d7fbbe41",
+  "tags": [
+    "обувница",
+    "прихожая",
+    "откидные секции",
+    "узкая"
+  ],
+  "style": "minimal",
+  "description_ru": "Узкая обувница глубиной 24 см: две откидные секции для обуви, ящик для мелочей и дубовая столешница.",
+  "type_proposed": "shoe-cabinet",
+  "sources": [
+    "polyhaven:oak_veneer_01",
+    "polyhaven:white_oak_veneer",
+    "procedural"
+  ],
+  "nodes": [
+    "door_1",
+    "door_2",
+    "drawer_1"
+  ]
+}

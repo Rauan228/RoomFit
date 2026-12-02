@@ -1,0 +1,77 @@
+{
+  "asset_id": "bath-builtin-170x75",
+  "name": "Ванна встраиваемая 170×75 с экраном",
+  "category": "bathroom",
+  "catalog_category": "Ванная",
+  "type": "bath",
+  "dimensions": {
+    "width_mm": 1700.0,
+    "depth_mm": 750.0,
+    "height_mm": 600.0
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 700,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Белый глянец",
+      "color": "#f2f1ed",
+      "roughness": 0.15
+    },
+    {
+      "id": "light-grey",
+      "name": "Светло-серый",
+      "color": "#c9c8c4",
+      "roughness": 0.4
+    },
+    {
+      "id": "graphite",
+      "name": "Графит",
+      "color": "#4a4c50",
+      "roughness": 0.45
+    },
+    {
+      "id": "sand",
+      "name": "Песочный",
+      "color": "#d3c3a7",
+      "roughness": 0.45
+    },
+    {
+      "id": "oak",
+      "name": "Под дуб",
+      "color": "#b48a5e",
+      "roughness": 0.6
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-3aca79a73035",
+  "tags": [
+    "прямоугольная",
+    "встраиваемая",
+    "акрил",
+    "экран",
+    "170×75"
+  ],
+  "style": "modern",
+  "description_ru": "Прямоугольная акриловая ванна 170×75 см для установки в нишу, с фронтальным экраном и цоколем; хромированные слив и перелив.",
+  "sources": [
+    "procedural"
+  ],
+  "nodes": [
+    "panel_front"
+  ],
+  "notes": "Built-in rectangular acrylic bath 170x75 (outer acrylic shell to the floor) with a removable front screen node `panel_front` (`primary`, recolourable) and recessed plinth; chrome drain + overflow. Install against the back wall; mixer is wall-mounted (not part of the model)."
+}

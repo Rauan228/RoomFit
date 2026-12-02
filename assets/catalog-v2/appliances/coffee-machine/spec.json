@@ -1,0 +1,63 @@
+{
+ "asset_id": "coffee-machine",
+ "name": "Кофемашина автоматическая с капучинатором",
+ "catalog_category": "Техника",
+ "type": "kitchen",
+ "type_proposed": "coffee-machine",
+ "dimensions": {
+  "width_mm": 238,
+  "depth_mm": 430,
+  "height_mm": 351
+ },
+ "installation": "floor",
+ "elevation_mm": 900,
+ "clearance_mm": 300,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Чёрный",
+   "color": "#1b1c1e",
+   "roughness": 0.3
+  },
+  {
+   "id": "silver-black",
+   "name": "Серебристо-чёрный",
+   "color": "#8e9195",
+   "roughness": 0.3
+  }
+ ],
+ "tags": [
+  "кофемашина",
+  "автоматическая",
+  "зерновая",
+  "капучинатор",
+  "De'Longhi"
+ ],
+ "style": "modern",
+ "description_ru": "Автоматическая зерновая кофемашина 23,8×43×35,1 см: высокий чёрный корпус, панель с двумя регуляторами и кнопками, регулируемый по высоте носик, капучинатор справа, поддон с решёткой.",
+ "license": "CC0-1.0",
+ "sources": [
+  "procedural"
+ ],
+ "inspiration": "De'Longhi Magnifica S ECAM22.110.B: tall black body, top-front control panel with two dials and buttons, central adjustable spout, Panarello steam wand on the right, front drip tray.",
+ "tris": 4560,
+ "bytes": 175024,
+ "nodes": [],
+ "reference": {
+  "brand": "De'Longhi",
+  "model": "Magnifica S ECAM22.110.B",
+  "url": "https://www.delonghi.com/"
+ },
+ "mounting": "countertop",
+ "materials": [
+  "primary",
+  "dark",
+  "front_panel",
+  "steel",
+  "icons",
+  "grid",
+  "hopper_lid"
+ ],
+ "notes": "",
+ "generator": "asset_factory/catalog_v2/appliances/build.py"
+}

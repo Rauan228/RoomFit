@@ -1,0 +1,13 @@
+{
+  "asset_id": "lamp-floor-tripod",
+  "generation_version": "v1-e516dfca75e6",
+  "files": {
+    "3d/model.glb": "9f71783782f5fc6496bef7336e4a12be9af6881163a673d3c40d5154a209f3ac",
+    "validation/coordinates.png": "f30c5edc5752f419d9d900dbd6aa8d5387f6e37d4955c970168a0fd5d996c708",
+    "2d/original/top_view_1024.webp": "3f650063f7b819b5c0e1c496fa930f6e76847f269840688a66d6b263511eac69",
+    "2d/white/top_view_1024.webp": "a7077a1c689ba477570f5b2005ed14c6dda064781ccc31f4805ae1cf7e5a1a67",
+    "2d/grey/top_view_1024.webp": "40773fe5030346cdc80c1d52bfb91b0d05048daaf424456ece9bd01d53774984",
+    "2d/terracotta/top_view_1024.webp": "52c948abb6e04286ed4e2917b62f3d03981e1d41fc6c490d58b3fe6614110eca",
+    "2d/black/top_view_1024.webp": "7ff646410cce3c82ccce45228e23aebfcd4a51d34e181f77c799a28e3843e5be"
+  }
+}

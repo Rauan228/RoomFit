@@ -1,0 +1,14 @@
+{
+  "asset_id": "wardrobe-2door-100",
+  "generation_version": "v1-117bed802599",
+  "files": {
+    "3d/model.glb": "43dc2bb187f13c1a5a6396d77db082379613d015f547efcc0d02db64fa4f15a6",
+    "validation/coordinates.png": "33ec892e3b49a76e7e42e93fcd4286692051220b80757ddd3fced6fa623896ab",
+    "2d/original/top_view_1024.webp": "8e991895810883cf4f7f4802abeb4d4a875731adb8c986bf6b11192eda004f78",
+    "2d/white/top_view_1024.webp": "475638ccd024f6fc8fd727f34e03db108ce5f03ffc1bc5c9e778cf2ab288066d",
+    "2d/sonoma/top_view_1024.webp": "c7d050e48051afa81b3a898834f1c5c7b8672d931eda1edb7b0331d66d932981",
+    "2d/walnut/top_view_1024.webp": "9af0b91ffb547b36c39ab576a069d9d20814f2a69b59b7deae07bad784d754bf",
+    "2d/graphite/top_view_1024.webp": "aa3a81e1d0d10c92e6ff8df50c89aef0cd6186a82420ef488d9cc7587e8936cd",
+    "2d/cashmere/top_view_1024.webp": "78d4611c46bb1f78b9e7b1054a2442e68493f24c01b03942ed01e134db4acc0a"
+  }
+}

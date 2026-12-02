@@ -1,0 +1,12 @@
+{
+  "asset_id": "lamp-wall-sconce",
+  "generation_version": "v1-70a9d0e5c49b",
+  "files": {
+    "3d/model.glb": "1393303ca8a23f3de050a8e2df9b0cc3e3d83a1fd0f6c806be0d95f5ee21da3e",
+    "validation/coordinates.png": "acab132c11e90e66f1f234a2bf0ec5d543965e18e65afb5a384085a8ccf290ae",
+    "2d/original/top_view_1024.webp": "9b8b7b92f01e56e285514616707bb7be64046a9e1a8dfc63f6c251c0de446990",
+    "2d/black/top_view_1024.webp": "538ddf721f38e52c299283184094bdbab5bc09cf1d7ca2949df9b3e814a620d6",
+    "2d/chrome/top_view_1024.webp": "7a353b4728d53a12e337961a67f4a31634390e56e28bcd52f874c3b021cf74e2",
+    "2d/white/top_view_1024.webp": "a89a39a818ce5e320008b3be4ddea8d31a271a04a56ad65efa800bd608d774fe"
+  }
+}

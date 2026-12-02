@@ -1,0 +1,9 @@
+{
+  "asset_id": "hob-induction-60",
+  "generation_version": "v1-b0ae43d83dbf",
+  "files": {
+    "3d/model.glb": "28e3d0e75cedc3fcf4135632059a32494664a6a8e9807d50920de96cd115214d",
+    "validation/coordinates.png": "2bee86370424ab2897e1df04b78ac58b1ca54d3d98d73349d448ff76d4cc8ee6",
+    "2d/original/top_view_1024.webp": "33c4aecd7b7c58997ce33952b0cfc564ad379f3234bbb0c6c80d47d25fb3376c"
+  }
+}

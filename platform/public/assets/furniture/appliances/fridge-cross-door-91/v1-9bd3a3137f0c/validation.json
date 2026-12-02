@@ -1,0 +1,63 @@
+{
+  "asset_id": "fridge-cross-door-91",
+  "generation_version": "v1-9bd3a3137f0c",
+  "status": "approved",
+  "checks": {
+    "renderer_provenance": true,
+    "dimensions": true,
+    "pivot": true,
+    "silhouettes": true,
+    "variant_geometry": true,
+    "orientation_not_mirrored": true,
+    "material": true,
+    "rotation": true,
+    "geometry_budget": true,
+    "valid_footprints": true,
+    "structural_parts_connected": true
+  },
+  "dimension_error_mm": 9.5e-05,
+  "pivot_error_mm": 1.3e-05,
+  "material_error": 0.0,
+  "coordinate_pass_max_error": 0.004368,
+  "triangles": 5414,
+  "glb_bytes": 113452,
+  "model_sha256": "5f40727b9523c7fe7824f325032ee41c1067fccc31f6061469ea10bc8f6ef3fc",
+  "variants": [
+    {
+      "id": "original",
+      "silhouette_iou": 0.99761,
+      "transparent_background": true,
+      "geometry_mask_sha256": "6954423f3b0f9a7260cf964f315d2ceadad8de049df707d3aa25a83d4fed801e"
+    },
+    {
+      "id": "black",
+      "silhouette_iou": 0.99761,
+      "transparent_background": true,
+      "geometry_mask_sha256": "6954423f3b0f9a7260cf964f315d2ceadad8de049df707d3aa25a83d4fed801e"
+    }
+  ],
+  "rotations": [
+    {
+      "angle": 0,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 45,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 90,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 180,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 270,
+      "max_error_mm": 0.0
+    }
+  ],
+  "renderer": "Blender orthographic / transparent / no ground shadow",
+  "blender_version": "4.5.14 LTS"
+}

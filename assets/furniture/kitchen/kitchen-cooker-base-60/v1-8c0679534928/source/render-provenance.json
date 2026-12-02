@@ -1,0 +1,14 @@
+{
+  "asset_id": "kitchen-cooker-base-60",
+  "generation_version": "v1-8c0679534928",
+  "files": {
+    "3d/model.glb": "2ab3238df8d25cf68739f3e7e708f3a3585a5e57af7b945dee5952555b94f0c6",
+    "validation/coordinates.png": "1c4c940913c0a818c9a5f8b8b3a369cbfb5ae759689f1f33319ab7ae3717980a",
+    "2d/original/top_view_1024.webp": "ad042950503d7224582a5301cd2e4853ab28177d199f85adfc4e77099193013d",
+    "2d/graphite/top_view_1024.webp": "104e26a14bbb9c29a4cea400a4dc29caf389925936103f3579b1834d11e4acc8",
+    "2d/oak/top_view_1024.webp": "b461e122e6d0fe6be364c92270a8ca052795027ff1586c222b8f4ff1f39ac1dc",
+    "2d/sage/top_view_1024.webp": "d68540589f4aaa4f3b9ad7a0128ae7630abce3f65e7a823c50ec99359c94edec",
+    "2d/navy/top_view_1024.webp": "104e26a14bbb9c29a4cea400a4dc29caf389925936103f3579b1834d11e4acc8",
+    "2d/cashmere/top_view_1024.webp": "b461e122e6d0fe6be364c92270a8ca052795027ff1586c222b8f4ff1f39ac1dc"
+  }
+}

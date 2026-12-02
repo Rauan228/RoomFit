@@ -1,0 +1,57 @@
+{
+ "asset_id": "hob-induction-60",
+ "name": "Варочная панель индукционная 60 см, чёрное стекло",
+ "catalog_category": "Техника",
+ "type": "stove",
+ "type_proposed": "hob",
+ "dimensions": {
+  "width_mm": 592,
+  "depth_mm": 522,
+  "height_mm": 51
+ },
+ "installation": "floor",
+ "elevation_mm": 854,
+ "clearance_mm": 0,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Чёрное стекло",
+   "color": "#0b0b0c",
+   "roughness": 0.04
+  }
+ ],
+ "tags": [
+  "варочная панель",
+  "индукция",
+  "встраиваемая",
+  "60 см",
+  "Bosch"
+ ],
+ "style": "minimal",
+ "description_ru": "Встраиваемая индукционная панель 59,2×52,2 см без рамки: 4 зоны, сенсорное управление по центру переднего края. Вырез 56×49 см.",
+ "license": "CC0-1.0",
+ "sources": [
+  "procedural"
+ ],
+ "inspiration": "Bosch Serie 4 PUE611BB5E: frameless black glass with bevelled front edge, four zones marked by corner ticks, TouchSelect strip at the front centre.",
+ "tris": 788,
+ "bytes": 8936,
+ "nodes": [],
+ "reference": {
+  "brand": "Bosch",
+  "model": "PUE611BB5E",
+  "url": "https://media3.bosch-home.com/Documents/specsheet/en-AU/PUE611BB5E.pdf"
+ },
+ "mounting": "built-in",
+ "cutout_mm": {
+  "width_mm": 560,
+  "depth_mm": 490
+ },
+ "materials": [
+  "hob_body",
+  "primary",
+  "glass_print"
+ ],
+ "notes": "",
+ "generator": "asset_factory/catalog_v2/appliances/build.py"
+}

@@ -1,0 +1,85 @@
+{
+ "asset_id": "cooker-gas-50",
+ "name": "Плита газовая 50 см, чугунные решётки, стеклянная крышка",
+ "catalog_category": "Техника",
+ "type": "stove",
+ "type_proposed": null,
+ "dimensions": {
+  "width_mm": 500,
+  "depth_mm": 632,
+  "height_mm": 850
+ },
+ "installation": "floor",
+ "elevation_mm": 0,
+ "clearance_mm": 900,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Белый",
+   "color": "#f3f2ef",
+   "roughness": 0.2
+  },
+  {
+   "id": "brown",
+   "name": "Коричневый",
+   "color": "#5a4334",
+   "roughness": 0.25
+  },
+  {
+   "id": "silver",
+   "name": "Серебристый",
+   "color": "#b6b8ba",
+   "roughness": 0.3
+  }
+ ],
+ "tags": [
+  "плита",
+  "газовая",
+  "чугунные решётки",
+  "50 см",
+  "электроподжиг",
+  "Gefest"
+ ],
+ "style": "classic",
+ "description_ru": "Газовая плита 50×58,5×85 см: 4 конфорки, чугунные решётки, электроподжиг, газовая духовка 52 л с газовым грилем, тонированная стеклянная крышка, ящик.",
+ "license": "CC0-1.0",
+ "sources": [
+  "procedural"
+ ],
+ "inspiration": "Gefest 5100-02: white enamel, four burners under two cast-iron grates, knob row with ignition button above the windowed oven door, glass lid.",
+ "tris": 12376,
+ "bytes": 185460,
+ "nodes": [
+  "door",
+  "drawer",
+  "lid"
+ ],
+ "reference": {
+  "brand": "Gefest",
+  "model": "ПГ 5100-02 0010",
+  "url": "https://expertcen.ru/"
+ },
+ "mounting": "freestanding",
+ "materials": [
+  "primary",
+  "handle_steel",
+  "burner_crown",
+  "burner_cap",
+  "cast_iron",
+  "rubber",
+  "rubber.001",
+  "rubber.002",
+  "rubber.003",
+  "rubber.004",
+  "rubber.005",
+  "rubber.006",
+  "rubber.007",
+  "knob",
+  "dark",
+  "win_edge",
+  "door_glass",
+  "lid_glass"
+ ],
+ "notes": "",
+ "generator": "asset_factory/catalog_v2/appliances/build.py"
+}

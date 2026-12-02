@@ -1,0 +1,72 @@
+{
+  "asset_id": "washer-dryer-stack",
+  "name": "Стиральная и сушильная машины в колонну",
+  "category": "bathroom",
+  "catalog_category": "Ванная",
+  "type": "washer",
+  "dimensions": {
+    "width_mm": 600.0,
+    "depth_mm": 616.0,
+    "height_mm": 1725.0
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 900,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Белый",
+      "color": "#f3f2ef",
+      "roughness": 0.3
+    },
+    {
+      "id": "silver",
+      "name": "Серебристый",
+      "color": "#b9bbbd",
+      "roughness": 0.35
+    },
+    {
+      "id": "graphite",
+      "name": "Графит",
+      "color": "#3d4044",
+      "roughness": 0.35
+    },
+    {
+      "id": "black",
+      "name": "Чёрный",
+      "color": "#1d1e20",
+      "roughness": 0.3
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-eb4d1610bb90",
+  "tags": [
+    "стиральная машина",
+    "сушильная машина",
+    "колонна",
+    "соединительный комплект"
+  ],
+  "style": "modern",
+  "description_ru": "Стиральная машина и сушильная машина, установленные в колонну через соединительный комплект с выдвижной полкой. 60×60×172,5 см.",
+  "type_proposed": "washer-dryer-stack",
+  "sources": [
+    "procedural"
+  ],
+  "nodes": [
+    "door_dryer",
+    "door_washer"
+  ],
+  "notes": "Washer + dryer stacked with a stacking kit (grey, pull-out shelf). Bodies `primary`. Nodes `door_washer` / `door_dryer` (origins on the left hinges)."
+}

@@ -1,0 +1,71 @@
+{
+ "asset_id": "table-dining-round-100",
+ "name": "Стол обеденный круглый Ø100, на опоре",
+ "catalog_category": "Столы",
+ "type": "table",
+ "type_proposed": null,
+ "dimensions": {
+  "width_mm": 1000,
+  "depth_mm": 1000,
+  "height_mm": 750
+ },
+ "installation": "floor",
+ "elevation_mm": 0,
+ "clearance_mm": 750,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Светлый дуб",
+   "color": "#cfae84",
+   "roughness": 0.55
+  },
+  {
+   "id": "walnut",
+   "name": "Орех",
+   "color": "#6b4a33",
+   "roughness": 0.5
+  },
+  {
+   "id": "white",
+   "name": "Белый матовый",
+   "color": "#ebe8e2",
+   "roughness": 0.45
+  },
+  {
+   "id": "black",
+   "name": "Чёрный",
+   "color": "#2a2826",
+   "roughness": 0.45
+  },
+  {
+   "id": "bleached",
+   "name": "Беленый дуб",
+   "color": "#d9c9ae",
+   "roughness": 0.55
+  }
+ ],
+ "tags": [
+  "обеденный",
+  "круглый",
+  "4 места",
+  "на опоре"
+ ],
+ "style": "modern",
+ "description_ru": "Круглый стол Ø100 см на центральной опоре-«тюльпан»: свободное место для ног, 4 персоны.",
+ "license": "CC0-1.0",
+ "sources": [
+  "polyhaven:oak_veneer_03",
+  "procedural"
+ ],
+ "inspiration": "Generic round pedestal dining table with a flared trumpet base and knife-edge veneer top.",
+ "tris": 3196,
+ "bytes": 197060,
+ "nodes": [],
+ "materials": [
+  "primary",
+  "base"
+ ],
+ "pivot": "bottom_center",
+ "front": "+Z",
+ "generator": "asset_factory/catalog_v2/tables/build.py"
+}

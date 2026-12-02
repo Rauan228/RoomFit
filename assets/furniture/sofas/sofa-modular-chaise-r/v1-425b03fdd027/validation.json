@@ -1,0 +1,87 @@
+{
+  "asset_id": "sofa-modular-chaise-r",
+  "generation_version": "v1-425b03fdd027",
+  "status": "approved",
+  "checks": {
+    "renderer_provenance": true,
+    "dimensions": true,
+    "pivot": true,
+    "silhouettes": true,
+    "variant_geometry": true,
+    "orientation_not_mirrored": true,
+    "material": true,
+    "rotation": true,
+    "geometry_budget": true,
+    "valid_footprints": true,
+    "structural_parts_connected": true
+  },
+  "dimension_error_mm": 0.024608,
+  "pivot_error_mm": 0.0,
+  "material_error": 0.0,
+  "coordinate_pass_max_error": 0.00437,
+  "triangles": 58482,
+  "glb_bytes": 558492,
+  "model_sha256": "84e4481ff6f478c0db41a1365c0fbfe4f773a0d7316caa54c71ad653250e2d15",
+  "variants": [
+    {
+      "id": "original",
+      "silhouette_iou": 0.99381,
+      "transparent_background": true,
+      "geometry_mask_sha256": "b68189b7c73b0b2629603ed1ef8a245218c50cfdbe1ad372f025e15fcf49946c"
+    },
+    {
+      "id": "natural",
+      "silhouette_iou": 0.99381,
+      "transparent_background": true,
+      "geometry_mask_sha256": "b68189b7c73b0b2629603ed1ef8a245218c50cfdbe1ad372f025e15fcf49946c"
+    },
+    {
+      "id": "anthracite",
+      "silhouette_iou": 0.99381,
+      "transparent_background": true,
+      "geometry_mask_sha256": "b68189b7c73b0b2629603ed1ef8a245218c50cfdbe1ad372f025e15fcf49946c"
+    },
+    {
+      "id": "terracotta",
+      "silhouette_iou": 0.99381,
+      "transparent_background": true,
+      "geometry_mask_sha256": "b68189b7c73b0b2629603ed1ef8a245218c50cfdbe1ad372f025e15fcf49946c"
+    },
+    {
+      "id": "white",
+      "silhouette_iou": 0.99381,
+      "transparent_background": true,
+      "geometry_mask_sha256": "b68189b7c73b0b2629603ed1ef8a245218c50cfdbe1ad372f025e15fcf49946c"
+    },
+    {
+      "id": "olive",
+      "silhouette_iou": 0.99381,
+      "transparent_background": true,
+      "geometry_mask_sha256": "b68189b7c73b0b2629603ed1ef8a245218c50cfdbe1ad372f025e15fcf49946c"
+    }
+  ],
+  "rotations": [
+    {
+      "angle": 0,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 45,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 90,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 180,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 270,
+      "max_error_mm": 0.0
+    }
+  ],
+  "renderer": "Blender orthographic / transparent / no ground shadow",
+  "blender_version": "4.5.14 LTS"
+}

@@ -1,0 +1,85 @@
+{
+  "asset_id": "bed-single-90-oak",
+  "name": "Кровать односпальная 90×200, массив дуба",
+  "category": "beds",
+  "catalog_category": "Кровати",
+  "type": "bed",
+  "dimensions": {
+    "width_mm": 1077.3,
+    "depth_mm": 2068.0,
+    "height_mm": 849.0
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 600,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Натуральный дуб",
+      "color": "#b78f63",
+      "roughness": 0.6
+    },
+    {
+      "id": "whitewash",
+      "name": "Беленый",
+      "color": "#e6ded2",
+      "roughness": 0.6
+    },
+    {
+      "id": "walnut",
+      "name": "Орех",
+      "color": "#6a4a34",
+      "roughness": 0.55
+    },
+    {
+      "id": "black",
+      "name": "Чёрный",
+      "color": "#2b2826",
+      "roughness": 0.5
+    },
+    {
+      "id": "honey",
+      "name": "Медовый",
+      "color": "#b57f45",
+      "roughness": 0.55
+    },
+    {
+      "id": "white",
+      "name": "Белый",
+      "color": "#f1eee8",
+      "roughness": 0.5
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-e59b09d017c4",
+  "tags": [
+    "односпальная",
+    "90×200",
+    "массив",
+    "дерево",
+    "реечное изголовье"
+  ],
+  "style": "scandinavian",
+  "description_ru": "Односпальная кровать из массива дуба с реечными спинками, ортопедическим основанием, матрасом и постельным бельём.",
+  "sources": [
+    "polyhaven:cotton_jersey",
+    "polyhaven:oak_veneer_01",
+    "polyhaven:rough_linen",
+    "procedural"
+  ],
+  "nodes": [
+    "bed"
+  ]
+}

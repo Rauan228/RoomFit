@@ -1,0 +1,61 @@
+{
+  "asset_id": "washer-slim-45",
+  "name": "Стиральная машина узкая 45 см, 7 кг",
+  "category": "appliances",
+  "catalog_category": "Техника",
+  "type": "washer",
+  "dimensions": {
+    "width_mm": 600.0,
+    "depth_mm": 480.0,
+    "height_mm": 850.0
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 900,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Белый",
+      "color": "#f4f4f2",
+      "roughness": 0.22
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-f8157d74946b",
+  "tags": [
+    "стиральная машина",
+    "узкая",
+    "фронтальная загрузка",
+    "7 кг",
+    "45 см",
+    "Direct Drive",
+    "LG"
+  ],
+  "style": "modern",
+  "description_ru": "Узкая стиральная машина 60×48×85 см (корпус 45,5 см) на 7 кг: чёрная тонированная дверца из закалённого стекла, хромированный селектор и сенсорный дисплей.",
+  "sources": [
+    "procedural"
+  ],
+  "nodes": [
+    "door"
+  ],
+  "reference": {
+    "brand": "LG",
+    "model": "F2V5HS0W",
+    "url": "https://www.lg.com/kz/washing-machines/lg-F2V5HS0W"
+  },
+  "notes": "",
+  "mounting": "freestanding"
+}

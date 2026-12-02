@@ -1,0 +1,83 @@
+{
+ "asset_id": "rug-runner-80x250",
+ "name": "Дорожка безворсовая 80×250",
+ "catalog_category": "Декор",
+ "type": "rug",
+ "type_proposed": null,
+ "dimensions": {
+  "width_mm": 800,
+  "depth_mm": 2604,
+  "height_mm": 6
+ },
+ "installation": "floor",
+ "elevation_mm": 0,
+ "clearance_mm": 0,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Натуральный",
+   "color": "#cfc2ae",
+   "roughness": 0.95
+  },
+  {
+   "id": "grey",
+   "name": "Серый",
+   "color": "#a5a39e",
+   "roughness": 0.95
+  },
+  {
+   "id": "blue",
+   "name": "Индиго",
+   "color": "#5d6b80",
+   "roughness": 0.95
+  },
+  {
+   "id": "rust",
+   "name": "Ржавый",
+   "color": "#b0714f",
+   "roughness": 0.95
+  },
+  {
+   "id": "olive",
+   "name": "Олива",
+   "color": "#8d8c66",
+   "roughness": 0.95
+  }
+ ],
+ "tags": [
+  "дорожка",
+  "безворсовый",
+  "килим",
+  "полосы",
+  "80x250"
+ ],
+ "style": "scandinavian",
+ "description_ru": "Безворсовая тканая дорожка 80×250 для прихожей или кухни: тональные полосы, бахрома на торцах.",
+ "license": "CC0-1.0",
+ "sources": [
+  "procedural"
+ ],
+ "inspiration": "Flat-woven cotton/wool runner with tonal stripe bands and short fringe",
+ "tris": 11218,
+ "bytes": 112232,
+ "nodes": [
+  "rug"
+ ],
+ "pivot": "bottom_center",
+ "bounds_mm": {
+  "min": [
+   -400,
+   0,
+   -1302
+  ],
+  "max": [
+   400,
+   6,
+   1302
+  ]
+ },
+ "materials": [
+  "primary",
+  "fringe"
+ ]
+}

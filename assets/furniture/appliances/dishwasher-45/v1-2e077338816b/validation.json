@@ -1,0 +1,63 @@
+{
+  "asset_id": "dishwasher-45",
+  "generation_version": "v1-2e077338816b",
+  "status": "approved",
+  "checks": {
+    "renderer_provenance": true,
+    "dimensions": true,
+    "pivot": true,
+    "silhouettes": true,
+    "variant_geometry": true,
+    "orientation_not_mirrored": true,
+    "material": true,
+    "rotation": true,
+    "geometry_budget": true,
+    "valid_footprints": true,
+    "structural_parts_connected": true
+  },
+  "dimension_error_mm": 3.1e-05,
+  "pivot_error_mm": 0.0,
+  "material_error": 0.0,
+  "coordinate_pass_max_error": 0.004368,
+  "triangles": 1210,
+  "glb_bytes": 42068,
+  "model_sha256": "d154054679aad352c17aa4ba3672ff2eef7fce97ba8798647d357f36905167b4",
+  "variants": [
+    {
+      "id": "original",
+      "silhouette_iou": 0.9977,
+      "transparent_background": true,
+      "geometry_mask_sha256": "a76512c9e351c774f38e5106e72b80bfdea0ec432290118d3a413025846557e4"
+    },
+    {
+      "id": "silver",
+      "silhouette_iou": 0.9977,
+      "transparent_background": true,
+      "geometry_mask_sha256": "a76512c9e351c774f38e5106e72b80bfdea0ec432290118d3a413025846557e4"
+    }
+  ],
+  "rotations": [
+    {
+      "angle": 0,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 45,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 90,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 180,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 270,
+      "max_error_mm": 0.0
+    }
+  ],
+  "renderer": "Blender orthographic / transparent / no ground shadow",
+  "blender_version": "4.5.14 LTS"
+}

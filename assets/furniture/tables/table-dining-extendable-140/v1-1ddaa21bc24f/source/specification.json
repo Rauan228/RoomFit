@@ -1,0 +1,74 @@
+{
+  "asset_id": "table-dining-extendable-140",
+  "name": "Стол обеденный раздвижной 140(180)×85",
+  "category": "tables",
+  "catalog_category": "Столы",
+  "type": "table",
+  "dimensions": {
+    "width_mm": 1400.0,
+    "depth_mm": 850.0,
+    "height_mm": 760.1
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 800,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Дуб натуральный",
+      "color": "#b78f63",
+      "roughness": 0.55
+    },
+    {
+      "id": "walnut",
+      "name": "Орех",
+      "color": "#6b4a33",
+      "roughness": 0.5
+    },
+    {
+      "id": "white",
+      "name": "Белый матовый",
+      "color": "#ebe8e2",
+      "roughness": 0.45
+    },
+    {
+      "id": "black",
+      "name": "Чёрный",
+      "color": "#2a2826",
+      "roughness": 0.45
+    },
+    {
+      "id": "bleached",
+      "name": "Беленый дуб",
+      "color": "#d9c9ae",
+      "roughness": 0.55
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-1ddaa21bc24f",
+  "tags": [
+    "обеденный",
+    "раздвижной",
+    "140–180 см",
+    "4–6 мест"
+  ],
+  "style": "scandinavian",
+  "description_ru": "Раздвижной стол в сложенном виде: виден стык половин столешницы и царг, металлические направляющие; в разложенном виде 180 см.",
+  "sources": [
+    "polyhaven:oak_veneer_01",
+    "procedural"
+  ],
+  "nodes": []
+}

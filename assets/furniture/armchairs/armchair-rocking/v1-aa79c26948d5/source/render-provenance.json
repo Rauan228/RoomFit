@@ -1,0 +1,13 @@
+{
+  "asset_id": "armchair-rocking",
+  "generation_version": "v1-aa79c26948d5",
+  "files": {
+    "3d/model.glb": "63181f598c886a7361785a04f3a2d8acbe7b2c21375e340535b7db9f5c93186d",
+    "validation/coordinates.png": "d853d9dc6dd369202ee7ca0d0c55a76334a6a3148c77c8c610a3d91b2430e402",
+    "2d/original/top_view_1024.webp": "07e4f9879e79d4889983c3ff6d5caa946b59e9325c2e5d707c7dec92afce437c",
+    "2d/sage/top_view_1024.webp": "3dedda82b3c410afeb0144907a05364ea21b54bd5945dd5054a50509115701ea",
+    "2d/graphite/top_view_1024.webp": "dd9ad4f2de0952cb468d393a9974519b35bd49b0ac3ec8000fe6c49e343c99aa",
+    "2d/cream/top_view_1024.webp": "84807c22ba6496f31c97009713a8d9e35ea5b20e110feb8c386c393cfa22e7e0",
+    "2d/ochre/top_view_1024.webp": "4107324f524f0c29f0b340a3ed58ba491e28f5d7458bc8daf7367523a82c0f94"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "asset_id": "coffee-table-round-marble",
+  "generation_version": "v1-9e0e43ffef80",
+  "files": {
+    "3d/model.glb": "12e66e337815bce4b21ce6378bc960b01ce3b82f03d79463e58e119f5a5bfe39",
+    "validation/coordinates.png": "f98649df6822249a53b75fe9a1c138a833c39ba5d2e8e0f3e028ebad2805bb20",
+    "2d/original/top_view_1024.webp": "05c524c46735035744fa16ee6521cdad7bb0a679a0d5cd170f52d87c8f6c22e2",
+    "2d/grey/top_view_1024.webp": "cc875b20712096bc4522fe11d75ce40230a32a66ca1ae64e178ff3879ebdf586",
+    "2d/black/top_view_1024.webp": "e65a7510c4dacab327e1ca34578198696179e39fd2aa231bfe0b544f52dd74f8",
+    "2d/travertine/top_view_1024.webp": "d086d6e6444b88db0e2897e9515d82aa9ed0d3c55f57bccaf476814efd1c26eb",
+    "2d/green/top_view_1024.webp": "33b94e9cae57da5fe4812e2d6e9341537120a899859cfacc020a26e88e5c1142"
+  }
+}

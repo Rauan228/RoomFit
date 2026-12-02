@@ -1,0 +1,79 @@
+{
+  "asset_id": "armchair-rocking",
+  "name": "Кресло-качалка",
+  "category": "armchairs",
+  "catalog_category": "Кресла",
+  "type": "armchair",
+  "dimensions": {
+    "width_mm": 622.4,
+    "depth_mm": 998.0,
+    "height_mm": 974.4
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 700,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Льняной натуральный",
+      "color": "#cdbfa8",
+      "roughness": 0.92
+    },
+    {
+      "id": "sage",
+      "name": "Шалфей",
+      "color": "#8f9a83",
+      "roughness": 0.9
+    },
+    {
+      "id": "graphite",
+      "name": "Графит",
+      "color": "#55585c",
+      "roughness": 0.9
+    },
+    {
+      "id": "cream",
+      "name": "Кремовый",
+      "color": "#e6dccb",
+      "roughness": 0.92
+    },
+    {
+      "id": "ochre",
+      "name": "Охра",
+      "color": "#b58a43",
+      "roughness": 0.9
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-aa79c26948d5",
+  "tags": [
+    "качалка",
+    "деревянный каркас",
+    "подушки"
+  ],
+  "style": "scandinavian",
+  "description_ru": "Кресло-качалка из массива ореха с изогнутыми полозьями, подлокотниками и мягкими подушками на сиденье и спинке.",
+  "type_proposed": "rocking-chair",
+  "sources": [
+    "polyhaven:rough_linen",
+    "polyhaven:walnut_veneer",
+    "procedural"
+  ],
+  "nodes": [
+    "cushion_back",
+    "cushion_seat",
+    "frame"
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "asset_id": "rug-jute-round-200",
+  "name": "Ковёр круглый джутовый Ø200",
+  "category": "decor",
+  "catalog_category": "Декор",
+  "type": "rug",
+  "dimensions": {
+    "width_mm": 2000,
+    "depth_mm": 2000,
+    "height_mm": 12.0
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 0,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Натуральный джут",
+      "color": "#c9ac83",
+      "roughness": 1.0
+    },
+    {
+      "id": "bleached",
+      "name": "Выбеленный",
+      "color": "#ddcfb6",
+      "roughness": 1.0
+    },
+    {
+      "id": "grey",
+      "name": "Серый",
+      "color": "#9c968b",
+      "roughness": 1.0
+    },
+    {
+      "id": "dark",
+      "name": "Тёмный",
+      "color": "#6d5a45",
+      "roughness": 1.0
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-36ff82516bde",
+  "tags": [
+    "ковёр",
+    "круглый",
+    "джут",
+    "плетёный",
+    "Ø200"
+  ],
+  "style": "natural",
+  "description_ru": "Круглый плетёный ковёр из джута Ø200 см, спиральная коса, высота 12 мм.",
+  "sources": [
+    "procedural"
+  ],
+  "nodes": [
+    "rug"
+  ]
+}

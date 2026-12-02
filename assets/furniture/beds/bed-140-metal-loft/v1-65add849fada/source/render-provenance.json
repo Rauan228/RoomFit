@@ -1,0 +1,14 @@
+{
+  "asset_id": "bed-140-metal-loft",
+  "generation_version": "v1-65add849fada",
+  "files": {
+    "3d/model.glb": "aadbcf5b41bbd09536da773c7770fe216ecc772fc870973231250db242f09e8d",
+    "validation/coordinates.png": "d7535c1f282fcd17847cb0ddbfbbdc36d4827cb23d4631c96d37d46351101682",
+    "2d/original/top_view_1024.webp": "7a99767bcd10965e7f25dd48d4cda5277c2f9859f5ceefefe55b57749ee8ee02",
+    "2d/white/top_view_1024.webp": "930e9a570e2b3e34bde62898c09cf26f7a2af4192fec0530867524c9deba5ab7",
+    "2d/bronze/top_view_1024.webp": "66ae789b318ec0d0a63f23fc49722689776bf8efb56427aa496a0c1de398e814",
+    "2d/gold/top_view_1024.webp": "a468ad8052de6a2efc7c0b3d2505b36462f8dc41e8116a63ebc29747f84b1986",
+    "2d/graphite/top_view_1024.webp": "ee007ad20c8e274d47164e41749bec979a1c1449ab0c6a905f2f888b232dc6a1",
+    "2d/sage/top_view_1024.webp": "120f1adbcc907bf62e3d0d6f263c81e95f5fef23055e2e280ebdedec185108cb"
+  }
+}

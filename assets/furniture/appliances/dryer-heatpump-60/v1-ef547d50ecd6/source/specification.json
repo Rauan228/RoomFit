@@ -1,0 +1,60 @@
+{
+  "asset_id": "dryer-heatpump-60",
+  "name": "Сушильная машина с тепловым насосом 9 кг",
+  "category": "appliances",
+  "catalog_category": "Техника",
+  "type": "washer",
+  "dimensions": {
+    "width_mm": 600.0,
+    "depth_mm": 650.0,
+    "height_mm": 850.0
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 900,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Белый",
+      "color": "#f3f3f1",
+      "roughness": 0.22
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-ef547d50ecd6",
+  "tags": [
+    "сушильная машина",
+    "тепловой насос",
+    "9 кг",
+    "60 см",
+    "Samsung"
+  ],
+  "style": "modern",
+  "description_ru": "Сушильная машина с тепловым насосом 60×65×85 см (с дверцей) на 9 кг: чёрная рамка люка с дымчатым стеклом, навеска справа, бак для конденсата слева сверху, решётка теплообменника внизу.",
+  "type_proposed": "dryer",
+  "sources": [
+    "procedural"
+  ],
+  "nodes": [
+    "door"
+  ],
+  "reference": {
+    "brand": "Samsung",
+    "model": "DV90T5240AW",
+    "url": "https://www.samsung.com/kz_ru/washers-and-dryers/"
+  },
+  "notes": "",
+  "mounting": "freestanding"
+}

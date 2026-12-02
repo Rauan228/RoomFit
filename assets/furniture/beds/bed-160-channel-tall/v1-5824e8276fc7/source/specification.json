@@ -1,0 +1,81 @@
+{
+  "asset_id": "bed-160-channel-tall",
+  "name": "Кровать двуспальная 160×200, высокое изголовье",
+  "category": "beds",
+  "catalog_category": "Кровати",
+  "type": "bed",
+  "dimensions": {
+    "width_mm": 1878.6,
+    "depth_mm": 2212.2,
+    "height_mm": 1299.9
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 700,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Оригинальный",
+      "color": "#c9bba7",
+      "roughness": 0.92
+    },
+    {
+      "id": "graphite",
+      "name": "Графит",
+      "color": "#55585c",
+      "roughness": 0.92
+    },
+    {
+      "id": "sage",
+      "name": "Шалфей",
+      "color": "#8d9a80",
+      "roughness": 0.93
+    },
+    {
+      "id": "terracotta",
+      "name": "Терракота",
+      "color": "#a2593a",
+      "roughness": 0.92
+    },
+    {
+      "id": "navy",
+      "name": "Тёмно-синий",
+      "color": "#2f3a4f",
+      "roughness": 0.9
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-5824e8276fc7",
+  "tags": [
+    "двуспальная",
+    "160×200",
+    "мягкая",
+    "высокое изголовье",
+    "вертикальная стёжка"
+  ],
+  "style": "modern",
+  "description_ru": "Мягкая кровать 160×200 с высоким изголовьем во всю ширину с вертикальной стёжкой, на скрытом цоколе.",
+  "sources": [
+    "polyhaven:cotton_jersey",
+    "polyhaven:knitted_fleece",
+    "polyhaven:poly_wool_herringbone",
+    "polyhaven:rough_linen",
+    "polyhaven:velour_velvet",
+    "procedural"
+  ],
+  "nodes": [
+    "bed"
+  ]
+}

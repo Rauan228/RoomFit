@@ -1,0 +1,13 @@
+{
+  "asset_id": "tv-frame-55",
+  "generation_version": "v1-f3d28fb154be",
+  "files": {
+    "3d/model.glb": "97a0ead300f8e28971994f9f2a3c39af84711518174d7ae1e768be4367c9effb",
+    "validation/coordinates.png": "04bbf31a32d5ba21414fbd1bdd031d7daea2aa6c8442719b5a42aad5de8c6986",
+    "2d/original/top_view_1024.webp": "6e6f840981d1e4895306a6ca9d08e4b49b549fe5c2041aa8ad4d375b3d9239f1",
+    "2d/black/top_view_1024.webp": "95988bf1e7894434d544730df3c17bc7e2775e1c49f37430df53690627ae6c22",
+    "2d/teak/top_view_1024.webp": "073539e11c4c1331f95f1c806895c0b6109798dc40178f6bb78334531df1c1cd",
+    "2d/beige/top_view_1024.webp": "e6b51eb59727503f57e66fc06b5bfbec41c376a4c2c4da22f93b3f933afd5a0d",
+    "2d/brown/top_view_1024.webp": "2c4bde72c1b530ed57f8530eb68b8244c5da878661c182c3179d5740b82c8563"
+  }
+}

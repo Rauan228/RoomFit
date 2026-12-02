@@ -1,0 +1,73 @@
+{
+ "asset_id": "sofa-loveseat-compact",
+ "name": "Диванчик компактный (лавсит)",
+ "catalog_category": "Диваны",
+ "type": "sofa",
+ "type_proposed": null,
+ "dimensions": {
+  "width_mm": 1433,
+  "depth_mm": 867,
+  "height_mm": 831
+ },
+ "installation": "floor",
+ "elevation_mm": 0,
+ "clearance_mm": 550,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Терракотовый вельвет",
+   "color": "#a8613f",
+   "roughness": 0.88
+  },
+  {
+   "id": "rust",
+   "name": "Ржавчина",
+   "color": "#8c4a2c",
+   "roughness": 0.88
+  },
+  {
+   "id": "moss",
+   "name": "Мох",
+   "color": "#6b7046",
+   "roughness": 0.88
+  },
+  {
+   "id": "caramel",
+   "name": "Карамель",
+   "color": "#b98a52",
+   "roughness": 0.88
+  },
+  {
+   "id": "stone",
+   "name": "Камень",
+   "color": "#9c958a",
+   "roughness": 0.9
+  }
+ ],
+ "tags": [
+  "двухместный",
+  "компактный",
+  "вельвет",
+  "на ножках"
+ ],
+ "style": "retro",
+ "description_ru": "Небольшой двухместный диванчик с цельной подушкой сиденья, на конических ножках с латунными наконечниками. Обивка — вельвет в рубчик.",
+ "license": "CC0-1.0",
+ "sources": [
+  "polyhaven:curly_teddy_natural",
+  "polyhaven:ribbed_corduroy",
+  "polyhaven:walnut_veneer",
+  "procedural"
+ ],
+ "inspiration": "Compact loveseat with a bench seat cushion and cone legs with metal ferrules",
+ "tris": 33108,
+ "bytes": 338992,
+ "nodes": [
+  "cushion_back_1",
+  "cushion_back_2",
+  "cushion_seat_1",
+  "frame",
+  "legs",
+  "pillow_1"
+ ]
+}

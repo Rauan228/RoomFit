@@ -1,0 +1,88 @@
+{
+ "asset_id": "plant-succulent-small",
+ "name": "Суккулент в горшке",
+ "catalog_category": "Декор",
+ "type": "plant",
+ "type_proposed": null,
+ "dimensions": {
+  "width_mm": 171,
+  "depth_mm": 187,
+  "height_mm": 215
+ },
+ "installation": "floor",
+ "elevation_mm": 0,
+ "clearance_mm": 0,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Белый",
+   "color": "#efece6",
+   "roughness": 0.45
+  },
+  {
+   "id": "pink",
+   "name": "Пудровый",
+   "color": "#d9b8aa",
+   "roughness": 0.5
+  },
+  {
+   "id": "black",
+   "name": "Чёрный",
+   "color": "#2d2d2f",
+   "roughness": 0.5
+  },
+  {
+   "id": "speckle",
+   "name": "Песочный",
+   "color": "#cbbfa8",
+   "roughness": 0.6
+  },
+  {
+   "id": "green",
+   "name": "Шалфей",
+   "color": "#9ba893",
+   "roughness": 0.5
+  }
+ ],
+ "tags": [
+  "растение",
+  "маленькое",
+  "суккулент",
+  "настольное"
+ ],
+ "style": "minimal",
+ "description_ru": "Хавортия в маленьком керамическом горшке с поддоном — для полки, подоконника или стола.",
+ "license": "CC0-1.0",
+ "sources": [
+  "polyhaven:plaster_grey_04",
+  "polyhaven:potted_plant_04",
+  "procedural"
+ ],
+ "inspiration": "Small striped succulent in a straight-sided ceramic pot with a saucer",
+ "tris": 5250,
+ "bytes": 342324,
+ "nodes": [
+  "pot",
+  "pot_soil",
+  "potted_plant_04_plant"
+ ],
+ "pivot": "bottom_center",
+ "bounds_mm": {
+  "min": [
+   -85,
+   0,
+   -94
+  ],
+  "max": [
+   85,
+   215,
+   94
+  ]
+ },
+ "materials": [
+  "primary",
+  "soil",
+  "potted_plant_04"
+ ],
+ "notes": "Poly Haven haworthia scan scaled x1.01"
+}

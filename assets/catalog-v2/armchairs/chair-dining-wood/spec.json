@@ -1,0 +1,66 @@
+{
+ "asset_id": "chair-dining-wood",
+ "name": "Стул обеденный деревянный",
+ "catalog_category": "Кресла",
+ "type": "chair",
+ "type_proposed": null,
+ "dimensions": {
+  "width_mm": 440,
+  "depth_mm": 477,
+  "height_mm": 805
+ },
+ "installation": "floor",
+ "elevation_mm": 0,
+ "clearance_mm": 600,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Натуральный дуб",
+   "color": "#c59c6c",
+   "roughness": 0.6
+  },
+  {
+   "id": "walnut",
+   "name": "Орех",
+   "color": "#6b4a33",
+   "roughness": 0.55
+  },
+  {
+   "id": "black",
+   "name": "Чёрный",
+   "color": "#2b2927",
+   "roughness": 0.5
+  },
+  {
+   "id": "white",
+   "name": "Белый",
+   "color": "#ece8e0",
+   "roughness": 0.55
+  },
+  {
+   "id": "ash",
+   "name": "Светлый ясень",
+   "color": "#ddc7a4",
+   "roughness": 0.6
+  }
+ ],
+ "tags": [
+  "обеденный",
+  "массив",
+  "деревянный",
+  "кухня"
+ ],
+ "style": "scandinavian",
+ "description_ru": "Обеденный стул из массива дуба: слегка вогнутое сиденье, конические ножки с царгами, гнутая спинка.",
+ "license": "CC0-1.0",
+ "sources": [
+  "polyhaven:oak_veneer_01",
+  "procedural"
+ ],
+ "inspiration": "Scandinavian solid-wood dining chair with bent top rail and tapered legs",
+ "tris": 6636,
+ "bytes": 283172,
+ "nodes": [
+  "chair"
+ ]
+}

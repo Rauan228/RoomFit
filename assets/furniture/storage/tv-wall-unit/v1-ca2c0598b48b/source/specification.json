@@ -1,0 +1,88 @@
+{
+  "asset_id": "tv-wall-unit",
+  "name": "Стенка под ТВ с пеналом, 240 см",
+  "category": "storage",
+  "catalog_category": "Шкафы",
+  "type": "dresser",
+  "dimensions": {
+    "width_mm": 2400.0,
+    "depth_mm": 422.4,
+    "height_mm": 1900.0
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 600,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Оригинальный",
+      "color": "#e4ded3",
+      "roughness": 0.6
+    },
+    {
+      "id": "white",
+      "name": "Белый матовый",
+      "color": "#ebe8e1",
+      "roughness": 0.6
+    },
+    {
+      "id": "graphite",
+      "name": "Графит",
+      "color": "#4b4d50",
+      "roughness": 0.55
+    },
+    {
+      "id": "sage",
+      "name": "Шалфей",
+      "color": "#9aa38c",
+      "roughness": 0.6
+    },
+    {
+      "id": "cashmere",
+      "name": "Кашемир",
+      "color": "#d3c5b3",
+      "roughness": 0.6
+    },
+    {
+      "id": "black",
+      "name": "Чёрный",
+      "color": "#2b2a29",
+      "roughness": 0.5
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-ca2c0598b48b",
+  "tags": [
+    "ТВ-стенка",
+    "тумба под ТВ",
+    "пенал",
+    "навесная полка",
+    "стеклянная дверца"
+  ],
+  "style": "modern",
+  "description_ru": "Композиция для гостиной: низкая тумба под ТВ с откидными фасадами, высокий пенал со стеклянной дверцей и навесная полка.",
+  "type_proposed": "tv-unit",
+  "sources": [
+    "polyhaven:oak_veneer_01",
+    "polyhaven:white_oak_veneer",
+    "procedural"
+  ],
+  "nodes": [
+    "door_1",
+    "door_2",
+    "door_3",
+    "door_4"
+  ]
+}

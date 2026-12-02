@@ -1,0 +1,63 @@
+{
+  "asset_id": "cooker-electric-50",
+  "generation_version": "v1-b22d5f0455fe",
+  "status": "approved",
+  "checks": {
+    "renderer_provenance": true,
+    "dimensions": true,
+    "pivot": true,
+    "silhouettes": true,
+    "variant_geometry": true,
+    "orientation_not_mirrored": true,
+    "material": true,
+    "rotation": true,
+    "geometry_budget": true,
+    "valid_footprints": true,
+    "structural_parts_connected": true
+  },
+  "dimension_error_mm": 2.9e-05,
+  "pivot_error_mm": 0.0,
+  "material_error": 0.0,
+  "coordinate_pass_max_error": 0.004368,
+  "triangles": 4688,
+  "glb_bytes": 64256,
+  "model_sha256": "573862b38c83cd706359ea9ea3f99a0f19b8ef3a08fc6394b8b5d4a8e2e3ae9c",
+  "variants": [
+    {
+      "id": "original",
+      "silhouette_iou": 0.99653,
+      "transparent_background": true,
+      "geometry_mask_sha256": "fd5f862677908e8c34ea81f0f99551733fde4ef33e19007e9343512695b74d9f"
+    },
+    {
+      "id": "silver",
+      "silhouette_iou": 0.99653,
+      "transparent_background": true,
+      "geometry_mask_sha256": "fd5f862677908e8c34ea81f0f99551733fde4ef33e19007e9343512695b74d9f"
+    }
+  ],
+  "rotations": [
+    {
+      "angle": 0,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 45,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 90,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 180,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 270,
+      "max_error_mm": 0.0
+    }
+  ],
+  "renderer": "Blender orthographic / transparent / no ground shadow",
+  "blender_version": "4.5.14 LTS"
+}

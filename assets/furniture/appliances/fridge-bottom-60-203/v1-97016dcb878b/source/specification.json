@@ -1,0 +1,80 @@
+{
+  "asset_id": "fridge-bottom-60-203",
+  "name": "Холодильник двухкамерный 60 см, 203 см, Total No Frost, дисплей",
+  "category": "appliances",
+  "catalog_category": "Техника",
+  "type": "fridge",
+  "dimensions": {
+    "width_mm": 595.0,
+    "depth_mm": 684.1,
+    "height_mm": 2030.0
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 1000,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Платиновый серебристый",
+      "color": "#a7aaad",
+      "roughness": 0.34
+    },
+    {
+      "id": "black-steel",
+      "name": "Чёрная сталь",
+      "color": "#2d2e30",
+      "roughness": 0.38
+    },
+    {
+      "id": "beige",
+      "name": "Бежевый",
+      "color": "#d6cbb6",
+      "roughness": 0.32
+    },
+    {
+      "id": "white",
+      "name": "Белый",
+      "color": "#efefec",
+      "roughness": 0.3
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-97016dcb878b",
+  "tags": [
+    "холодильник",
+    "двухкамерный",
+    "нижняя морозилка",
+    "Total No Frost",
+    "дисплей",
+    "60 см",
+    "LG"
+  ],
+  "style": "modern",
+  "description_ru": "Высокий двухкамерный холодильник 59,5×68,2×203 см: нижняя морозилка, внешний LED-дисплей на двери, ручки-карманы в торцах верхней части дверей.",
+  "sources": [
+    "procedural"
+  ],
+  "nodes": [
+    "door_freezer",
+    "door_fridge"
+  ],
+  "reference": {
+    "brand": "LG",
+    "model": "GA-B509CQSL / GC-B509SMUM",
+    "url": "https://www.lg.com/kz/refrigerators/bottom-freezer/gc-b509smum/"
+  },
+  "notes": "",
+  "mounting": "freestanding"
+}

@@ -1,0 +1,80 @@
+{
+ "asset_id": "mirror-floor-arch",
+ "name": "Зеркало напольное арочное",
+ "catalog_category": "Декор",
+ "type": "wall-shelf",
+ "type_proposed": "mirror",
+ "dimensions": {
+  "width_mm": 600,
+  "depth_mm": 236,
+  "height_mm": 1690
+ },
+ "installation": "floor",
+ "elevation_mm": 0,
+ "clearance_mm": 600,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Дуб",
+   "color": "#b89468",
+   "roughness": 0.6
+  },
+  {
+   "id": "black",
+   "name": "Чёрный",
+   "color": "#2a2a2c",
+   "roughness": 0.5
+  },
+  {
+   "id": "white",
+   "name": "Белый",
+   "color": "#ece9e3",
+   "roughness": 0.5
+  },
+  {
+   "id": "walnut",
+   "name": "Орех",
+   "color": "#6b4a33",
+   "roughness": 0.55
+  }
+ ],
+ "tags": [
+  "зеркало",
+  "напольное",
+  "в полный рост",
+  "арка"
+ ],
+ "style": "modern",
+ "description_ru": "Напольное зеркало в полный рост 60×170 см с арочным верхом в дубовой раме; ставится с наклоном к стене.",
+ "license": "CC0-1.0",
+ "sources": [
+  "polyhaven:oak_veneer_01",
+  "procedural"
+ ],
+ "inspiration": "Full-length arched floor mirror in a slim wooden frame, leaning against the wall",
+ "tris": 676,
+ "bytes": 72548,
+ "nodes": [
+  "back",
+  "frame",
+  "glass"
+ ],
+ "pivot": "bottom_center",
+ "bounds_mm": {
+  "min": [
+   -300,
+   0,
+   -118
+  ],
+  "max": [
+   300,
+   1690,
+   118
+  ]
+ },
+ "materials": [
+  "backing",
+  "primary",
+  "mirror"
+ ]
+}

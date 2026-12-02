@@ -1,0 +1,78 @@
+{
+  "asset_id": "coffee-table-lift-top",
+  "name": "Стол журнальный с подъёмной столешницей 100×55",
+  "category": "tables",
+  "catalog_category": "Столы",
+  "type": "coffee",
+  "dimensions": {
+    "width_mm": 1000,
+    "depth_mm": 550.0,
+    "height_mm": 450.0
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 500,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Дуб натуральный",
+      "color": "#b3825a",
+      "roughness": 0.55
+    },
+    {
+      "id": "walnut",
+      "name": "Орех",
+      "color": "#6b4a33",
+      "roughness": 0.5
+    },
+    {
+      "id": "white",
+      "name": "Белый матовый",
+      "color": "#ebe8e2",
+      "roughness": 0.45
+    },
+    {
+      "id": "black",
+      "name": "Чёрный",
+      "color": "#2a2826",
+      "roughness": 0.45
+    },
+    {
+      "id": "bleached",
+      "name": "Беленый дуб",
+      "color": "#d9c9ae",
+      "roughness": 0.55
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-41d1869190dd",
+  "tags": [
+    "журнальный",
+    "с подъёмной столешницей",
+    "хранение",
+    "трансформер"
+  ],
+  "style": "modern",
+  "description_ru": "Журнальный стол-трансформер: подъёмная крышка (узел lift_top) превращает его в рабочее место, внутри — отсек для хранения, внизу открытая ниша.",
+  "type_proposed": "lift-top-coffee-table",
+  "sources": [
+    "polyhaven:oak_veneer_05",
+    "procedural"
+  ],
+  "nodes": [
+    "body",
+    "lift_top"
+  ]
+}

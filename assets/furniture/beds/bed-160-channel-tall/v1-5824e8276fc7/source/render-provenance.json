@@ -1,0 +1,13 @@
+{
+  "asset_id": "bed-160-channel-tall",
+  "generation_version": "v1-5824e8276fc7",
+  "files": {
+    "3d/model.glb": "0fba475adf4d1f6a8f4d7fccaad7894f2406f33aa0d9273efeb85402b4c95a2d",
+    "validation/coordinates.png": "14364f6ebca0dc412e4f95792a485f19658d42aceef626b73bf225673b9e206b",
+    "2d/original/top_view_1024.webp": "4f415f43e71217e85de545d5f274571315be13ec0b801e695b419dcf6833a60e",
+    "2d/graphite/top_view_1024.webp": "471b44c649d73e63c29ac0461c975e3bd147873a705033dd218694c4c533edbd",
+    "2d/sage/top_view_1024.webp": "9e8cac26ffa20a90cf4f65249ccdb99ac257eb0e3f142c11c475d0dfc70f05c2",
+    "2d/terracotta/top_view_1024.webp": "78b0122b3a51c6b3b3e054a8b3ed1be536939e6c4eed77fd4add517258b77e75",
+    "2d/navy/top_view_1024.webp": "0f2a028294132320c0d5a48a6946e2b7273206969e0935dcfc355339a1c70772"
+  }
+}

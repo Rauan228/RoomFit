@@ -1,0 +1,76 @@
+{
+  "asset_id": "desk-corner-l-140x120-r",
+  "name": "Стол письменный угловой 140×120, правый",
+  "category": "tables",
+  "catalog_category": "Столы",
+  "type": "desk",
+  "dimensions": {
+    "width_mm": 1400.0,
+    "depth_mm": 1200.0,
+    "height_mm": 750.0
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 800,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Дуб натуральный",
+      "color": "#b3825a",
+      "roughness": 0.55
+    },
+    {
+      "id": "walnut",
+      "name": "Орех",
+      "color": "#6b4a33",
+      "roughness": 0.5
+    },
+    {
+      "id": "white",
+      "name": "Белый матовый",
+      "color": "#ebe8e2",
+      "roughness": 0.45
+    },
+    {
+      "id": "black",
+      "name": "Чёрный",
+      "color": "#2a2826",
+      "roughness": 0.45
+    },
+    {
+      "id": "bleached",
+      "name": "Беленый дуб",
+      "color": "#d9c9ae",
+      "roughness": 0.55
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-d84fb93b4c9a",
+  "tags": [
+    "угловой",
+    "Г-образный",
+    "левый",
+    "140×120"
+  ],
+  "style": "modern",
+  "description_ru": "Г-образный угловой стол: основная часть 140×60 вдоль стены, приставная секция 60 см слева, металлический каркас и кабель-канал. Правое исполнение = зеркальное отражение по X.",
+  "type_proposed": "corner-desk",
+  "sources": [
+    "polyhaven:oak_veneer_05",
+    "procedural"
+  ],
+  "nodes": [],
+  "mirror_of": "desk-corner-l-140x120"
+}

@@ -1,0 +1,13 @@
+{
+  "asset_id": "coffee-table-lift-top",
+  "generation_version": "v1-41d1869190dd",
+  "files": {
+    "3d/model.glb": "8c4bb219bd4c6201d2b8b8273cddd4a8d6a6656f3d3aa249b4e11b5ca767aeb5",
+    "validation/coordinates.png": "3ae6bfd3b6ea8f3772e220a7e0128a16230e5f9f588cba5a5874e01b2418612e",
+    "2d/original/top_view_1024.webp": "a9bda38ede7cfd1dee22c63b5e5caf394af211f646f0915ea1a613db81b5254b",
+    "2d/walnut/top_view_1024.webp": "1123df6fe2c633d7c104ec3131ba85b1603620df41564d35f7b3b09725962bfa",
+    "2d/white/top_view_1024.webp": "391f37ea63b786e5573589eb2e9cb74cc66efe02f02a9346cb8a182182e5d14c",
+    "2d/black/top_view_1024.webp": "8b80974b235e0128b69df8193db4644fa5fcefbdad1a88702bbb59bc3b59c4fa",
+    "2d/bleached/top_view_1024.webp": "d9d8627f6970d9de6e4b6d898ec6ce8ab00f39cfbb93c965b8c22d721231018a"
+  }
+}

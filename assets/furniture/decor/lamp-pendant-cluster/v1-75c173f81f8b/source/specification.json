@@ -1,0 +1,76 @@
+{
+  "asset_id": "lamp-pendant-cluster",
+  "name": "Подвесной светильник каскад",
+  "category": "decor",
+  "catalog_category": "Декор",
+  "type": "lamp",
+  "dimensions": {
+    "width_mm": 379.8,
+    "depth_mm": 374.9,
+    "height_mm": 1187.3
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "ceiling",
+  "elevation_mm": 1512.7,
+  "clearance_mm": 0,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Латунь",
+      "color": "#c4a06b",
+      "roughness": 0.3
+    },
+    {
+      "id": "black",
+      "name": "Чёрный",
+      "color": "#252527",
+      "roughness": 0.45
+    },
+    {
+      "id": "chrome",
+      "name": "Хром",
+      "color": "#d5d6d8",
+      "roughness": 0.12
+    },
+    {
+      "id": "white",
+      "name": "Белый",
+      "color": "#eeece8",
+      "roughness": 0.45
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-75c173f81f8b",
+  "tags": [
+    "подвесной",
+    "каскад",
+    "шары",
+    "опаловое стекло"
+  ],
+  "style": "modern",
+  "description_ru": "Каскадная люстра из пяти опаловых шаров Ø14–20 см на разной высоте с круглой потолочной планкой Ø33 см.",
+  "sources": [
+    "procedural"
+  ],
+  "nodes": [
+    "canopy",
+    "cord_0",
+    "globe_0"
+  ],
+  "light_mm": [
+    -10,
+    450.3,
+    -3
+  ]
+}

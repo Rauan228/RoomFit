@@ -1,0 +1,74 @@
+{
+  "asset_id": "plant-fiddle-leaf-floor",
+  "name": "Фикус лировидный в бетонном кашпо",
+  "category": "decor",
+  "catalog_category": "Декор",
+  "type": "plant",
+  "dimensions": {
+    "width_mm": 733.2,
+    "depth_mm": 744.2,
+    "height_mm": 1636.1
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 0,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Серый бетон",
+      "color": "#9d9a94",
+      "roughness": 0.9
+    },
+    {
+      "id": "white",
+      "name": "Белый",
+      "color": "#e9e6df",
+      "roughness": 0.8
+    },
+    {
+      "id": "anthracite",
+      "name": "Антрацит",
+      "color": "#3d3f42",
+      "roughness": 0.85
+    },
+    {
+      "id": "clay",
+      "name": "Глина",
+      "color": "#b98a6a",
+      "roughness": 0.9
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-a633250fc78a",
+  "tags": [
+    "растение",
+    "крупное",
+    "фикус",
+    "дерево",
+    "напольное"
+  ],
+  "style": "modern",
+  "description_ru": "Деревце фикуса лировидного ~1,5 м с крупными глянцевыми листьями в конусном кашпо под бетон Ø42 см.",
+  "sources": [
+    "polyhaven:concrete_floor_01",
+    "procedural"
+  ],
+  "nodes": [
+    "branch_0",
+    "leaves",
+    "pot",
+    "pot_soil"
+  ]
+}

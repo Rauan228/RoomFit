@@ -1,0 +1,13 @@
+{
+  "asset_id": "bath-corner-asym-160x100",
+  "generation_version": "v1-ec0a94374f5d",
+  "files": {
+    "3d/model.glb": "eaded35fb46436871c7c59d09aac460e2cd43a3227d6fd697f253a85e176ffc5",
+    "validation/coordinates.png": "10d0d5fef5c3ce4942fb2dbaf245cb4ff92eacf056a766b4144c2eb86911f6a1",
+    "2d/original/top_view_1024.webp": "b520905a15b8d8e359af89c9509555b34af7c1963f5a777982d7c57c274281b5",
+    "2d/matte-white/top_view_1024.webp": "022d86117fb2375533906dcf3d9085a40643801167ea6ece9961d2d31faba199",
+    "2d/black-matte/top_view_1024.webp": "52b63572afccbacea09b89f33009bd38e425643bb79fb0a3b94a44a93d8bffd1",
+    "2d/grey-stone/top_view_1024.webp": "decfdb7f81a943d6ed10a184013426b74d4a91e9947a0a38598e1bd34ea724b3",
+    "2d/beige/top_view_1024.webp": "f6c9bbbe36b8503e0e9892dd49313eae51346d6001797ac5f93696fb9e9f5231"
+  }
+}

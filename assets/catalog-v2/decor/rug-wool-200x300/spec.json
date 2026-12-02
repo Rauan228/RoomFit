@@ -1,0 +1,90 @@
+{
+ "asset_id": "rug-wool-200x300",
+ "name": "Ковёр шерстяной 200×300",
+ "catalog_category": "Декор",
+ "type": "rug",
+ "type_proposed": null,
+ "dimensions": {
+  "width_mm": 3000,
+  "depth_mm": 2000,
+  "height_mm": 13
+ },
+ "installation": "floor",
+ "elevation_mm": 0,
+ "clearance_mm": 0,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Натуральный",
+   "color": "#d8ccb8",
+   "roughness": 0.95
+  },
+  {
+   "id": "grey",
+   "name": "Серый меланж",
+   "color": "#a9a7a2",
+   "roughness": 0.95
+  },
+  {
+   "id": "sand",
+   "name": "Песок",
+   "color": "#cdb48f",
+   "roughness": 0.95
+  },
+  {
+   "id": "charcoal",
+   "name": "Уголь",
+   "color": "#55575a",
+   "roughness": 0.95
+  },
+  {
+   "id": "terracotta",
+   "name": "Терракота",
+   "color": "#b67a5e",
+   "roughness": 0.95
+  },
+  {
+   "id": "sage",
+   "name": "Шалфей",
+   "color": "#a3ad98",
+   "roughness": 0.95
+  }
+ ],
+ "tags": [
+  "ковёр",
+  "шерсть",
+  "короткий ворс",
+  "200x300",
+  "кайма"
+ ],
+ "style": "modern",
+ "description_ru": "Шерстяной ковёр с коротким ворсом 12 мм, вырезанной тональной двойной каймой и обшитым краем.",
+ "license": "CC0-1.0",
+ "sources": [
+  "polyhaven:cotton_jersey",
+  "procedural"
+ ],
+ "inspiration": "Plain low-pile wool area rug with a carved tonal double border and a bound edge",
+ "tris": 16050,
+ "bytes": 226984,
+ "nodes": [
+  "rug"
+ ],
+ "pivot": "bottom_center",
+ "bounds_mm": {
+  "min": [
+   -1500,
+   0,
+   -1000
+  ],
+  "max": [
+   1500,
+   13,
+   1000
+  ]
+ },
+ "materials": [
+  "primary",
+  "binding"
+ ]
+}

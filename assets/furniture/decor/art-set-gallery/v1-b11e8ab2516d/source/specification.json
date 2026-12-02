@@ -1,0 +1,81 @@
+{
+  "asset_id": "art-set-gallery",
+  "name": "Набор постеров в рамах (3 шт.)",
+  "category": "decor",
+  "catalog_category": "Декор",
+  "type": "wall-shelf",
+  "dimensions": {
+    "width_mm": 1560.0,
+    "depth_mm": 24.9,
+    "height_mm": 800.1
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "wall",
+  "elevation_mm": 1200,
+  "clearance_mm": 0,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Дуб",
+      "color": "#b58e64",
+      "roughness": 0.6
+    },
+    {
+      "id": "black",
+      "name": "Чёрный",
+      "color": "#262628",
+      "roughness": 0.5
+    },
+    {
+      "id": "white",
+      "name": "Белый",
+      "color": "#eceae5",
+      "roughness": 0.5
+    },
+    {
+      "id": "walnut",
+      "name": "Орех",
+      "color": "#6b4a33",
+      "roughness": 0.55
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-b11e8ab2516d",
+  "tags": [
+    "картины",
+    "постеры",
+    "галерея",
+    "рамы",
+    "набор"
+  ],
+  "style": "scandinavian",
+  "description_ru": "Галерея из трёх оригинальных абстрактных постеров в деревянных рамах с паспарту: 60×80 и 2×40×50 см.",
+  "type_proposed": "art",
+  "sources": [
+    "polyhaven:oak_veneer_01",
+    "procedural"
+  ],
+  "nodes": [
+    "art_a_back",
+    "art_a_frame",
+    "art_a_mat",
+    "art_a_print",
+    "art_b_back",
+    "art_b_mat",
+    "art_b_print",
+    "art_c_back",
+    "art_c_mat",
+    "art_c_print"
+  ]
+}

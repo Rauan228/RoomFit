@@ -1,0 +1,75 @@
+{
+  "asset_id": "shower-walkin-120x80",
+  "generation_version": "v1-3e5f6dcc595d",
+  "status": "approved",
+  "checks": {
+    "renderer_provenance": true,
+    "dimensions": true,
+    "pivot": true,
+    "silhouettes": true,
+    "variant_geometry": true,
+    "orientation_not_mirrored": true,
+    "material": true,
+    "rotation": true,
+    "geometry_budget": true,
+    "valid_footprints": true,
+    "structural_parts_connected": true
+  },
+  "dimension_error_mm": 0.027338,
+  "pivot_error_mm": 0.0,
+  "material_error": 0.0,
+  "coordinate_pass_max_error": 0.004379,
+  "triangles": 11504,
+  "glb_bytes": 60004,
+  "model_sha256": "69d9bd1fa8b0f4c7e6d6c4c33c45a78cce41c048498e0b78d12d4df4ba089904",
+  "variants": [
+    {
+      "id": "original",
+      "silhouette_iou": 0.99725,
+      "transparent_background": true,
+      "geometry_mask_sha256": "4841f85af2faa2c0a5a5c9833f871dbfa83b20079d7130f2ecfaa493e0882340"
+    },
+    {
+      "id": "graphite",
+      "silhouette_iou": 0.99725,
+      "transparent_background": true,
+      "geometry_mask_sha256": "4841f85af2faa2c0a5a5c9833f871dbfa83b20079d7130f2ecfaa493e0882340"
+    },
+    {
+      "id": "concrete",
+      "silhouette_iou": 0.99725,
+      "transparent_background": true,
+      "geometry_mask_sha256": "4841f85af2faa2c0a5a5c9833f871dbfa83b20079d7130f2ecfaa493e0882340"
+    },
+    {
+      "id": "sand",
+      "silhouette_iou": 0.99725,
+      "transparent_background": true,
+      "geometry_mask_sha256": "4841f85af2faa2c0a5a5c9833f871dbfa83b20079d7130f2ecfaa493e0882340"
+    }
+  ],
+  "rotations": [
+    {
+      "angle": 0,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 45,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 90,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 180,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 270,
+      "max_error_mm": 0.0
+    }
+  ],
+  "renderer": "Blender orthographic / transparent / no ground shadow",
+  "blender_version": "4.5.14 LTS"
+}

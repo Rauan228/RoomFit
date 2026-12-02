@@ -1,0 +1,446 @@
+{
+  "asset_id": "kitchen-wall-open-30",
+  "name": "Открытая полка навесная 30 см",
+  "category": "kitchen",
+  "catalog_category": "Кухня",
+  "type": "wall-shelf",
+  "dimensions": {
+    "width_mm": 300.0,
+    "depth_mm": 300.0,
+    "height_mm": 720.0
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "wall",
+  "elevation_mm": 1450,
+  "clearance_mm": 0,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Дуб",
+      "color": "#c49a6c",
+      "roughness": 0.7,
+      "top_2d": "2d/original/top_view_512.webp",
+      "top_128": "2d/original/top_view_128.webp",
+      "top_256": "2d/original/top_view_256.webp",
+      "top_1024": "2d/original/top_view_1024.webp"
+    },
+    {
+      "id": "white",
+      "name": "Белый",
+      "color": "#ebe9e3",
+      "roughness": 0.62,
+      "top_2d": "2d/white/top_view_512.webp",
+      "top_128": "2d/white/top_view_128.webp",
+      "top_256": "2d/white/top_view_256.webp",
+      "top_1024": "2d/white/top_view_1024.webp"
+    },
+    {
+      "id": "walnut",
+      "name": "Орех",
+      "color": "#7a5538",
+      "roughness": 0.6,
+      "top_2d": "2d/walnut/top_view_512.webp",
+      "top_128": "2d/walnut/top_view_128.webp",
+      "top_256": "2d/walnut/top_view_256.webp",
+      "top_1024": "2d/walnut/top_view_1024.webp"
+    },
+    {
+      "id": "black",
+      "name": "Чёрный",
+      "color": "#2a2a2b",
+      "roughness": 0.6,
+      "top_2d": "2d/black/top_view_512.webp",
+      "top_128": "2d/black/top_view_128.webp",
+      "top_256": "2d/black/top_view_256.webp",
+      "top_1024": "2d/black/top_view_1024.webp"
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-c2a213132b61",
+  "tags": [
+    "открытая полка",
+    "навесной",
+    "30 см",
+    "дуб"
+  ],
+  "style": "scandinavian",
+  "description_ru": "Открытый торцевой модуль 30×72 см из дуба с двумя полками — завершает ряд навесных шкафов.",
+  "type_proposed": "kitchen-wall-cabinet",
+  "sources": [
+    "polyhaven:ash_veneer",
+    "polyhaven:oak_veneer_01",
+    "procedural"
+  ],
+  "nodes": [],
+  "assets": {
+    "model_3d": "3d/model.glb",
+    "top_2d": "2d/original/top_view_512.webp",
+    "technical_2d": "2d/technical.svg",
+    "preview": "previews/isometric.webp",
+    "comparison": "comparison.jpg"
+  },
+  "top_frame_mm": {
+    "frame_width_mm": 302.40002274513245,
+    "frame_depth_mm": 302.40002274513245
+  },
+  "footprints": {
+    "visual": [
+      {
+        "outer": [
+          {
+            "x": 0.065,
+            "y": 1
+          },
+          {
+            "x": 0.99854,
+            "y": 0.99854
+          },
+          {
+            "x": 0.99854,
+            "y": 0.00146
+          },
+          {
+            "x": 0.06,
+            "y": 0
+          }
+        ],
+        "holes": []
+      },
+      {
+        "outer": [
+          {
+            "x": 0.05854,
+            "y": 0.99854
+          },
+          {
+            "x": 0.06,
+            "y": 0.005
+          },
+          {
+            "x": 0.005,
+            "y": 0
+          },
+          {
+            "x": 0,
+            "y": 0.995
+          }
+        ],
+        "holes": []
+      }
+    ],
+    "collision": [
+      {
+        "outer": [
+          {
+            "x": 0,
+            "y": 0.995
+          },
+          {
+            "x": 0.99854,
+            "y": 0.99854
+          },
+          {
+            "x": 0.99854,
+            "y": 0.00146
+          },
+          {
+            "x": 0.005,
+            "y": 0
+          }
+        ],
+        "holes": []
+      }
+    ],
+    "volumes": [
+      {
+        "min_height_mm": 0.0,
+        "max_height_mm": 720.0,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.06,
+                "y": 0
+              },
+              {
+                "x": 0.06146,
+                "y": 0.99854
+              },
+              {
+                "x": 0.99854,
+                "y": 0.99854
+              },
+              {
+                "x": 0.99854,
+                "y": 0.00146
+              }
+            ],
+            "holes": []
+          },
+          {
+            "outer": [
+              {
+                "x": 0.005,
+                "y": 1
+              },
+              {
+                "x": 0.06,
+                "y": 0.995
+              },
+              {
+                "x": 0.055,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0.005
+              }
+            ],
+            "holes": []
+          }
+        ]
+      },
+      {
+        "min_height_mm": 18.0,
+        "max_height_mm": 539.0,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.2643,
+                "y": 0.75237
+              },
+              {
+                "x": 0.37244,
+                "y": 0.82463
+              },
+              {
+                "x": 0.5,
+                "y": 0.85
+              },
+              {
+                "x": 0.62756,
+                "y": 0.82463
+              },
+              {
+                "x": 0.7357,
+                "y": 0.75237
+              },
+              {
+                "x": 0.80796,
+                "y": 0.64423
+              },
+              {
+                "x": 0.83333,
+                "y": 0.51667
+              },
+              {
+                "x": 0.80796,
+                "y": 0.38911
+              },
+              {
+                "x": 0.7357,
+                "y": 0.28096
+              },
+              {
+                "x": 0.62756,
+                "y": 0.20871
+              },
+              {
+                "x": 0.5,
+                "y": 0.18333
+              },
+              {
+                "x": 0.37244,
+                "y": 0.20871
+              },
+              {
+                "x": 0.2643,
+                "y": 0.28096
+              },
+              {
+                "x": 0.19204,
+                "y": 0.38911
+              },
+              {
+                "x": 0.16667,
+                "y": 0.51667
+              },
+              {
+                "x": 0.19204,
+                "y": 0.64423
+              }
+            ],
+            "holes": []
+          }
+        ]
+      },
+      {
+        "min_height_mm": 168.0,
+        "max_height_mm": 198.0,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.20454,
+                "y": 0.53451
+              },
+              {
+                "x": 0.23905,
+                "y": 0.59428
+              },
+              {
+                "x": 0.26667,
+                "y": 0.61547
+              },
+              {
+                "x": 0.29882,
+                "y": 0.62879
+              },
+              {
+                "x": 0.36784,
+                "y": 0.62879
+              },
+              {
+                "x": 0.4,
+                "y": 0.61547
+              },
+              {
+                "x": 0.4488,
+                "y": 0.56667
+              },
+              {
+                "x": 0.46212,
+                "y": 0.53451
+              },
+              {
+                "x": 0.46212,
+                "y": 0.46549
+              },
+              {
+                "x": 0.4488,
+                "y": 0.43333
+              },
+              {
+                "x": 0.4,
+                "y": 0.38453
+              },
+              {
+                "x": 0.36784,
+                "y": 0.37121
+              },
+              {
+                "x": 0.29882,
+                "y": 0.37121
+              },
+              {
+                "x": 0.23905,
+                "y": 0.40572
+              },
+              {
+                "x": 0.21786,
+                "y": 0.43333
+              },
+              {
+                "x": 0.20454,
+                "y": 0.46549
+              }
+            ],
+            "holes": []
+          }
+        ]
+      },
+      {
+        "min_height_mm": 18.0,
+        "max_height_mm": 128.0,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.61852,
+                "y": 0.47667
+              },
+              {
+                "x": 0.60333,
+                "y": 0.53333
+              },
+              {
+                "x": 0.6072,
+                "y": 0.56267
+              },
+              {
+                "x": 0.61852,
+                "y": 0.59
+              },
+              {
+                "x": 0.66,
+                "y": 0.63148
+              },
+              {
+                "x": 0.71667,
+                "y": 0.64667
+              },
+              {
+                "x": 0.746,
+                "y": 0.6428
+              },
+              {
+                "x": 0.77333,
+                "y": 0.63148
+              },
+              {
+                "x": 0.81482,
+                "y": 0.59
+              },
+              {
+                "x": 0.83,
+                "y": 0.53333
+              },
+              {
+                "x": 0.82614,
+                "y": 0.504
+              },
+              {
+                "x": 0.81482,
+                "y": 0.47667
+              },
+              {
+                "x": 0.77333,
+                "y": 0.43518
+              },
+              {
+                "x": 0.71667,
+                "y": 0.42
+              },
+              {
+                "x": 0.68733,
+                "y": 0.42386
+              },
+              {
+                "x": 0.66,
+                "y": 0.43518
+              }
+            ],
+            "holes": []
+          }
+        ]
+      }
+    ],
+    "technical_features": [],
+    "clearance_zones": []
+  },
+  "validation_status": "approved",
+  "triangles": 2452,
+  "glb_bytes": 282060
+}

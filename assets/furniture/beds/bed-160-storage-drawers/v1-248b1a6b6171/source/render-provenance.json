@@ -1,0 +1,14 @@
+{
+  "asset_id": "bed-160-storage-drawers",
+  "generation_version": "v1-248b1a6b6171",
+  "files": {
+    "3d/model.glb": "131b2fd7645d0e5bf13ce81e72b639913fad8c68996dfec4df5367829c067510",
+    "validation/coordinates.png": "14a937edf0888c14fb9e10dcce96f28db44128b8018a30c1c17467ba487313d4",
+    "2d/original/top_view_1024.webp": "a29e77e707d6ba56dfbf4df3467cf562236bcc7b9dbbb42f0e63b46e468b6157",
+    "2d/sand/top_view_1024.webp": "ca77621272151dc573aefddcb63099b626cfffaf30987c27f9d4ddb331699a37",
+    "2d/graphite/top_view_1024.webp": "8ce5c3c710b3a3a5437bf7f8de863e72fd7551ce693edc3779c5c7eadae3ccc0",
+    "2d/sage/top_view_1024.webp": "f2e83906248750eb250a2f44f60d3150470ed8f6575a6ba96cb33916e1522b06",
+    "2d/terracotta/top_view_1024.webp": "808a30b0510dba286603980d33e594f62e84cfd8b45eeb0e70d0ea37a531f038",
+    "2d/navy/top_view_1024.webp": "ace1986137e607ac7aa62e1f540fbc33716d76053e500bd50ba750057c21ebfb"
+  }
+}

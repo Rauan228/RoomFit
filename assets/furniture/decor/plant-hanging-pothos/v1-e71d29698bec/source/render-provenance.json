@@ -1,0 +1,12 @@
+{
+  "asset_id": "plant-hanging-pothos",
+  "generation_version": "v1-e71d29698bec",
+  "files": {
+    "3d/model.glb": "4eaa96a62830e5b4d99aa39f40bffda8e5c7396fcd6ed7dac2961ed32c9cc1ea",
+    "validation/coordinates.png": "b4277a685eca4dee101d50fdfa87977eac365204b3ebac3991dc0b472625419b",
+    "2d/original/top_view_1024.webp": "a55bfc6989800328904b43e38d8f0a0a03fa9f94277d386dddddccd25077cc33",
+    "2d/terracotta/top_view_1024.webp": "cfa903430cd9306a0a90be36976829037ebde27b81146e9cbf31c4cab4d0ecaf",
+    "2d/white/top_view_1024.webp": "1daff9671b0b06d047592b9bdef996e7a66f188cc9e9fafac1beef0c76c3d5a0",
+    "2d/charcoal/top_view_1024.webp": "ad8e219db76d6b8bfb22e0d1223a4197651e5a7407290821c56d8b4e85228dd0"
+  }
+}

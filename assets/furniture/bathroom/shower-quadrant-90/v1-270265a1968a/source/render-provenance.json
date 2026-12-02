@@ -1,0 +1,13 @@
+{
+  "asset_id": "shower-quadrant-90",
+  "generation_version": "v1-270265a1968a",
+  "files": {
+    "3d/model.glb": "fe219beb0fe1e3980de7cc8fcf60582aee5b916b062912139733d0c789b66664",
+    "validation/coordinates.png": "e01bf5eb55ba14df6a714940023c149d0aca74b12fd238b42b10a91d18fde0e7",
+    "2d/original/top_view_1024.webp": "8e9f418afc8efe9e1707d38beaf4a5bf159f993dacef82f171e1b92cf05e4a73",
+    "2d/black-matte/top_view_1024.webp": "df731a4389d7f29be65867e055e36fbfa6d4defa5758c37a4cfd9ba32d0b303b",
+    "2d/brushed-gold/top_view_1024.webp": "eee94957276da120be18bebec02c864b1eabe5471fa61154dd15a156052d9ff5",
+    "2d/brushed-steel/top_view_1024.webp": "7179f423374af32fcab05b6a83bf86525fa1e888e0d4e20c05b2c05a614007e3",
+    "2d/gunmetal/top_view_1024.webp": "9c624d8e3a39cd078965d3959e0eee9bd7a24710de5a044a23302828890ed8c0"
+  }
+}

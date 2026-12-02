@@ -1,0 +1,13 @@
+{
+  "asset_id": "table-bar-120x60",
+  "generation_version": "v1-408ba9ac69a5",
+  "files": {
+    "3d/model.glb": "f2b4779e3a9ea206701310cb1e610917f8a3ee20bb42103397f9ee7330c15c8b",
+    "validation/coordinates.png": "a8799da946b25d3b8fd4b61da3d5c89244067a01a967c81644db1145a5c20d7e",
+    "2d/original/top_view_1024.webp": "71326d0165b432aa127765374186e9aac84e7fdcab6660c6e8bddfc49d232262",
+    "2d/walnut/top_view_1024.webp": "1b3f8971a9e516560d959876a46d9551b981dfaf4ff5edf640b0072bd2746dd7",
+    "2d/white/top_view_1024.webp": "7cba010731ddee1555863f0e8ef98a7dc91505fc6cc067973cb5428bb3bb6400",
+    "2d/black/top_view_1024.webp": "a08b887cffe89f38293d621c31aa188cad5243ee4dc715bda86d579fa486707e",
+    "2d/bleached/top_view_1024.webp": "26286550b78d37a29f3500b82e75f137ceff387d6020984f8b8ecc00aa391c4d"
+  }
+}

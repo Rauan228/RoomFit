@@ -30,3 +30,5 @@ api/data/
 /photos/
 /[1-5].png
 /prompt.txt
+# Catalog v2 renders are committed as WebP (asset_factory/catalog_v2/integrate.py reads either)
+/assets/catalog-v2/**/*.png

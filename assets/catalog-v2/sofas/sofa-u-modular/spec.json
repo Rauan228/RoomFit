@@ -1,0 +1,95 @@
+{
+ "asset_id": "sofa-u-modular",
+ "name": "Диван П-образный модульный",
+ "catalog_category": "Диваны",
+ "type": "sofa",
+ "type_proposed": null,
+ "dimensions": {
+  "width_mm": 3701,
+  "depth_mm": 2053,
+  "height_mm": 877
+ },
+ "installation": "floor",
+ "elevation_mm": 0,
+ "clearance_mm": 700,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Светлый грейж",
+   "color": "#d5cfc3",
+   "roughness": 0.92
+  },
+  {
+   "id": "ivory",
+   "name": "Слоновая кость",
+   "color": "#e6e0d3",
+   "roughness": 0.92
+  },
+  {
+   "id": "taupe",
+   "name": "Тауп",
+   "color": "#8f8073",
+   "roughness": 0.9
+  },
+  {
+   "id": "charcoal",
+   "name": "Угольный",
+   "color": "#3f4042",
+   "roughness": 0.88
+  },
+  {
+   "id": "clay",
+   "name": "Глина",
+   "color": "#a87a5f",
+   "roughness": 0.9
+  },
+  {
+   "id": "sage",
+   "name": "Шалфей",
+   "color": "#8d9a85",
+   "roughness": 0.9
+  }
+ ],
+ "tags": [
+  "п-образный",
+  "модульный",
+  "большой",
+  "на цоколе",
+  "трикотаж"
+ ],
+ "style": "contemporary",
+ "description_ru": "Большой П-образный модульный диван: два угловых модуля, два прямых и две боковые секции с подлокотниками. Глубокие мягкие подушки, низкий цоколь.",
+ "license": "CC0-1.0",
+ "sources": [
+  "polyhaven:cotton_jersey",
+  "polyhaven:curly_teddy_natural",
+  "polyhaven:rough_linen",
+  "polyhaven:velour_velvet",
+  "procedural"
+ ],
+ "inspiration": "Large U-shaped modular lounge sofa: corner, middle and armed end modules with deep pillowy cushions on a recessed plinth",
+ "tris": 22596,
+ "bytes": 268792,
+ "nodes": [
+  "cushion_back_1",
+  "cushion_back_2",
+  "cushion_back_3",
+  "cushion_back_4",
+  "cushion_back_5",
+  "cushion_back_6",
+  "cushion_back_7",
+  "cushion_back_8",
+  "cushion_seat_1",
+  "cushion_seat_2",
+  "cushion_seat_3",
+  "cushion_seat_4",
+  "cushion_seat_5",
+  "cushion_seat_6",
+  "frame",
+  "pillow_1",
+  "pillow_2",
+  "pillow_3",
+  "pillow_4",
+  "plinth"
+ ]
+}

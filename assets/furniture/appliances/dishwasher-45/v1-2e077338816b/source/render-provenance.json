@@ -1,0 +1,10 @@
+{
+  "asset_id": "dishwasher-45",
+  "generation_version": "v1-2e077338816b",
+  "files": {
+    "3d/model.glb": "d154054679aad352c17aa4ba3672ff2eef7fce97ba8798647d357f36905167b4",
+    "validation/coordinates.png": "b3c33c850fd1e334425cc97a44fe09db77315a2d8f384295af15f7c1fb177278",
+    "2d/original/top_view_1024.webp": "19d5753d024282c3880c0740bf0e8241f28cdcef10e73322581765b101312825",
+    "2d/silver/top_view_1024.webp": "a2b04c34de7e2cb23efc8a510a1b40977899d79326b0e9a01af959845b614e6c"
+  }
+}

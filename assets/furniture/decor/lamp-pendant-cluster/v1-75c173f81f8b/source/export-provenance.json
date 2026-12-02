@@ -1,0 +1,24 @@
+{
+  "files": {
+    "2d/technical.svg": "3ef299626bf9117f8e0601a90a9f1d68ace26930d11d6197915d8e91d15c959f",
+    "2d/original/top_view_512.webp": "146887f278e59a3d8073d183a2ea88885a2ce0a71b6ab6ff355b83f90528b6a4",
+    "2d/original/top_view_256.webp": "bc2f5f34d66e464635d29168cad35ec68eced52a49be96dc55ccc8dfe6ce557b",
+    "2d/original/top_view_128.webp": "1ffe1818d5cb87c99fa5077a27e68ff3006aa5973407e848d4b46335a3c11ebc",
+    "2d/original/top_view_1024.webp": "f330262b617f0c36573db4e4c8e6a4aba16a6d3e588001cc1aee1f1a8588c234",
+    "2d/black/top_view_512.webp": "ab2bb15611a93bb43cb82f4f1d13df234e55f63024a4a865013664142d70df54",
+    "2d/black/top_view_256.webp": "5b2bb6447e792b77991237f026fe99a964d28c7ff5fcece33d87cfe8d138126b",
+    "2d/black/top_view_128.webp": "e415078786d5e72c885d164b3fc2856870c939a1b5f24a9797abb7b79b521ad7",
+    "2d/black/top_view_1024.webp": "860aeb4cae6042aa2205f75b70ea70a964fbce3262bb6ddb27730ecbce80bf20",
+    "2d/chrome/top_view_512.webp": "36a34c6a10b4ea511e033b26f0bec4eef7fc4675596b229abef100da89e1df14",
+    "2d/chrome/top_view_256.webp": "610c39a2027e6f0d46aa387b426687505aefc8505c6e6f5bdf727003c48d0d8c",
+    "2d/chrome/top_view_128.webp": "de7a8b2d7f084db9fdc789a2af7a98572e478b360bf6490c31f61f4ac4cd928f",
+    "2d/chrome/top_view_1024.webp": "90bdec0dd9083e8208d588e45904e4fc631a2ec2868fc90a5a456b4d199d17eb",
+    "2d/white/top_view_512.webp": "f3fd027aa41d3fa81fe106cf0dd4cbc65008f8f5621eed31e383e47afdd10a03",
+    "2d/white/top_view_256.webp": "bb9cae106078dc9a7dc58380b15162390180237107e3636d21e9738995d4568b",
+    "2d/white/top_view_128.webp": "83a5d5b6553dd94336052205a3adc4b81f157ee00a3223e2c23cdce61896c03d",
+    "2d/white/top_view_1024.webp": "c12686b2d051e7a96a990f0ba7d9b8ea48118a0b075bce3c11798968108ad301",
+    "3d/model.glb": "037ec5e3ad2b0d25f5f1c727275afcd174702da818a5c9e474a2185c9c11daab",
+    "previews/isometric.webp": "d753f7972f00e50c87d1fc7f16fb277ac885f7c3433478005e2dd33fa0ec997d",
+    "comparison.jpg": "9daf2b5bc8c0f8368b871f2e3767cb7978f115dee48fc67130cd2541c6d8c878"
+  }
+}

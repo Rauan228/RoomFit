@@ -1,0 +1,13 @@
+{
+  "asset_id": "toilet-floor-compact",
+  "generation_version": "v1-0337c0f8b720",
+  "files": {
+    "3d/model.glb": "057cc804b799de95e88d8b69884820723db8da958776d032cdb27aca937bd919",
+    "validation/coordinates.png": "4bbf69db86bb15294fb2e47a6478336443926680ea3efa16c8630c613ba8a8a0",
+    "2d/original/top_view_1024.webp": "9dc6369389c68db3f43a84a2e88ca1f06a30e849354e73add01bfc58be76c822",
+    "2d/matte-white/top_view_1024.webp": "4e6ead4c75e443ab9eff845a96c8c4481c7257c1b0eb7367cb4ac235218af600",
+    "2d/black-matte/top_view_1024.webp": "c3acb04022c12d5a932e9651ab8f5a737907e2c7bc048647985a6c70aa9d0324",
+    "2d/grey-stone/top_view_1024.webp": "202146c4453064cec78111c0dff788309b5829e088c6446e2a46ec56de286a06",
+    "2d/beige/top_view_1024.webp": "d21b03b0d8a1bd8a59eaf00df64bb5b28cafaf228afc05500c300c1cd2ab75fc"
+  }
+}

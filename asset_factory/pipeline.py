@@ -91,7 +91,7 @@ def normalize_encoded_footprints(footprints, dimensions):
 
 
 def font(size):
-    for path in (Path("C:/Windows/Fonts/arial.ttf"), Path("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf")):
+    for path in (Path("C:/Windows/Fonts/arial.ttf"), Path("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"), Path("/usr/share/fonts/TTF/DejaVuSans.ttf")):
         if path.exists():
             return ImageFont.truetype(str(path), size)
     return ImageFont.load_default()
@@ -190,8 +190,13 @@ def publish(specs):
         assert_immutable(path.parent, report)
         meta["base_url"] = "/assets/furniture/" + path.parent.relative_to(OUTPUT).as_posix() + "/"
         archived[f'{meta["asset_id"]}@{meta["generation_version"]}'] = meta
-    for spec in specs:
-        folder = folder_for(spec)
+    # Catalog v2 (catalog_v2/integrate.py) supersedes the specification assets in the catalogue;
+    # those stay published as `legacy` so saved projects and templates keep resolving.
+    published_path = FACTORY / "catalog_v2/published.json"
+    catalog_v2 = json.loads(published_path.read_text(encoding="utf-8")) if published_path.exists() else {}
+    current = [(spec["asset_id"], folder_for(spec), True) for spec in specs]
+    current += [(asset_id, OUTPUT / relative, False) for asset_id, relative in catalog_v2.items()]
+    for asset_id, folder, from_spec in current:
         if not (folder / "validation.json").exists():
             continue
         report = json.loads((folder / "validation.json").read_text())
@@ -199,6 +204,8 @@ def publish(specs):
             continue
         assert_immutable(folder, report)
         meta = json.loads((folder / "metadata.json").read_text(encoding="utf-8"))
+        if from_spec and catalog_v2:
+            meta["legacy"] = True
         validate_schema(meta, json.loads((FACTORY / "asset.schema.json").read_text()))
         public_root = ROOT / "platform/public/assets/furniture" / folder.relative_to(OUTPUT)
         public_root.mkdir(parents=True, exist_ok=True)
@@ -208,10 +215,13 @@ def publish(specs):
             shutil.copy2(folder / name, public_root / name)
         prefix = "/assets/furniture/" + folder.relative_to(OUTPUT).as_posix() + "/"
         meta["base_url"] = prefix
-        manifest[spec["asset_id"]] = meta
+        manifest[asset_id] = meta
     for path in (ROOT / "packages/core/src/asset-manifest.json", ROOT / "api/roomfit/asset-manifest.json", ROOT / "platform/public/assets/furniture/manifest.json"):
         write_json(path, manifest)
-    write_json(ROOT / "packages/core/src/asset-versions.json", archived)
+    # The browser bundle resolves current versions from the manifest, so its archive keeps
+    # only superseded ones; the API looks every pinned version up in the full archive.
+    current = {f'{asset_id}@{meta["generation_version"]}' for asset_id, meta in manifest.items()}
+    write_json(ROOT / "packages/core/src/asset-versions.json", {key: meta for key, meta in archived.items() if key not in current})
     write_json(ROOT / "api/roomfit/asset-versions.json", archived)
     for category in sorted({v["category"] for v in manifest.values()}):
         entries = [v for v in manifest.values() if v["category"] == category]

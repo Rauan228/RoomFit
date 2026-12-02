@@ -1,0 +1,13 @@
+{
+  "asset_id": "coffee-table-rect-oak",
+  "generation_version": "v1-ad23c6bbc856",
+  "files": {
+    "3d/model.glb": "56370ad73afb1c67be42c4d12e30136c0df9a02e79f8f925c8c76405cd66b4bc",
+    "validation/coordinates.png": "6c958fe463219bace32a55a51ed85b04bfa660e7d9669ac9c8478b43d18de4a5",
+    "2d/original/top_view_1024.webp": "3d0423e07ef651a2a69ef3154296dca46b723b59ddd1bea7e34cdc53bfc5c625",
+    "2d/walnut/top_view_1024.webp": "1742ca0de1e07f6b0ab3b50bc8e9e5714e78be4b224c89a1994b7c18b23a3bd0",
+    "2d/white/top_view_1024.webp": "da34263d472d2094ac0e06c92aad184d0a5bb82cd7f6f4bf565c02edc570a20f",
+    "2d/black/top_view_1024.webp": "468dd0ade00d9f19ff991a38403be910acbec3ccfa35531065fdf25ddf76298b",
+    "2d/bleached/top_view_1024.webp": "964bfd74b9177bee13a5ee0f1e96c26bf2737d5a3f0df661b0a4d9078aee6040"
+  }
+}

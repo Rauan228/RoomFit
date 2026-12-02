@@ -1,0 +1,63 @@
+{
+ "asset_id": "robot-vacuum",
+ "name": "Робот-пылесос с лидаром",
+ "catalog_category": "Техника",
+ "type": "lamp",
+ "type_proposed": "robot-vacuum",
+ "dimensions": {
+  "width_mm": 351,
+  "depth_mm": 352,
+  "height_mm": 95
+ },
+ "installation": "floor",
+ "elevation_mm": 0,
+ "clearance_mm": 0,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Белый",
+   "color": "#f3f3f1",
+   "roughness": 0.2
+  },
+  {
+   "id": "black",
+   "name": "Чёрный",
+   "color": "#1d1e20",
+   "roughness": 0.22
+  }
+ ],
+ "tags": [
+  "робот-пылесос",
+  "лидар",
+  "влажная уборка",
+  "Xiaomi"
+ ],
+ "style": "minimal",
+ "description_ru": "Робот-пылесос Ø35×9,45 см: глянцевая крышка, лидарная башенка, передний бампер, две кнопки, боковая щётка.",
+ "license": "CC0-1.0",
+ "sources": [
+  "procedural"
+ ],
+ "inspiration": "Xiaomi Robot Vacuum S10: round white disc with glossy top, raised LiDAR turret set back from centre, dark front bumper, two buttons.",
+ "tris": 3180,
+ "bytes": 30180,
+ "nodes": [],
+ "reference": {
+  "brand": "Xiaomi",
+  "model": "Robot Vacuum S10 (B106GL)",
+  "url": "https://www.mi.com/my/product/xiaomi-robot-vacuum-s10/specs"
+ },
+ "mounting": "freestanding",
+ "materials": [
+  "side_band",
+  "primary",
+  "bumper",
+  "turret",
+  "lidar_window",
+  "button",
+  "led",
+  "brush"
+ ],
+ "notes": "",
+ "generator": "asset_factory/catalog_v2/appliances/build.py"
+}

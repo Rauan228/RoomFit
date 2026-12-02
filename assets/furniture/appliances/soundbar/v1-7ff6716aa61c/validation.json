@@ -1,0 +1,57 @@
+{
+  "asset_id": "soundbar",
+  "generation_version": "v1-7ff6716aa61c",
+  "status": "approved",
+  "checks": {
+    "renderer_provenance": true,
+    "dimensions": true,
+    "pivot": true,
+    "silhouettes": true,
+    "variant_geometry": true,
+    "orientation_not_mirrored": true,
+    "material": true,
+    "rotation": true,
+    "geometry_budget": true,
+    "valid_footprints": true,
+    "structural_parts_connected": true
+  },
+  "dimension_error_mm": 0.021776,
+  "pivot_error_mm": 0.0,
+  "material_error": 0.0,
+  "coordinate_pass_max_error": 0.004368,
+  "triangles": 1936,
+  "glb_bytes": 224616,
+  "model_sha256": "ec55f7cba42c87a0143bbf840d4a4d4e6c0ff315956e8495be4e434a854e76b5",
+  "variants": [
+    {
+      "id": "original",
+      "silhouette_iou": 0.99874,
+      "transparent_background": true,
+      "geometry_mask_sha256": "c5366b4a26df30ccced54038d36867fdf6ae666017d4af9d5221a1ad2ff70f39"
+    }
+  ],
+  "rotations": [
+    {
+      "angle": 0,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 45,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 90,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 180,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 270,
+      "max_error_mm": 0.0
+    }
+  ],
+  "renderer": "Blender orthographic / transparent / no ground shadow",
+  "blender_version": "4.5.14 LTS"
+}

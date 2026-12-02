@@ -1,0 +1,64 @@
+{
+ "asset_id": "kitchen-hood-60",
+ "name": "Вытяжка купольная 60 см",
+ "catalog_category": "Кухня",
+ "type": "kitchen",
+ "type_proposed": "range-hood",
+ "dimensions": {
+  "width_mm": 600,
+  "depth_mm": 502,
+  "height_mm": 854
+ },
+ "installation": "wall",
+ "elevation_mm": 1550,
+ "clearance_mm": 0,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Серебристый металлик",
+   "color": "#bfc0bd",
+   "roughness": 0.32
+  },
+  {
+   "id": "white",
+   "name": "Белый",
+   "color": "#f0efeb",
+   "roughness": 0.3
+  },
+  {
+   "id": "black",
+   "name": "Чёрный",
+   "color": "#1f2022",
+   "roughness": 0.3
+  },
+  {
+   "id": "graphite",
+   "name": "Графит",
+   "color": "#4a4d51",
+   "roughness": 0.34
+  },
+  {
+   "id": "beige",
+   "name": "Бежевый",
+   "color": "#d9cdb6",
+   "roughness": 0.34
+  }
+ ],
+ "tags": [
+  "вытяжка",
+  "купольная",
+  "60 см",
+  "нержавейка"
+ ],
+ "style": "modern",
+ "description_ru": "Каминная (Т-образная) вытяжка 60 см: низ на высоте 1550 мм (68 см над варочной панелью), короб до 2400 мм.",
+ "license": "CC0-1.0",
+ "sources": [
+  "polyhaven:ash_veneer",
+  "procedural"
+ ],
+ "inspiration": "generic T-shaped chimney range hood",
+ "tris": 1528,
+ "bytes": 23696,
+ "nodes": []
+}

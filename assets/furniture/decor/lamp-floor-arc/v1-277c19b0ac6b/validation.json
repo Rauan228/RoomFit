@@ -1,0 +1,81 @@
+{
+  "asset_id": "lamp-floor-arc",
+  "generation_version": "v1-277c19b0ac6b",
+  "status": "approved",
+  "checks": {
+    "renderer_provenance": true,
+    "dimensions": true,
+    "pivot": true,
+    "silhouettes": true,
+    "variant_geometry": true,
+    "orientation_not_mirrored": true,
+    "material": true,
+    "rotation": true,
+    "geometry_budget": true,
+    "valid_footprints": true,
+    "structural_parts_connected": true
+  },
+  "dimension_error_mm": 0.008057,
+  "pivot_error_mm": 0.004731,
+  "material_error": 0.0,
+  "coordinate_pass_max_error": 0.004368,
+  "triangles": 3212,
+  "glb_bytes": 44588,
+  "model_sha256": "58c172c1940753136dbc1cfadd784f445f01e775d5175c9d5d0f6843becb8f0a",
+  "variants": [
+    {
+      "id": "original",
+      "silhouette_iou": 0.98133,
+      "transparent_background": true,
+      "geometry_mask_sha256": "8c1832270a352337f2f94246af1cd72b1e60a79ac414683e9eba0082bb34dc7d"
+    },
+    {
+      "id": "brass",
+      "silhouette_iou": 0.98133,
+      "transparent_background": true,
+      "geometry_mask_sha256": "8c1832270a352337f2f94246af1cd72b1e60a79ac414683e9eba0082bb34dc7d"
+    },
+    {
+      "id": "white",
+      "silhouette_iou": 0.98133,
+      "transparent_background": true,
+      "geometry_mask_sha256": "8c1832270a352337f2f94246af1cd72b1e60a79ac414683e9eba0082bb34dc7d"
+    },
+    {
+      "id": "chrome",
+      "silhouette_iou": 0.98133,
+      "transparent_background": true,
+      "geometry_mask_sha256": "8c1832270a352337f2f94246af1cd72b1e60a79ac414683e9eba0082bb34dc7d"
+    },
+    {
+      "id": "green",
+      "silhouette_iou": 0.98133,
+      "transparent_background": true,
+      "geometry_mask_sha256": "8c1832270a352337f2f94246af1cd72b1e60a79ac414683e9eba0082bb34dc7d"
+    }
+  ],
+  "rotations": [
+    {
+      "angle": 0,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 45,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 90,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 180,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 270,
+      "max_error_mm": 0.0
+    }
+  ],
+  "renderer": "Blender orthographic / transparent / no ground shadow",
+  "blender_version": "4.5.14 LTS"
+}

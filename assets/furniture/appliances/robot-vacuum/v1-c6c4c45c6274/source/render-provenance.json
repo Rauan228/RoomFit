@@ -1,0 +1,10 @@
+{
+  "asset_id": "robot-vacuum",
+  "generation_version": "v1-c6c4c45c6274",
+  "files": {
+    "3d/model.glb": "f76c76a329bd801e97595cbe856206e517df00288aef82ff7a491157fce8d51b",
+    "validation/coordinates.png": "8fe1cbab005d2c8fadac8e77085bd8c4b696e054375c1756477979c56ec5cb69",
+    "2d/original/top_view_1024.webp": "8f6814980cdcffe358c7f5bdd356cac70d35559acbb951109176fac310c45c36",
+    "2d/black/top_view_1024.webp": "f07689561aa27ba4ba53d776232742c5e6225f007ccb3a0583a4194441c57e80"
+  }
+}

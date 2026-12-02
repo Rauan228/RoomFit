@@ -1,0 +1,74 @@
+{
+  "asset_id": "cooker-gas-50",
+  "name": "Плита газовая 50 см, чугунные решётки, стеклянная крышка",
+  "category": "appliances",
+  "catalog_category": "Техника",
+  "type": "stove",
+  "dimensions": {
+    "width_mm": 500.0,
+    "depth_mm": 632.5,
+    "height_mm": 850.0
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 900,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Белый",
+      "color": "#f3f2ef",
+      "roughness": 0.2
+    },
+    {
+      "id": "brown",
+      "name": "Коричневый",
+      "color": "#5a4334",
+      "roughness": 0.25
+    },
+    {
+      "id": "silver",
+      "name": "Серебристый",
+      "color": "#b6b8ba",
+      "roughness": 0.3
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-8b6fa0d1ca5b",
+  "tags": [
+    "плита",
+    "газовая",
+    "чугунные решётки",
+    "50 см",
+    "электроподжиг",
+    "Gefest"
+  ],
+  "style": "classic",
+  "description_ru": "Газовая плита 50×58,5×85 см: 4 конфорки, чугунные решётки, электроподжиг, газовая духовка 52 л с газовым грилем, тонированная стеклянная крышка, ящик.",
+  "sources": [
+    "procedural"
+  ],
+  "nodes": [
+    "door",
+    "drawer",
+    "lid"
+  ],
+  "reference": {
+    "brand": "Gefest",
+    "model": "ПГ 5100-02 0010",
+    "url": "https://expertcen.ru/"
+  },
+  "notes": "",
+  "mounting": "freestanding"
+}

@@ -1,0 +1,66 @@
+{
+  "asset_id": "washer-front-60",
+  "name": "Стиральная машина фронтальная 60×60, 9 кг",
+  "category": "appliances",
+  "catalog_category": "Техника",
+  "type": "washer",
+  "dimensions": {
+    "width_mm": 600.0,
+    "depth_mm": 600.0,
+    "height_mm": 850.0
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 900,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Белый",
+      "color": "#f3f3f1",
+      "roughness": 0.22
+    },
+    {
+      "id": "inox",
+      "name": "Серебристый (Inox)",
+      "color": "#b9bbbd",
+      "roughness": 0.3
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-cdfb41b03719",
+  "tags": [
+    "стиральная машина",
+    "фронтальная загрузка",
+    "9 кг",
+    "60 см",
+    "инвертор",
+    "Samsung"
+  ],
+  "style": "modern",
+  "description_ru": "Полноразмерная стиральная машина 60×60×85 см на 9 кг: большой люк с тёмным ободом и тонированным стеклом, лоток для порошка слева, селектор программ и LED-дисплей.",
+  "sources": [
+    "procedural"
+  ],
+  "nodes": [
+    "door"
+  ],
+  "reference": {
+    "brand": "Samsung",
+    "model": "WW90T4041CE",
+    "url": "https://www.samsung.com/kz_ru/washers-and-dryers/"
+  },
+  "notes": "",
+  "mounting": "freestanding"
+}

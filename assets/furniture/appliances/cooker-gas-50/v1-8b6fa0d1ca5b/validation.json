@@ -1,0 +1,69 @@
+{
+  "asset_id": "cooker-gas-50",
+  "generation_version": "v1-8b6fa0d1ca5b",
+  "status": "approved",
+  "checks": {
+    "renderer_provenance": true,
+    "dimensions": true,
+    "pivot": true,
+    "silhouettes": true,
+    "variant_geometry": true,
+    "orientation_not_mirrored": true,
+    "material": true,
+    "rotation": true,
+    "geometry_budget": true,
+    "valid_footprints": true,
+    "structural_parts_connected": true
+  },
+  "dimension_error_mm": 2.4e-05,
+  "pivot_error_mm": 0.0,
+  "material_error": 0.0,
+  "coordinate_pass_max_error": 0.004397,
+  "triangles": 12376,
+  "glb_bytes": 192352,
+  "model_sha256": "7ea8e97d337e53b754ba051c29b7fb106e9137ce19ebc3dbdaa6ffbed5b45c52",
+  "variants": [
+    {
+      "id": "original",
+      "silhouette_iou": 0.99658,
+      "transparent_background": true,
+      "geometry_mask_sha256": "09f51c62003fcdda93fefe26ba012e2368f4274612198fba4f7ed5b03ccf4d14"
+    },
+    {
+      "id": "brown",
+      "silhouette_iou": 0.99658,
+      "transparent_background": true,
+      "geometry_mask_sha256": "09f51c62003fcdda93fefe26ba012e2368f4274612198fba4f7ed5b03ccf4d14"
+    },
+    {
+      "id": "silver",
+      "silhouette_iou": 0.99658,
+      "transparent_background": true,
+      "geometry_mask_sha256": "09f51c62003fcdda93fefe26ba012e2368f4274612198fba4f7ed5b03ccf4d14"
+    }
+  ],
+  "rotations": [
+    {
+      "angle": 0,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 45,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 90,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 180,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 270,
+      "max_error_mm": 0.0
+    }
+  ],
+  "renderer": "Blender orthographic / transparent / no ground shadow",
+  "blender_version": "4.5.14 LTS"
+}

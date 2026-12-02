@@ -1,0 +1,13 @@
+{
+  "asset_id": "wall-shelf-2tier",
+  "generation_version": "v1-9605cfbe84d0",
+  "files": {
+    "3d/model.glb": "85ea12d20c5e8d5257b33e18f1867a199ef657cd1351c41026e971eeedb985c3",
+    "validation/coordinates.png": "eac122a4b36a0a2b5e4a2f835a3070922d4b97813b5b28865dd91b807f3e8317",
+    "2d/original/top_view_1024.webp": "8df97307cdcd4711c64c32a8958faf9cca50c6c834de1e3d4e606b8c653cc10c",
+    "2d/white/top_view_1024.webp": "13be24f54cebf3c05d03fd0e560d36a3b84a4e459b0fc0f9084d860026ddfaa7",
+    "2d/walnut/top_view_1024.webp": "178829b10c7910da04c73686a08367c4f6da271c14d8e881dc4dd21e8bf3b265",
+    "2d/black/top_view_1024.webp": "2f3806b5edf43663c192cce26403eeaeabe87ceadb717e06b479031d0e3966cf",
+    "2d/sonoma/top_view_1024.webp": "9e163f16081ffedc5d2cb74042b5a3b4893fbbdeddbe5269769aa6e6c33311f9"
+  }
+}

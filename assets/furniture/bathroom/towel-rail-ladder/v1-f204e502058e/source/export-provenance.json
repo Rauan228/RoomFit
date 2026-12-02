@@ -1,0 +1,28 @@
+{
+  "files": {
+    "2d/technical.svg": "385e7e706607f636d774c0144401462a9f587a65683062b90dae8d8983fae4cb",
+    "2d/original/top_view_512.webp": "dbb4df6550697af70833990a7ebd4dfe6fdcaa098865b2e40881e3f369fc6646",
+    "2d/original/top_view_256.webp": "59ef26eb6a51b98ef774b21616cf254e96a87e15792ebb6531c9dedd333c37d6",
+    "2d/original/top_view_128.webp": "e4527a6c859b4608d6069ad6e1d4a9dffdd24433672951260c17f7d5c2abb758",
+    "2d/original/top_view_1024.webp": "072d143123141f91fc87e40e32a1eab82e6e6d4286287945e06032714d1da48b",
+    "2d/black-matte/top_view_512.webp": "deba32b7819e5460516a03d7d8131127b949450bd819099715c44359d1f89568",
+    "2d/black-matte/top_view_256.webp": "34819d810ee9e8c44edcadc9fe42f3d80ec121345b04b09e3be4abac752cdf24",
+    "2d/black-matte/top_view_128.webp": "5e55b3b770839a85c9083249dc39dfe173dfcc48752c1b3369b87bafafc3093d",
+    "2d/black-matte/top_view_1024.webp": "8dae985120157c97d446696dd273f158d23766c8035998b75fd4e41a72e8dd07",
+    "2d/brushed-gold/top_view_512.webp": "b166f570252fb3e137571de185e3b07bfdf57c519a175229c8698e8831b49eb6",
+    "2d/brushed-gold/top_view_256.webp": "493818e6b486b9faa7accf0a9cd81fa1734eef2b4a2ff32dfb00b3dc15a5e74d",
+    "2d/brushed-gold/top_view_128.webp": "0de7e893ce26394ec69e7fa45ab230c12455dd587c512d16909323484b417949",
+    "2d/brushed-gold/top_view_1024.webp": "b9d6d1214aba78192ad480e6f879871f6bc75b1b7c2dc598889a322bce819923",
+    "2d/brushed-steel/top_view_512.webp": "9b2cba41937b0eb671d1488b8bf2bc7a7c6cd88ae87d5902334b44681dd5c73d",
+    "2d/brushed-steel/top_view_256.webp": "f9ad3dbd0a0e8a97baa6875e05704d9782a378bc026cc286bce16be2af32f1ad",
+    "2d/brushed-steel/top_view_128.webp": "ddc42f64ecfe661eaa179aa0bd1f7fd0c4df1b5ab06d983b2b07a004547b6dac",
+    "2d/brushed-steel/top_view_1024.webp": "aab90e1803d7239a0b239b75401d217dd1927bc19284ed280959519269cdcd30",
+    "2d/gunmetal/top_view_512.webp": "0dd05e9e4dbf79fc5173a573492d718b6e9f9c9379fd860def4c6bb88830dd4d",
+    "2d/gunmetal/top_view_256.webp": "d452d5ea1e8f14346c7fc9b2b6319979b4b65e78030dd522e3a7a44479039f40",
+    "2d/gunmetal/top_view_128.webp": "ce8a18c36d510c548cb0a0b48fa5fbf36790b60cdb8523eb0294a1ac8ee019f7",
+    "2d/gunmetal/top_view_1024.webp": "8a182c0c4ca107ba01d347f0ea5aa35998c949c6e94f8e8843881d5c95a25a9e",
+    "3d/model.glb": "d72281ad92280ad870554fd2a6601c41b44d750bc057d6571745ec040e2c4f17",
+    "previews/isometric.webp": "5bb5ba53fe02aef7c8585951f020d8e571ce16fbf680a1479d7003bc820e518b",
+    "comparison.jpg": "61d4c3e9d2d8955936b1ec7ee2d1c43e052104553e4e284160992507f27e604a"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "asset_id": "microwave-builtin",
+  "name": "Микроволновая печь встраиваемая 60 см, чёрное стекло",
+  "category": "appliances",
+  "catalog_category": "Техника",
+  "type": "stove",
+  "dimensions": {
+    "width_mm": 594.0,
+    "depth_mm": 317.0,
+    "height_mm": 382.0
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 1400,
+  "clearance_mm": 400,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Чёрное стекло",
+      "color": "#0c0c0d",
+      "roughness": 0.04
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-252178ef4a0c",
+  "tags": [
+    "микроволновка",
+    "встраиваемая",
+    "60 см",
+    "Bosch"
+  ],
+  "style": "modern",
+  "description_ru": "Встраиваемая микроволновая печь 59,4×31,7×38,2 см для навесного шкафа 60 см: стеклянный фасад, дверца без ручки на левых петлях, дисплей и поворотный переключатель справа.",
+  "type_proposed": "microwave",
+  "sources": [
+    "procedural"
+  ],
+  "nodes": [
+    "door"
+  ],
+  "reference": {
+    "brand": "Bosch",
+    "model": "BFL524MB0",
+    "url": "https://www.bosch-home.com/"
+  },
+  "notes": "",
+  "mounting": "built-in",
+  "cutout_mm": {
+    "width_mm": 560,
+    "height_mm": 362,
+    "depth_mm": 300
+  }
+}

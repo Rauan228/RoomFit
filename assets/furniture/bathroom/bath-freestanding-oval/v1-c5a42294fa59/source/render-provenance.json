@@ -1,0 +1,13 @@
+{
+  "asset_id": "bath-freestanding-oval",
+  "generation_version": "v1-c5a42294fa59",
+  "files": {
+    "3d/model.glb": "2ba347ec25a7a84d6ab3044c136f0202e97d5584ea76f5f154d8da35b8e77d52",
+    "validation/coordinates.png": "55830622efddb8c7a1045a997cb140bac759d38a4863d8e4fb6179a7f5cbe146",
+    "2d/original/top_view_1024.webp": "d78c6be20c4324bdddb0ba489f77b981502325182ac3cf734d067becd6e0c3c2",
+    "2d/matte-white/top_view_1024.webp": "55cfd29e18f9d0974e54c36252ba978e19f7b40e584974fff322733979d0080b",
+    "2d/black-matte/top_view_1024.webp": "084fe5856a14986ad5fbeaaf73c693178c4b6580360c880735e6a472c13ccfc2",
+    "2d/grey-stone/top_view_1024.webp": "5cb334e3e1e834a5773dd20f2dfac36a0211a39fda9b1d94b3dfe2d6b45537b4",
+    "2d/beige/top_view_1024.webp": "984e7bd49ea2d9b3152ab811a4e9f638278b5ef545e5f84ad728bd0d7db9f05c"
+  }
+}

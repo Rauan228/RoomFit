@@ -1,0 +1,13 @@
+{
+  "asset_id": "desk-120x60",
+  "generation_version": "v1-1b5d64076d00",
+  "files": {
+    "3d/model.glb": "34bdd01348c1126672260d87c9909306776c35a5fb203f59dae25274606db28b",
+    "validation/coordinates.png": "236d9c7316d662bbf25e12c426d504b0bd063eb7aeff78e9b6968bc784bb2eb7",
+    "2d/original/top_view_1024.webp": "484f8eed4a1f6b639292eb4781e462fdbbde5d26f32cc606eec34d1db20e2af8",
+    "2d/walnut/top_view_1024.webp": "373fcd32d92985e6929c8840efd06f85b9f6a562ff7c68f0f7af446739574745",
+    "2d/white/top_view_1024.webp": "2668af919db8ab464facd91ecc04042f9a0484c902d6ff2af9e4d4933736a84a",
+    "2d/black/top_view_1024.webp": "999fc5011a1508d9d648d87a36bceeda7cd8e51fa134a2311d21051957757159",
+    "2d/bleached/top_view_1024.webp": "f1a59d6185c72a1e539ac217f4fe66c75092de6487581bcd68f4a1507fb318ef"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "asset_id": "rug-jute-round-200",
+  "generation_version": "v1-36ff82516bde",
+  "files": {
+    "3d/model.glb": "0be4a267a134bdd780f9d3b70c0fe16f23ac6faa0cb4be5d364e7d99efe3bac1",
+    "validation/coordinates.png": "ba519d0ca064acf7aef38d6f16e9eb8089261a666f76a15c8b17af4f218da7d3",
+    "2d/original/top_view_1024.webp": "51f44820b0bb97751aeb7d393692cdbcc480bc7b4688972ce03cbd0ce0bc0628",
+    "2d/bleached/top_view_1024.webp": "8e469eabf997255fe5b823c9783006658f63fa59d7e6726489dcc83e3497754f",
+    "2d/grey/top_view_1024.webp": "60954507e422c4130f1aab56a3499d86ead5737f6ab9bff382ff33f34a74128b",
+    "2d/dark/top_view_1024.webp": "5bed1600f247bcb0dd6d4d6942abe57da051b23770d177047d6b96cd200b8dd5"
+  }
+}

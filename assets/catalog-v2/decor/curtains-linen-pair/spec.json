@@ -1,0 +1,92 @@
+{
+ "asset_id": "curtains-linen-pair",
+ "name": "Шторы льняные на карнизе (пара)",
+ "catalog_category": "Декор",
+ "type": "wall-shelf",
+ "type_proposed": "curtains",
+ "dimensions": {
+  "width_mm": 3000,
+  "depth_mm": 166,
+  "height_mm": 2652
+ },
+ "installation": "wall",
+ "elevation_mm": 0,
+ "clearance_mm": 0,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Натуральный лён",
+   "color": "#e2d8c6",
+   "roughness": 0.95
+  },
+  {
+   "id": "white",
+   "name": "Белый",
+   "color": "#f1eee8",
+   "roughness": 0.95
+  },
+  {
+   "id": "grey",
+   "name": "Серый",
+   "color": "#a7a59f",
+   "roughness": 0.95
+  },
+  {
+   "id": "sage",
+   "name": "Шалфей",
+   "color": "#a2ab94",
+   "roughness": 0.95
+  },
+  {
+   "id": "terracotta",
+   "name": "Терракота",
+   "color": "#bc8a6c",
+   "roughness": 0.95
+  },
+  {
+   "id": "navy",
+   "name": "Тёмно-синий",
+   "color": "#3e4a5e",
+   "roughness": 0.95
+  }
+ ],
+ "tags": [
+  "шторы",
+  "лён",
+  "карниз",
+  "пара",
+  "на кольцах"
+ ],
+ "style": "scandinavian",
+ "description_ru": "Пара льняных штор 270 см на кольцах и металлическом карнизе 3 м; полотна раздвинуты, мягкие волны складок, низ в 1 см от пола.",
+ "license": "CC0-1.0",
+ "sources": [
+  "polyhaven:rough_linen",
+  "procedural"
+ ],
+ "inspiration": "Pair of natural linen curtain panels on rings on a 3 m wall rod, drawn open, soft wave folds",
+ "tris": 45816,
+ "bytes": 377124,
+ "nodes": [
+  "curtain_left",
+  "curtain_right",
+  "rod"
+ ],
+ "pivot": "wall_bottom_center",
+ "bounds_mm": {
+  "min": [
+   -1500,
+   0,
+   0
+  ],
+  "max": [
+   1500,
+   2652,
+   166
+  ]
+ },
+ "materials": [
+  "primary",
+  "rod_metal"
+ ]
+}

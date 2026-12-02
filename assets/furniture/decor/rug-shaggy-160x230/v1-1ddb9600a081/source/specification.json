@@ -1,0 +1,76 @@
+{
+  "asset_id": "rug-shaggy-160x230",
+  "name": "Ковёр шегги 160×230",
+  "category": "decor",
+  "catalog_category": "Декор",
+  "type": "rug",
+  "dimensions": {
+    "width_mm": 2312.8,
+    "depth_mm": 1611.4,
+    "height_mm": 49.7
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 0,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Молочный",
+      "color": "#e7e1d6",
+      "roughness": 1.0
+    },
+    {
+      "id": "grey",
+      "name": "Серый",
+      "color": "#a9a8a6",
+      "roughness": 1.0
+    },
+    {
+      "id": "beige",
+      "name": "Бежевый",
+      "color": "#cdb99b",
+      "roughness": 1.0
+    },
+    {
+      "id": "graphite",
+      "name": "Графит",
+      "color": "#4e5054",
+      "roughness": 1.0
+    },
+    {
+      "id": "blush",
+      "name": "Розовый",
+      "color": "#dbb8b0",
+      "roughness": 1.0
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-1ddb9600a081",
+  "tags": [
+    "ковёр",
+    "шегги",
+    "длинный ворс",
+    "мягкий",
+    "160x230"
+  ],
+  "style": "modern",
+  "description_ru": "Мягкий ковёр шегги с длинным ворсом 40 мм и скруглённым пушистым краем.",
+  "sources": [
+    "procedural"
+  ],
+  "nodes": [
+    "rug"
+  ]
+}

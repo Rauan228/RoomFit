@@ -1,0 +1,14 @@
+{
+  "asset_id": "kitchen-set-straight-240",
+  "generation_version": "v1-ab156a768d1e",
+  "files": {
+    "3d/model.glb": "1d9a983e7f4fa0a6f0e43bfa9f7e6b99959c4fbfb9d72fc230d549be13148e42",
+    "validation/coordinates.png": "7b0607b2f4d380c2ae66797c54ed81a39dfd7eb273b0e407df4a72c4445aba47",
+    "2d/original/top_view_1024.webp": "f3aac1d29bfffca3877864cc71fc646137e3391fcccf6b95c34f17d393b96cc9",
+    "2d/white/top_view_1024.webp": "ee3221437d804d9ac09d121b106fbd6707672f6f3967db2b01cfde854a068b32",
+    "2d/graphite/top_view_1024.webp": "1051b8c53c56505346411e09eb28dd67903a7856c6481f9ebf6ffc3950994490",
+    "2d/oak/top_view_1024.webp": "88bfb8c8dc90e0cafbb63f5ddb2b5bdbce475363d4282f355a589ed7ece0612a",
+    "2d/navy/top_view_1024.webp": "3dd26cbac29db3f4bdb5f3d2a63d5a716fc821338e2140fcfb0e78331b68baf0",
+    "2d/cashmere/top_view_1024.webp": "12be8e6f8af9de928990ba9c7b488d1e7c50b43d100a7a8523126c5759fe1731"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "asset_id": "table-dressing-mirror-100",
+  "generation_version": "v1-fd0ee892ab9c",
+  "files": {
+    "3d/model.glb": "6a18714f3d3ed04adca30413ea2f4f428581ab3d3a99117ebd05890609591bdd",
+    "validation/coordinates.png": "196a0e3371b6280fad6fa207ffc071c64a5e38843fb86e1e35f1298b55d4eb59",
+    "2d/original/top_view_1024.webp": "a2872eb34a72cd9504400a066cccb99107e0d60a17c51f87826eef5f8b690836",
+    "2d/cream/top_view_1024.webp": "676bc3436e9af73160b8eb8fbc4fd2ceded66604c3999b521529d093f4d16784",
+    "2d/sage/top_view_1024.webp": "e19f40346bccf2e75baba73e878853055b819d726da386faf84977e22b0803fc",
+    "2d/grey/top_view_1024.webp": "5c8b786add08ca0e903d4ee695e2ef240dcb804bd7c17038ae6dfeda99b5ddbd",
+    "2d/black/top_view_1024.webp": "45644df5cb00c1a098447249dc1f4a8f3f33636ce10eeeae95bca5c4826bd7ac"
+  }
+}

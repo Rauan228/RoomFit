@@ -1,0 +1,13 @@
+{
+  "asset_id": "side-table-round-45",
+  "generation_version": "v1-c68192049ce0",
+  "files": {
+    "3d/model.glb": "f1de887627173418ce53a2ecbd4104b173b6e20573d98d0886c74e5d9be541fc",
+    "validation/coordinates.png": "2a5835a0246d2fd2bb3bdb0c191af097537cb16811b6208cdb0316bdaaed7092",
+    "2d/original/top_view_1024.webp": "58599f5009a28c76773f1a9c558b10cfc0cb48488da71b90d909112b52ac8839",
+    "2d/walnut/top_view_1024.webp": "cd3ab5968aeb6975181ef656689f9d0f241dee3d29783bfb73fdd47692ce89e1",
+    "2d/white/top_view_1024.webp": "c75c2d3ce287dc224b33b00a0493c29d73d7f6c1869a8a777a5205861a67babe",
+    "2d/black/top_view_1024.webp": "ec78c45f919ed3801cbfc069640de8f43a64326174481327b6bd197f01897b75",
+    "2d/bleached/top_view_1024.webp": "0a3ab9f480c63b84bcf3ec83afae54d513be8909d8a0317f1c44a17acca70ec4"
+  }
+}

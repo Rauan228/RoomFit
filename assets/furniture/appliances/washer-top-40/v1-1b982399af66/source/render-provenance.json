@@ -1,0 +1,9 @@
+{
+  "asset_id": "washer-top-40",
+  "generation_version": "v1-1b982399af66",
+  "files": {
+    "3d/model.glb": "9c741eb7cf6f71a4745a24e3b38cf4b898f8972843704bb21a7807de8c4487a2",
+    "validation/coordinates.png": "6c8a18de82c4ac11356baf32f187fdee769a0f269903705fce004263b1906881",
+    "2d/original/top_view_1024.webp": "fef2ca6fa19bda3f687a6db2845e05d250e409c74daad28d6ef1b617d28458e0"
+  }
+}

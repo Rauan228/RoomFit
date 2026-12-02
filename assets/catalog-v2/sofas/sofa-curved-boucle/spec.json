@@ -1,0 +1,70 @@
+{
+ "asset_id": "sofa-curved-boucle",
+ "name": "Диван полукруглый, букле",
+ "catalog_category": "Диваны",
+ "type": "sofa",
+ "type_proposed": null,
+ "dimensions": {
+  "width_mm": 2802,
+  "depth_mm": 1196,
+  "height_mm": 842
+ },
+ "installation": "floor",
+ "elevation_mm": 0,
+ "clearance_mm": 700,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Молочное букле",
+   "color": "#e8dfd0",
+   "roughness": 0.95
+  },
+  {
+   "id": "oat",
+   "name": "Овсяное",
+   "color": "#cdbfa5",
+   "roughness": 0.95
+  },
+  {
+   "id": "cloud_grey",
+   "name": "Облачно-серое",
+   "color": "#b7b4ad",
+   "roughness": 0.95
+  },
+  {
+   "id": "caramel",
+   "name": "Карамель",
+   "color": "#b08356",
+   "roughness": 0.95
+  },
+  {
+   "id": "chocolate",
+   "name": "Шоколад",
+   "color": "#5a4234",
+   "roughness": 0.93
+  }
+ ],
+ "tags": [
+  "полукруглый",
+  "изогнутый",
+  "букле",
+  "дизайнерский"
+ ],
+ "style": "contemporary",
+ "description_ru": "Изогнутый диван из букле: цельная спинка плавно переходит в округлые подлокотники, одна длинная подушка сиденья, скрытый цоколь.",
+ "license": "CC0-1.0",
+ "sources": [
+  "polyhaven:curly_teddy_natural",
+  "polyhaven:velour_velvet",
+  "procedural"
+ ],
+ "inspiration": "Curved crescent sofa in boucle: continuous rounded back flowing into the arms, one long seat cushion, hidden plinth",
+ "tris": 36680,
+ "bytes": 314656,
+ "nodes": [
+  "cushion_seat_1",
+  "frame",
+  "pillow_1",
+  "plinth"
+ ]
+}

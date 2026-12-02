@@ -1,0 +1,79 @@
+{
+ "asset_id": "sofa-mid-century",
+ "name": "Диван в стиле mid-century",
+ "catalog_category": "Диваны",
+ "type": "sofa",
+ "type_proposed": null,
+ "dimensions": {
+  "width_mm": 2013,
+  "depth_mm": 883,
+  "height_mm": 865
+ },
+ "installation": "floor",
+ "elevation_mm": 0,
+ "clearance_mm": 600,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Горчичный",
+   "color": "#b8893a",
+   "roughness": 0.9
+  },
+  {
+   "id": "teal",
+   "name": "Бирюзовый",
+   "color": "#2f5a5a",
+   "roughness": 0.88
+  },
+  {
+   "id": "rust",
+   "name": "Ржавый оранжевый",
+   "color": "#a4532c",
+   "roughness": 0.9
+  },
+  {
+   "id": "grey",
+   "name": "Серый твид",
+   "color": "#7d7b78",
+   "roughness": 0.9
+  },
+  {
+   "id": "olive",
+   "name": "Оливковый",
+   "color": "#6b6a3e",
+   "roughness": 0.9
+  },
+  {
+   "id": "navy",
+   "name": "Тёмно-синий",
+   "color": "#2f3b55",
+   "roughness": 0.88
+  }
+ ],
+ "tags": [
+  "середина века",
+  "ретро",
+  "на ножках",
+  "трёхместный"
+ ],
+ "style": "mid-century",
+ "description_ru": "Лёгкий диван в стиле середины XX века: тонкие подлокотники, цельная подушка сиденья, две спинки с пуговицами, высокие наклонные ножки из ореха.",
+ "license": "CC0-1.0",
+ "sources": [
+  "polyhaven:caban",
+  "polyhaven:velour_velvet",
+  "polyhaven:walnut_veneer",
+  "procedural"
+ ],
+ "inspiration": "Mid-century modern sofa: slim tight arms, bench seat, two buttoned back cushions, tall splayed tapered wooden legs",
+ "tris": 57372,
+ "bytes": 473320,
+ "nodes": [
+  "cushion_back_1",
+  "cushion_back_2",
+  "cushion_seat_1",
+  "frame",
+  "legs",
+  "pillow_1"
+ ]
+}

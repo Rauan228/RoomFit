@@ -1,0 +1,98 @@
+{
+  "asset_id": "sofa-corner-right",
+  "name": "Диван угловой правый с оттоманкой",
+  "category": "sofas",
+  "catalog_category": "Диваны",
+  "type": "sofa",
+  "dimensions": {
+    "width_mm": 2756.9,
+    "depth_mm": 1686.0,
+    "height_mm": 885.9
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 600,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Песочная ёлочка",
+      "color": "#c2ae93",
+      "roughness": 0.92
+    },
+    {
+      "id": "oat",
+      "name": "Овсяный",
+      "color": "#d3c7b0",
+      "roughness": 0.92
+    },
+    {
+      "id": "graphite",
+      "name": "Графит",
+      "color": "#55585c",
+      "roughness": 0.9
+    },
+    {
+      "id": "forest",
+      "name": "Лесной зелёный",
+      "color": "#4c5d4c",
+      "roughness": 0.9
+    },
+    {
+      "id": "blue_grey",
+      "name": "Серо-голубой",
+      "color": "#7a8a96",
+      "roughness": 0.9
+    },
+    {
+      "id": "walnut",
+      "name": "Тёплый орех",
+      "color": "#8b6c50",
+      "roughness": 0.92
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-db267414a4c6",
+  "tags": [
+    "угловой",
+    "правый угол",
+    "оттоманка",
+    "г-образный",
+    "ёлочка"
+  ],
+  "style": "scandinavian",
+  "description_ru": "Г-образный угловой диван с оттоманкой (правый угол — если смотреть на диван спереди). Мягкие съёмные подушки, деревянные ножки, обивка — шерстяная ёлочка.",
+  "sources": [
+    "polyhaven:curly_teddy_natural",
+    "polyhaven:knitted_fleece",
+    "polyhaven:oak_veneer_01",
+    "polyhaven:poly_wool_herringbone",
+    "polyhaven:velour_velvet",
+    "procedural"
+  ],
+  "nodes": [
+    "cushion_back_1",
+    "cushion_back_2",
+    "cushion_back_3",
+    "cushion_seat_1",
+    "cushion_seat_2",
+    "cushion_seat_3",
+    "frame",
+    "legs",
+    "pillow_1",
+    "pillow_2",
+    "throw"
+  ],
+  "corner_side": "right"
+}

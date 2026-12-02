@@ -1,0 +1,58 @@
+{
+ "asset_id": "tv-65-oled",
+ "name": "Телевизор OLED 65\" на центральной подставке",
+ "catalog_category": "Техника",
+ "type": "shelf",
+ "type_proposed": "tv",
+ "dimensions": {
+  "width_mm": 1441,
+  "depth_mm": 230,
+  "height_mm": 880
+ },
+ "installation": "floor",
+ "elevation_mm": 0,
+ "clearance_mm": 0,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Тёмный серебристый",
+   "color": "#3a3b3e",
+   "roughness": 0.35
+  }
+ ],
+ "tags": [
+  "телевизор",
+  "65 дюймов",
+  "OLED",
+  "4K",
+  "центральная подставка",
+  "LG"
+ ],
+ "style": "modern",
+ "description_ru": "OLED-телевизор 65\": 144,1×88×23 см на подставке (экран 144,1×82,6×4,5 см). Сверхтонкая верхняя часть панели, утолщение с электроникой снизу, низкая центральная подставка 47×23 см.",
+ "license": "CC0-1.0",
+ "sources": [
+  "procedural"
+ ],
+ "inspiration": "LG OLED evo C4 65\": razor-thin upper panel, deeper lower electronics section, low centre pedestal stand, dark silver finish.",
+ "tris": 1874,
+ "bytes": 42052,
+ "nodes": [
+  "screen"
+ ],
+ "reference": {
+  "brand": "LG",
+  "model": "OLED65C4RLA",
+  "url": "https://www.lg.com/sg/tvs-soundbars/oled/oled65c4psa/"
+ },
+ "mounting": "freestanding",
+ "materials": [
+  "screen",
+  "primary",
+  "standby_led",
+  "back_plastic",
+  "rubber"
+ ],
+ "notes": "",
+ "generator": "asset_factory/catalog_v2/appliances/build.py"
+}

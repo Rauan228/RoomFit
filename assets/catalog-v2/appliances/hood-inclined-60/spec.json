@@ -1,0 +1,63 @@
+{
+ "asset_id": "hood-inclined-60",
+ "name": "Вытяжка наклонная 60 см, чёрное стекло",
+ "catalog_category": "Техника",
+ "type": "stove",
+ "type_proposed": "hood",
+ "dimensions": {
+  "width_mm": 596,
+  "depth_mm": 390,
+  "height_mm": 902
+ },
+ "installation": "wall",
+ "elevation_mm": 1550,
+ "clearance_mm": 0,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Чёрное стекло",
+   "color": "#0b0b0c",
+   "roughness": 0.04
+  },
+  {
+   "id": "white-glass",
+   "name": "Белое стекло",
+   "color": "#efefed",
+   "roughness": 0.05
+  }
+ ],
+ "tags": [
+  "вытяжка",
+  "наклонная",
+  "60 см",
+  "стекло",
+  "Bosch"
+ ],
+ "style": "modern",
+ "description_ru": "Наклонная настенная вытяжка 59,6×38,6 см с фронтальной панелью из чёрного стекла, сенсорным управлением на нижней кромке и стальным коробом (высота 75–108 см, в модели 90 см).",
+ "license": "CC0-1.0",
+ "sources": [
+  "procedural"
+ ],
+ "inspiration": "Bosch DWK065G60R: angled black glass front, touch controls with display on the lower edge, LED lights, stainless chimney.",
+ "tris": 1214,
+ "bytes": 248356,
+ "nodes": [],
+ "reference": {
+  "brand": "Bosch",
+  "model": "DWK065G60R",
+  "url": "https://www.bosch-home.com/"
+ },
+ "mounting": "freestanding",
+ "materials": [
+  "hood_body",
+  "primary",
+  "display",
+  "filter",
+  "lamp",
+  "lamp.001",
+  "chimney_steel"
+ ],
+ "notes": "",
+ "generator": "asset_factory/catalog_v2/appliances/build.py"
+}

@@ -1,0 +1,94 @@
+{
+ "asset_id": "lamp-pendant-dome",
+ "name": "Подвесной светильник купол",
+ "catalog_category": "Декор",
+ "type": "lamp",
+ "type_proposed": null,
+ "dimensions": {
+  "width_mm": 404,
+  "depth_mm": 404,
+  "height_mm": 953
+ },
+ "installation": "ceiling",
+ "elevation_mm": 0,
+ "clearance_mm": 0,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Графит",
+   "color": "#2d2e30",
+   "roughness": 0.5
+  },
+  {
+   "id": "white",
+   "name": "Белый",
+   "color": "#efede9",
+   "roughness": 0.45
+  },
+  {
+   "id": "brass",
+   "name": "Латунь",
+   "color": "#c4a06b",
+   "roughness": 0.3
+  },
+  {
+   "id": "sage",
+   "name": "Шалфей",
+   "color": "#8e9c88",
+   "roughness": 0.5
+  },
+  {
+   "id": "terracotta",
+   "name": "Терракота",
+   "color": "#b5694a",
+   "roughness": 0.5
+  }
+ ],
+ "tags": [
+  "подвесной",
+  "люстра",
+  "купол",
+  "над столом"
+ ],
+ "style": "modern",
+ "description_ru": "Подвесной светильник-купол Ø40 см на шнуре 75 см с круглой потолочной чашкой — над столом или островом.",
+ "license": "CC0-1.0",
+ "sources": [
+  "procedural"
+ ],
+ "inspiration": "Spun-metal dome pendant with a white interior, cord suspension and round canopy",
+ "tris": 6600,
+ "bytes": 37976,
+ "nodes": [
+  "bulb",
+  "canopy",
+  "cap",
+  "cord",
+  "shade_in"
+ ],
+ "pivot": "top_center",
+ "bounds_mm": {
+  "min": [
+   -202,
+   -953,
+   -202
+  ],
+  "max": [
+   202,
+   0,
+   202
+  ]
+ },
+ "materials": [
+  "bulb_warm",
+  "primary",
+  "brass",
+  "cord",
+  "shade_inner"
+ ],
+ "light_mm": [
+  0,
+  -870,
+  0
+ ]
+}

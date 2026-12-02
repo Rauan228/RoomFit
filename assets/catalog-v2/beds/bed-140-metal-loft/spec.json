@@ -1,0 +1,83 @@
+{
+  "asset_id": "bed-140-metal-loft",
+  "name": "Кровать металлическая 140×200, лофт",
+  "catalog_category": "Кровати",
+  "type": "bed",
+  "type_proposed": null,
+  "dimensions": {
+    "width_mm": 1574,
+    "depth_mm": 2093,
+    "height_mm": 998
+  },
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 600,
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Чёрный",
+      "color": "#262626",
+      "roughness": 0.42
+    },
+    {
+      "id": "white",
+      "name": "Белый",
+      "color": "#ecebe7",
+      "roughness": 0.45
+    },
+    {
+      "id": "bronze",
+      "name": "Бронза",
+      "color": "#6b5440",
+      "roughness": 0.4
+    },
+    {
+      "id": "gold",
+      "name": "Золото",
+      "color": "#b08a4e",
+      "roughness": 0.3
+    },
+    {
+      "id": "graphite",
+      "name": "Графит",
+      "color": "#4f5357",
+      "roughness": 0.4
+    },
+    {
+      "id": "sage",
+      "name": "Шалфей",
+      "color": "#8b9783",
+      "roughness": 0.5
+    }
+  ],
+  "tags": [
+    "двуспальная",
+    "140×200",
+    "металл",
+    "лофт",
+    "кованая"
+  ],
+  "style": "industrial",
+  "description_ru": "Металлическая кровать 140×200 в стиле лофт: каркас из чёрных труб, решётчатые спинки, деревянные ламели.",
+  "license": "CC0-1.0",
+  "sources": [
+    "polyhaven:cotton_jersey",
+    "polyhaven:knitted_fleece",
+    "polyhaven:oak_veneer_01",
+    "polyhaven:rough_linen",
+    "procedural"
+  ],
+  "inspiration": "black tubular steel bed with vertical-bar head- and footboard",
+  "tris": 57994,
+  "bytes": 459048,
+  "nodes": [
+    "bed"
+  ],
+  "materials": [
+    "primary",
+    "slat_wood",
+    "sheet",
+    "cover",
+    "throw"
+  ]
+}

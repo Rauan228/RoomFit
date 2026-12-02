@@ -1,0 +1,76 @@
+{
+  "asset_id": "pouf-round-knit",
+  "name": "Пуф круглый вязаный",
+  "category": "armchairs",
+  "catalog_category": "Кресла",
+  "type": "armchair",
+  "dimensions": {
+    "width_mm": 550.1,
+    "depth_mm": 550.1,
+    "height_mm": 420.1
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 300,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Песочный",
+      "color": "#cbb79a",
+      "roughness": 0.95
+    },
+    {
+      "id": "ivory",
+      "name": "Слоновая кость",
+      "color": "#ece6da",
+      "roughness": 0.96
+    },
+    {
+      "id": "grey",
+      "name": "Серый меланж",
+      "color": "#9a9894",
+      "roughness": 0.95
+    },
+    {
+      "id": "mustard",
+      "name": "Горчичный",
+      "color": "#c49a42",
+      "roughness": 0.94
+    },
+    {
+      "id": "blush",
+      "name": "Пудровый",
+      "color": "#d8aea2",
+      "roughness": 0.95
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-9f17c6fe5510",
+  "tags": [
+    "пуф",
+    "вязаный",
+    "круглый",
+    "подставка для ног"
+  ],
+  "style": "scandinavian",
+  "description_ru": "Круглый мягкий пуф с вязаным чехлом крупной косой: сиденье, подставка для ног или столик.",
+  "type_proposed": "pouf",
+  "sources": [
+    "procedural"
+  ],
+  "nodes": [
+    "pouf"
+  ]
+}

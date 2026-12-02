@@ -1,0 +1,69 @@
+{
+  "asset_id": "shower-walkin-120x80",
+  "name": "Душ walk-in 120×80 со стеклянной перегородкой",
+  "category": "bathroom",
+  "catalog_category": "Ванная",
+  "type": "bath",
+  "dimensions": {
+    "width_mm": 1198.3,
+    "depth_mm": 799.1,
+    "height_mm": 1995.0
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 600,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Белый камень",
+      "color": "#efeee9",
+      "roughness": 0.55
+    },
+    {
+      "id": "graphite",
+      "name": "Графит",
+      "color": "#47494c",
+      "roughness": 0.6
+    },
+    {
+      "id": "concrete",
+      "name": "Бетон",
+      "color": "#9d9b96",
+      "roughness": 0.7
+    },
+    {
+      "id": "sand",
+      "name": "Песочный",
+      "color": "#cfc2aa",
+      "roughness": 0.6
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-3e5f6dcc595d",
+  "tags": [
+    "walk-in",
+    "стеклянная перегородка",
+    "тропический душ",
+    "поддон 120×80"
+  ],
+  "style": "minimal",
+  "description_ru": "Открытая душевая зона walk-in: тонкий поддон из искусственного камня 120×80 см с линейным трапом, фиксированное стекло 80 см со стабилизатором, душевая система с тропической лейкой на задней стене.",
+  "type_proposed": "shower",
+  "sources": [
+    "procedural"
+  ],
+  "nodes": [],
+  "notes": "Walk-in shower 120x80 for a back-left corner: 35 mm stone-resin tray `primary`, linear chrome drain, 80 cm fixed 8 mm glass (`glass`, alpha blend) on the left wall with stabiliser bar, exposed thermostatic column with 300 mm rain head and hand shower on the back wall."
+}

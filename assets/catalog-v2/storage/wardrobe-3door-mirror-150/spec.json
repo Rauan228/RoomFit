@@ -1,0 +1,83 @@
+{
+ "asset_id": "wardrobe-3door-mirror-150",
+ "name": "Шкаф трёхдверный с зеркалом, 150 см",
+ "catalog_category": "Шкафы",
+ "type": "wardrobe",
+ "type_proposed": null,
+ "dimensions": {
+  "width_mm": 1550,
+  "depth_mm": 589,
+  "height_mm": 2200
+ },
+ "installation": "floor",
+ "elevation_mm": 0,
+ "clearance_mm": 600,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Оригинальный",
+   "color": "#e8e2d8",
+   "roughness": 0.6
+  },
+  {
+   "id": "cashmere",
+   "name": "Кашемир",
+   "color": "#d3c5b3",
+   "roughness": 0.6
+  },
+  {
+   "id": "oak",
+   "name": "Светлый дуб",
+   "color": "#d2b48c",
+   "roughness": 0.55
+  },
+  {
+   "id": "walnut",
+   "name": "Тёплый орех",
+   "color": "#7b5639",
+   "roughness": 0.5
+  },
+  {
+   "id": "graphite",
+   "name": "Графит",
+   "color": "#4b4d50",
+   "roughness": 0.55
+  },
+  {
+   "id": "sage",
+   "name": "Шалфей",
+   "color": "#9aa38c",
+   "roughness": 0.6
+  }
+ ],
+ "tags": [
+  "распашной",
+  "3 двери",
+  "зеркало",
+  "150 см",
+  "карниз"
+ ],
+ "style": "classic",
+ "description_ru": "Трёхдверный шкаф с зеркальной средней дверью, верхним карнизом и латунными ручками; внутри штанга и полки.",
+ "license": "CC0-1.0",
+ "sources": [
+  "polyhaven:white_oak_veneer",
+  "procedural"
+ ],
+ "inspiration": "generic three-door hinged wardrobe with a mirror door and a stepped cornice",
+ "tris": 3684,
+ "bytes": 60376,
+ "nodes": [
+  "door_1",
+  "door_2",
+  "door_3"
+ ],
+ "materials": [
+  "primary",
+  "interior",
+  "rail_chrome",
+  "brass",
+  "mirror"
+ ],
+ "generator": "asset_factory/catalog_v2/storage/build.py"
+}

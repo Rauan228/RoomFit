@@ -1,0 +1,9 @@
+{
+  "asset_id": "tv-75-feet",
+  "generation_version": "v1-14624fc8b237",
+  "files": {
+    "3d/model.glb": "b271a0a920cccaad2e15dddbc726991019c54d996511ba65e57a0284aa32a57b",
+    "validation/coordinates.png": "dccc35d24874f68e8502c7d247a4a718c473f73aa506cf1ca2b9637f5dbc100d",
+    "2d/original/top_view_1024.webp": "5232ba3dd6cb461d1f6d94c705a1532e240c7f2358da58c6a77a0668d885d21a"
+  }
+}

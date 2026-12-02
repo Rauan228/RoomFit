@@ -1,0 +1,77 @@
+{
+ "asset_id": "sofa-3-seat-slim",
+ "name": "Диван трёхместный, тонкие подлокотники",
+ "catalog_category": "Диваны",
+ "type": "sofa",
+ "type_proposed": null,
+ "dimensions": {
+  "width_mm": 2154,
+  "depth_mm": 944,
+  "height_mm": 863
+ },
+ "installation": "floor",
+ "elevation_mm": 0,
+ "clearance_mm": 600,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Светло-серый меланж",
+   "color": "#b8b4ad",
+   "roughness": 0.9
+  },
+  {
+   "id": "charcoal",
+   "name": "Антрацит",
+   "color": "#45474b",
+   "roughness": 0.88
+  },
+  {
+   "id": "ivory",
+   "name": "Молочный",
+   "color": "#ddd6c9",
+   "roughness": 0.9
+  },
+  {
+   "id": "ocean",
+   "name": "Морская волна",
+   "color": "#3f6670",
+   "roughness": 0.88
+  },
+  {
+   "id": "mustard",
+   "name": "Горчичный",
+   "color": "#b89040",
+   "roughness": 0.9
+  }
+ ],
+ "tags": [
+  "трёхместный",
+  "прямой",
+  "минимализм",
+  "металлические полозья"
+ ],
+ "style": "minimal",
+ "description_ru": "Трёхместный диван с тонкими подлокотниками на металлических полозьях. Три сиденья и три спинки, обивка — меланжевая рогожка.",
+ "license": "CC0-1.0",
+ "sources": [
+  "polyhaven:jersey_melange",
+  "polyhaven:knitted_fleece",
+  "polyhaven:rough_linen",
+  "procedural"
+ ],
+ "inspiration": "Contemporary three-seater with slim arms on bent metal sled legs",
+ "tris": 53644,
+ "bytes": 460424,
+ "nodes": [
+  "cushion_back_1",
+  "cushion_back_2",
+  "cushion_back_3",
+  "cushion_seat_1",
+  "cushion_seat_2",
+  "cushion_seat_3",
+  "frame",
+  "legs",
+  "pillow_1",
+  "pillow_2"
+ ]
+}

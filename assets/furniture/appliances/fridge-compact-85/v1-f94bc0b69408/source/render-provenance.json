@@ -1,0 +1,9 @@
+{
+  "asset_id": "fridge-compact-85",
+  "generation_version": "v1-f94bc0b69408",
+  "files": {
+    "3d/model.glb": "aeb33b649236501f212cf2152f5c1254512bb435436230bd4acac382fb6d3785",
+    "validation/coordinates.png": "4bbfa35208a8686b4f6d0bd76039f7abb38811acce6176c4e1f699e20f39bfa5",
+    "2d/original/top_view_1024.webp": "85ac20ac6bb4c82478931e574d856e90a7340346348a5a44e9422706294bee3b"
+  }
+}

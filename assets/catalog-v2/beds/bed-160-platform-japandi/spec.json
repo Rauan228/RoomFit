@@ -1,0 +1,77 @@
+{
+  "asset_id": "bed-160-platform-japandi",
+  "name": "Кровать-платформа низкая 160×200, японский стиль",
+  "catalog_category": "Кровати",
+  "type": "bed",
+  "type_proposed": null,
+  "dimensions": {
+    "width_mm": 2020,
+    "depth_mm": 2300,
+    "height_mm": 626
+  },
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 600,
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Светлый дуб",
+      "color": "#a48a70",
+      "roughness": 0.6
+    },
+    {
+      "id": "whitewash",
+      "name": "Беленый",
+      "color": "#e6ded2",
+      "roughness": 0.6
+    },
+    {
+      "id": "walnut",
+      "name": "Орех",
+      "color": "#6a4a34",
+      "roughness": 0.55
+    },
+    {
+      "id": "black",
+      "name": "Чёрный",
+      "color": "#2b2826",
+      "roughness": 0.5
+    },
+    {
+      "id": "honey",
+      "name": "Медовый",
+      "color": "#b57f45",
+      "roughness": 0.55
+    }
+  ],
+  "tags": [
+    "двуспальная",
+    "160×200",
+    "низкая",
+    "платформа",
+    "японский стиль",
+    "дерево"
+  ],
+  "style": "japandi",
+  "description_ru": "Низкая кровать-подиум из светлого дуба в японском стиле: широкая платформа, бортик под матрас и низкое изголовье с полкой.",
+  "license": "CC0-1.0",
+  "sources": [
+    "polyhaven:cotton_jersey",
+    "polyhaven:hessian_380",
+    "polyhaven:rough_linen",
+    "polyhaven:white_oak_veneer",
+    "procedural"
+  ],
+  "inspiration": "low japandi platform bed with a wide deck border and a low headboard with a ledge",
+  "tris": 49112,
+  "bytes": 544060,
+  "nodes": [
+    "bed"
+  ],
+  "materials": [
+    "primary",
+    "sheet",
+    "pillow_deco",
+    "cover"
+  ]
+}

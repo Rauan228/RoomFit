@@ -1,0 +1,75 @@
+{
+  "asset_id": "side-table-round-45",
+  "name": "Стол приставной круглый Ø45",
+  "category": "tables",
+  "catalog_category": "Столы",
+  "type": "coffee",
+  "dimensions": {
+    "width_mm": 450.0,
+    "depth_mm": 450.0,
+    "height_mm": 550.8
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 300,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Светлый дуб",
+      "color": "#cfae84",
+      "roughness": 0.55
+    },
+    {
+      "id": "walnut",
+      "name": "Орех",
+      "color": "#6b4a33",
+      "roughness": 0.5
+    },
+    {
+      "id": "white",
+      "name": "Белый матовый",
+      "color": "#ebe8e2",
+      "roughness": 0.45
+    },
+    {
+      "id": "black",
+      "name": "Чёрный",
+      "color": "#2a2826",
+      "roughness": 0.45
+    },
+    {
+      "id": "bleached",
+      "name": "Беленый дуб",
+      "color": "#d9c9ae",
+      "roughness": 0.55
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-c68192049ce0",
+  "tags": [
+    "приставной",
+    "круглый",
+    "с полкой",
+    "прикроватный"
+  ],
+  "style": "scandinavian",
+  "description_ru": "Небольшой круглый приставной столик на трёх разведённых ножках с нижней полкой — к дивану или кровати.",
+  "type_proposed": "side-table",
+  "sources": [
+    "polyhaven:oak_veneer_03",
+    "procedural"
+  ],
+  "nodes": []
+}

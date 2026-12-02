@@ -1,0 +1,14 @@
+{
+  "asset_id": "kitchen-island-180",
+  "generation_version": "v1-065a72fe58b5",
+  "files": {
+    "3d/model.glb": "43d96facab9c44d23a55017d6fd2595ba78b4290fa9748ae3fe14b1eb465487c",
+    "validation/coordinates.png": "47c25a71bb7b9d992ad9114e73e163113754142bd6a13da8b255a8a965299898",
+    "2d/original/top_view_1024.webp": "b9b358f5035e61b69686143138507d139a231d749f55ad7f42bc1e7db0635d1e",
+    "2d/white/top_view_1024.webp": "427e8e24dd99ba9e47d41b4aa151518012a22f945d39bb2942ec6f4073270ab2",
+    "2d/graphite/top_view_1024.webp": "f7208e31b65a8c77975d151bed6a249938120c458a3792e70fd661cf9780054e",
+    "2d/oak/top_view_1024.webp": "57247f07088716923037f73bc15de1197dfe5bd63180be6812a6d2afa4110695",
+    "2d/sage/top_view_1024.webp": "f161b7e321c5e16fb677146f3e8d95496c137a3e05688fd81a0156655e05dfb8",
+    "2d/cashmere/top_view_1024.webp": "7b99868522ba993449fbedbfa623dbfd949f6f8d666f88dbfe076adceff239d7"
+  }
+}

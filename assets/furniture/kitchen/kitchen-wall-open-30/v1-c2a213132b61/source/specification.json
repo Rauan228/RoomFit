@@ -1,0 +1,70 @@
+{
+  "asset_id": "kitchen-wall-open-30",
+  "name": "Открытая полка навесная 30 см",
+  "category": "kitchen",
+  "catalog_category": "Кухня",
+  "type": "wall-shelf",
+  "dimensions": {
+    "width_mm": 300.0,
+    "depth_mm": 300.0,
+    "height_mm": 720.0
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "wall",
+  "elevation_mm": 1450,
+  "clearance_mm": 0,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Дуб",
+      "color": "#c49a6c",
+      "roughness": 0.7
+    },
+    {
+      "id": "white",
+      "name": "Белый",
+      "color": "#ebe9e3",
+      "roughness": 0.62
+    },
+    {
+      "id": "walnut",
+      "name": "Орех",
+      "color": "#7a5538",
+      "roughness": 0.6
+    },
+    {
+      "id": "black",
+      "name": "Чёрный",
+      "color": "#2a2a2b",
+      "roughness": 0.6
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-c2a213132b61",
+  "tags": [
+    "открытая полка",
+    "навесной",
+    "30 см",
+    "дуб"
+  ],
+  "style": "scandinavian",
+  "description_ru": "Открытый торцевой модуль 30×72 см из дуба с двумя полками — завершает ряд навесных шкафов.",
+  "type_proposed": "kitchen-wall-cabinet",
+  "sources": [
+    "polyhaven:ash_veneer",
+    "polyhaven:oak_veneer_01",
+    "procedural"
+  ],
+  "nodes": []
+}

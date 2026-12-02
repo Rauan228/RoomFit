@@ -1,0 +1,14 @@
+{
+  "asset_id": "sofa-modular-chaise",
+  "generation_version": "v1-b05e3f8f63f2",
+  "files": {
+    "3d/model.glb": "52ac1603ed9803f4af55b7a5877c36fb84a55f68873e41abb95fd3d33a2d07ea",
+    "validation/coordinates.png": "dbb3574975997af7aeef2bcf232c84e603edd67b7983d59528918271e69d6046",
+    "2d/original/top_view_1024.webp": "febc018b23d18674e07c65fc65400d11859c2f1ba9e10e080f1d74b50ae77573",
+    "2d/natural/top_view_1024.webp": "e74b004aa635541e83d8a34846cf4fa2e67ef8b54be2b1e721124cb3c3150f52",
+    "2d/anthracite/top_view_1024.webp": "a686f095926d03efcce9ef2f6a006a960c8dfbaaff72eff4225e8718268c57f2",
+    "2d/terracotta/top_view_1024.webp": "05cfeb8d52448b09cb599c8412429eef3c522614a11637172e253db545356ca8",
+    "2d/white/top_view_1024.webp": "e2c06028e2e26439fd0a8e7f3c00193660fe2f908a709b28aec76a40a6d0f115",
+    "2d/olive/top_view_1024.webp": "b6b5599eb8eabb7b50da62030149c5e18bc81f3a749c4de2a9ad4209c1b7fb7b"
+  }
+}

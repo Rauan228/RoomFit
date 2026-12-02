@@ -73,4 +73,23 @@ export async function bootstrap() {
   csrf = result.csrf;
   return result;
 }
-export const catalog = () => request<CatalogItem[]>("/catalog");
+// the API returns rows in storage order: show rooms' main pieces first
+const CATEGORY_ORDER = [
+  "Диваны",
+  "Кровати",
+  "Кресла",
+  "Столы",
+  "Шкафы",
+  "Кухня",
+  "Ванная",
+  "Техника",
+  "Декор",
+];
+const rank = (category: string) => {
+  const index = CATEGORY_ORDER.indexOf(category);
+  return index < 0 ? CATEGORY_ORDER.length : index;
+};
+export const catalog = () =>
+  request<CatalogItem[]>("/catalog").then((items) =>
+    [...items].sort((a, b) => rank(a.category) - rank(b.category)),
+  );

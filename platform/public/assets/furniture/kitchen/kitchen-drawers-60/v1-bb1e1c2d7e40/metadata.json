@@ -1,0 +1,728 @@
+{
+  "asset_id": "kitchen-drawers-60",
+  "name": "Нижний шкаф 60 см, три ящика",
+  "category": "kitchen",
+  "catalog_category": "Кухня",
+  "type": "kitchen",
+  "dimensions": {
+    "width_mm": 600.0,
+    "depth_mm": 600.0,
+    "height_mm": 870.0
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 1000,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Белый матовый",
+      "color": "#ebe9e3",
+      "roughness": 0.62,
+      "top_2d": "2d/original/top_view_512.webp",
+      "top_128": "2d/original/top_view_128.webp",
+      "top_256": "2d/original/top_view_256.webp",
+      "top_1024": "2d/original/top_view_1024.webp"
+    },
+    {
+      "id": "graphite",
+      "name": "Графит",
+      "color": "#45484c",
+      "roughness": 0.58,
+      "top_2d": "2d/graphite/top_view_512.webp",
+      "top_128": "2d/graphite/top_view_128.webp",
+      "top_256": "2d/graphite/top_view_256.webp",
+      "top_1024": "2d/graphite/top_view_1024.webp"
+    },
+    {
+      "id": "oak",
+      "name": "Дуб натуральный",
+      "color": "#b48a5e",
+      "roughness": 0.66,
+      "top_2d": "2d/oak/top_view_512.webp",
+      "top_128": "2d/oak/top_view_128.webp",
+      "top_256": "2d/oak/top_view_256.webp",
+      "top_1024": "2d/oak/top_view_1024.webp"
+    },
+    {
+      "id": "sage",
+      "name": "Шалфей",
+      "color": "#9aa58c",
+      "roughness": 0.6,
+      "top_2d": "2d/sage/top_view_512.webp",
+      "top_128": "2d/sage/top_view_128.webp",
+      "top_256": "2d/sage/top_view_256.webp",
+      "top_1024": "2d/sage/top_view_1024.webp"
+    },
+    {
+      "id": "navy",
+      "name": "Тёмно-синий",
+      "color": "#2f3c52",
+      "roughness": 0.55,
+      "top_2d": "2d/navy/top_view_512.webp",
+      "top_128": "2d/navy/top_view_128.webp",
+      "top_256": "2d/navy/top_view_256.webp",
+      "top_1024": "2d/navy/top_view_1024.webp"
+    },
+    {
+      "id": "cashmere",
+      "name": "Кашемир",
+      "color": "#cfc3b1",
+      "roughness": 0.6,
+      "top_2d": "2d/cashmere/top_view_512.webp",
+      "top_128": "2d/cashmere/top_view_128.webp",
+      "top_256": "2d/cashmere/top_view_256.webp",
+      "top_1024": "2d/cashmere/top_view_1024.webp"
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-bb1e1c2d7e40",
+  "tags": [
+    "нижний модуль",
+    "60 см",
+    "ящики",
+    "три ящика"
+  ],
+  "style": "modern",
+  "description_ru": "Ящичный модуль 60 см: неглубокий ящик для приборов и два глубоких для посуды.",
+  "type_proposed": "kitchen-base-cabinet",
+  "sources": [
+    "polyhaven:ash_veneer",
+    "procedural"
+  ],
+  "nodes": [
+    "drawer_0",
+    "drawer_1",
+    "drawer_2"
+  ],
+  "assets": {
+    "model_3d": "3d/model.glb",
+    "top_2d": "2d/original/top_view_512.webp",
+    "technical_2d": "2d/technical.svg",
+    "preview": "previews/isometric.webp",
+    "comparison": "comparison.jpg"
+  },
+  "top_frame_mm": {
+    "frame_width_mm": 604.8000454902649,
+    "frame_depth_mm": 604.8000454902649
+  },
+  "footprints": {
+    "visual": [
+      {
+        "outer": [
+          {
+            "x": 0,
+            "y": 1
+          },
+          {
+            "x": 1,
+            "y": 1
+          },
+          {
+            "x": 1,
+            "y": 0
+          },
+          {
+            "x": 0,
+            "y": 0
+          }
+        ],
+        "holes": []
+      }
+    ],
+    "collision": [
+      {
+        "outer": [
+          {
+            "x": 0,
+            "y": 1
+          },
+          {
+            "x": 1,
+            "y": 1
+          },
+          {
+            "x": 1,
+            "y": 0
+          },
+          {
+            "x": 0,
+            "y": 0
+          }
+        ],
+        "holes": []
+      }
+    ],
+    "volumes": [
+      {
+        "min_height_mm": 112.0,
+        "max_height_mm": 832.0,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.02667,
+                "y": 0.91667
+              },
+              {
+                "x": 0.97333,
+                "y": 0.91667
+              },
+              {
+                "x": 0.97533,
+                "y": 0.925
+              },
+              {
+                "x": 0.99941,
+                "y": 0.92441
+              },
+              {
+                "x": 0.99941,
+                "y": 0.00059
+              },
+              {
+                "x": 0.02833,
+                "y": 0
+              }
+            ],
+            "holes": []
+          },
+          {
+            "outer": [
+              {
+                "x": 0,
+                "y": 0.923
+              },
+              {
+                "x": 0.02667,
+                "y": 0.923
+              },
+              {
+                "x": 0.02467,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0.002
+              }
+            ],
+            "holes": []
+          }
+        ]
+      },
+      {
+        "min_height_mm": 128.0,
+        "max_height_mm": 816.0,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.02667,
+                "y": 0
+              },
+              {
+                "x": 0.03,
+                "y": 0.88333
+              },
+              {
+                "x": 0.97167,
+                "y": 0.88167
+              },
+              {
+                "x": 0.97333,
+                "y": 0
+              }
+            ],
+            "holes": []
+          }
+        ]
+      },
+      {
+        "min_height_mm": 0.0,
+        "max_height_mm": 109.0,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.00167,
+                "y": 0.83917
+              },
+              {
+                "x": 0.99583,
+                "y": 0.84167
+              },
+              {
+                "x": 0.99833,
+                "y": 0.0525
+              },
+              {
+                "x": 0.00417,
+                "y": 0.05
+              }
+            ],
+            "holes": []
+          }
+        ]
+      },
+      {
+        "min_height_mm": 832.0,
+        "max_height_mm": 870.0,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "holes": []
+          }
+        ]
+      },
+      {
+        "min_height_mm": 115.5,
+        "max_height_mm": 384.58,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.0055,
+                "y": 0.92667
+              },
+              {
+                "x": 0.0055,
+                "y": 0.95667
+              },
+              {
+                "x": 0.9975,
+                "y": 0.95367
+              },
+              {
+                "x": 0.9945,
+                "y": 0.92667
+              }
+            ],
+            "holes": []
+          }
+        ]
+      },
+      {
+        "min_height_mm": 320.58,
+        "max_height_mm": 331.58,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.23553,
+                "y": 0.9978
+              },
+              {
+                "x": 0.75917,
+                "y": 1
+              },
+              {
+                "x": 0.76667,
+                "y": 0.99083
+              },
+              {
+                "x": 0.75917,
+                "y": 0.98333
+              },
+              {
+                "x": 0.24083,
+                "y": 0.98333
+              },
+              {
+                "x": 0.23333,
+                "y": 0.99083
+              }
+            ],
+            "holes": []
+          },
+          {
+            "outer": [
+              {
+                "x": 0.7275,
+                "y": 0.95583
+              },
+              {
+                "x": 0.72917,
+                "y": 0.9825
+              },
+              {
+                "x": 0.74417,
+                "y": 0.9825
+              },
+              {
+                "x": 0.74583,
+                "y": 0.95583
+              }
+            ],
+            "holes": []
+          },
+          {
+            "outer": [
+              {
+                "x": 0.25684,
+                "y": 0.9825
+              },
+              {
+                "x": 0.27083,
+                "y": 0.9825
+              },
+              {
+                "x": 0.2725,
+                "y": 0.95583
+              },
+              {
+                "x": 0.25417,
+                "y": 0.95583
+              }
+            ],
+            "holes": []
+          }
+        ]
+      },
+      {
+        "min_height_mm": 134.0,
+        "max_height_mm": 336.08,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.05,
+                "y": 0.915
+              },
+              {
+                "x": 0.94667,
+                "y": 0.91833
+              },
+              {
+                "x": 0.95,
+                "y": 0.11333
+              },
+              {
+                "x": 0.05333,
+                "y": 0.11
+              }
+            ],
+            "holes": []
+          }
+        ]
+      },
+      {
+        "min_height_mm": 387.58,
+        "max_height_mm": 656.66,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.0055,
+                "y": 0.92667
+              },
+              {
+                "x": 0.0055,
+                "y": 0.95667
+              },
+              {
+                "x": 0.9975,
+                "y": 0.95367
+              },
+              {
+                "x": 0.9945,
+                "y": 0.92667
+              }
+            ],
+            "holes": []
+          }
+        ]
+      },
+      {
+        "min_height_mm": 592.66,
+        "max_height_mm": 603.66,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.23553,
+                "y": 0.9978
+              },
+              {
+                "x": 0.75917,
+                "y": 1
+              },
+              {
+                "x": 0.76667,
+                "y": 0.99083
+              },
+              {
+                "x": 0.75917,
+                "y": 0.98333
+              },
+              {
+                "x": 0.24083,
+                "y": 0.98333
+              },
+              {
+                "x": 0.23333,
+                "y": 0.99083
+              }
+            ],
+            "holes": []
+          },
+          {
+            "outer": [
+              {
+                "x": 0.7275,
+                "y": 0.95583
+              },
+              {
+                "x": 0.72917,
+                "y": 0.9825
+              },
+              {
+                "x": 0.74417,
+                "y": 0.9825
+              },
+              {
+                "x": 0.74583,
+                "y": 0.95583
+              }
+            ],
+            "holes": []
+          },
+          {
+            "outer": [
+              {
+                "x": 0.25684,
+                "y": 0.9825
+              },
+              {
+                "x": 0.27083,
+                "y": 0.9825
+              },
+              {
+                "x": 0.2725,
+                "y": 0.95583
+              },
+              {
+                "x": 0.25417,
+                "y": 0.95583
+              }
+            ],
+            "holes": []
+          }
+        ]
+      },
+      {
+        "min_height_mm": 406.08,
+        "max_height_mm": 608.16,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.05,
+                "y": 0.915
+              },
+              {
+                "x": 0.94667,
+                "y": 0.91833
+              },
+              {
+                "x": 0.95,
+                "y": 0.11333
+              },
+              {
+                "x": 0.05333,
+                "y": 0.11
+              }
+            ],
+            "holes": []
+          }
+        ]
+      },
+      {
+        "min_height_mm": 659.66,
+        "max_height_mm": 828.5,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.0055,
+                "y": 0.92667
+              },
+              {
+                "x": 0.0055,
+                "y": 0.95667
+              },
+              {
+                "x": 0.9975,
+                "y": 0.95367
+              },
+              {
+                "x": 0.9945,
+                "y": 0.92667
+              }
+            ],
+            "holes": []
+          }
+        ]
+      },
+      {
+        "min_height_mm": 738.58,
+        "max_height_mm": 749.58,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.23553,
+                "y": 0.9978
+              },
+              {
+                "x": 0.75917,
+                "y": 1
+              },
+              {
+                "x": 0.76667,
+                "y": 0.99083
+              },
+              {
+                "x": 0.75917,
+                "y": 0.98333
+              },
+              {
+                "x": 0.24083,
+                "y": 0.98333
+              },
+              {
+                "x": 0.23333,
+                "y": 0.99083
+              }
+            ],
+            "holes": []
+          },
+          {
+            "outer": [
+              {
+                "x": 0.7275,
+                "y": 0.95583
+              },
+              {
+                "x": 0.72917,
+                "y": 0.9825
+              },
+              {
+                "x": 0.74417,
+                "y": 0.9825
+              },
+              {
+                "x": 0.74583,
+                "y": 0.95583
+              }
+            ],
+            "holes": []
+          },
+          {
+            "outer": [
+              {
+                "x": 0.25684,
+                "y": 0.9825
+              },
+              {
+                "x": 0.27083,
+                "y": 0.9825
+              },
+              {
+                "x": 0.2725,
+                "y": 0.95583
+              },
+              {
+                "x": 0.25417,
+                "y": 0.95583
+              }
+            ],
+            "holes": []
+          }
+        ]
+      },
+      {
+        "min_height_mm": 678.16,
+        "max_height_mm": 780.0,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.05,
+                "y": 0.915
+              },
+              {
+                "x": 0.94667,
+                "y": 0.91833
+              },
+              {
+                "x": 0.95,
+                "y": 0.11333
+              },
+              {
+                "x": 0.05333,
+                "y": 0.11
+              }
+            ],
+            "holes": []
+          }
+        ]
+      }
+    ],
+    "technical_features": [],
+    "clearance_zones": [
+      {
+        "kind": "front_access",
+        "depth_mm": 1000,
+        "points": [
+          {
+            "x": 0,
+            "y": 1
+          },
+          {
+            "x": 1,
+            "y": 1
+          },
+          {
+            "x": 1,
+            "y": 2.666666666666667
+          },
+          {
+            "x": 0,
+            "y": 2.666666666666667
+          }
+        ]
+      }
+    ]
+  },
+  "validation_status": "approved",
+  "triangles": 1516,
+  "glb_bytes": 245324
+}

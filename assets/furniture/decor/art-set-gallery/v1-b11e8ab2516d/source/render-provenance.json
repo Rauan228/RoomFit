@@ -1,0 +1,12 @@
+{
+  "asset_id": "art-set-gallery",
+  "generation_version": "v1-b11e8ab2516d",
+  "files": {
+    "3d/model.glb": "f56b0bb6cf16d851a2e92eb3acfa340c4aba7def65858339556c13a3e2ceb4de",
+    "validation/coordinates.png": "2be4d522c84fe9f1dc7e7dd444e282a1a781641f57ee702e032a58f7eab84bd8",
+    "2d/original/top_view_1024.webp": "29dcee89bdeaed56872ee1dc0945d8aaf306b418bb513f1a82c4ccd9bd924ca5",
+    "2d/black/top_view_1024.webp": "b7f5ebd14db0d969b2ca01781ea2a57e0569158277957697c8383fd47e43a724",
+    "2d/white/top_view_1024.webp": "2add5ed93dc4c8725d51a934637c0d25aeecee730c60631f33106f84a6135c8b",
+    "2d/walnut/top_view_1024.webp": "8deaafa67291d1d75b7dbfdb5df5a8b4abce96dc2fe4be5ef3276dcd1bd3daea"
+  }
+}

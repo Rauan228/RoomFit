@@ -1,0 +1,60 @@
+{
+  "asset_id": "fridge-compact-85",
+  "name": "Холодильник компактный под столешницу 85 см",
+  "category": "appliances",
+  "catalog_category": "Техника",
+  "type": "fridge",
+  "dimensions": {
+    "width_mm": 560.0,
+    "depth_mm": 582.0,
+    "height_mm": 850.0
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 800,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Белый",
+      "color": "#f1f1ee",
+      "roughness": 0.28
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-f94bc0b69408",
+  "tags": [
+    "холодильник",
+    "компактный",
+    "под столешницу",
+    "однокамерный",
+    "56 см",
+    "Bosch"
+  ],
+  "style": "modern",
+  "description_ru": "Однокамерный холодильник-«тумба» 56×58×85 см с рабочей поверхностью сверху; ручка-выемка вдоль верхнего края двери.",
+  "sources": [
+    "procedural"
+  ],
+  "nodes": [
+    "door"
+  ],
+  "reference": {
+    "brand": "Bosch",
+    "model": "KTR15NWFA",
+    "url": "https://www.bosch-home.co.uk/en/product/KTR15NWFAG"
+  },
+  "notes": "",
+  "mounting": "freestanding"
+}

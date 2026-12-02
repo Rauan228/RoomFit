@@ -1,0 +1,65 @@
+{
+  "asset_id": "oven-builtin-60",
+  "name": "Духовой шкаф встраиваемый 60 см, чёрное стекло",
+  "category": "appliances",
+  "catalog_category": "Техника",
+  "type": "stove",
+  "dimensions": {
+    "width_mm": 595.0,
+    "depth_mm": 552.5,
+    "height_mm": 594.0
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 260,
+  "clearance_mm": 900,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Чёрное стекло",
+      "color": "#0c0c0d",
+      "roughness": 0.04
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-2c6d52a7782f",
+  "tags": [
+    "духовой шкаф",
+    "встраиваемый",
+    "60 см",
+    "электрический",
+    "Bosch"
+  ],
+  "style": "modern",
+  "description_ru": "Встраиваемый электрический духовой шкаф 59,5×54,8×59,4 см: панель из чёрного стекла с двумя поворотными переключателями и LED-дисплеем, стеклянная дверь с длинной стальной ручкой.",
+  "type_proposed": "oven",
+  "sources": [
+    "procedural"
+  ],
+  "nodes": [
+    "door"
+  ],
+  "reference": {
+    "brand": "Bosch",
+    "model": "HBF534EB0R",
+    "url": "https://www.bosch-home.com/"
+  },
+  "notes": "",
+  "mounting": "built-in",
+  "cutout_mm": {
+    "width_mm": 560,
+    "height_mm": 585,
+    "depth_mm": 550
+  }
+}

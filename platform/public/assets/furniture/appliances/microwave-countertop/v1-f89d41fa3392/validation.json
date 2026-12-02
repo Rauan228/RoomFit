@@ -1,0 +1,69 @@
+{
+  "asset_id": "microwave-countertop",
+  "generation_version": "v1-f89d41fa3392",
+  "status": "approved",
+  "checks": {
+    "renderer_provenance": true,
+    "dimensions": true,
+    "pivot": true,
+    "silhouettes": true,
+    "variant_geometry": true,
+    "orientation_not_mirrored": true,
+    "material": true,
+    "rotation": true,
+    "geometry_budget": true,
+    "valid_footprints": true,
+    "structural_parts_connected": true
+  },
+  "dimension_error_mm": 1.3e-05,
+  "pivot_error_mm": 0.0,
+  "material_error": 0.0,
+  "coordinate_pass_max_error": 0.004415,
+  "triangles": 1670,
+  "glb_bytes": 36344,
+  "model_sha256": "12e77ee22b0973584e0bbe8b001a541942ca3c880861106b8ea2c98ef1b9f647",
+  "variants": [
+    {
+      "id": "original",
+      "silhouette_iou": 0.99757,
+      "transparent_background": true,
+      "geometry_mask_sha256": "a1f2d19a7f383a0da82ca0b4054610f0aa690233a80fe7e5dd205c6f94b12a83"
+    },
+    {
+      "id": "black",
+      "silhouette_iou": 0.99757,
+      "transparent_background": true,
+      "geometry_mask_sha256": "a1f2d19a7f383a0da82ca0b4054610f0aa690233a80fe7e5dd205c6f94b12a83"
+    },
+    {
+      "id": "silver",
+      "silhouette_iou": 0.99757,
+      "transparent_background": true,
+      "geometry_mask_sha256": "a1f2d19a7f383a0da82ca0b4054610f0aa690233a80fe7e5dd205c6f94b12a83"
+    }
+  ],
+  "rotations": [
+    {
+      "angle": 0,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 45,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 90,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 180,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 270,
+      "max_error_mm": 0.0
+    }
+  ],
+  "renderer": "Blender orthographic / transparent / no ground shadow",
+  "blender_version": "4.5.14 LTS"
+}

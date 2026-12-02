@@ -1,0 +1,13 @@
+{
+  "asset_id": "pouf-ottoman-tufted",
+  "generation_version": "v1-9d42936fa515",
+  "files": {
+    "3d/model.glb": "a4896be0151f6ea6cd19d17571e6763fab527543b6c36d866945f56c329fa1a6",
+    "validation/coordinates.png": "f4cff071d8714401d9e6e0f3ade7b57f400a38cd2798fe709b26e6715eba06ec",
+    "2d/original/top_view_1024.webp": "ffa9ae751f53af234a409dbce422839e3e4346e2ffcff54572c68c0b1ac29439",
+    "2d/mustard/top_view_1024.webp": "49f68d66523a9bdacf250cd7589ff2d9903775e1b44ec0463cda2b14ebbef42d",
+    "2d/dusty_rose/top_view_1024.webp": "84c70eccccc9559b75647247125ca0fff5c851fcd15487cecf6afa51ee06d583",
+    "2d/navy/top_view_1024.webp": "d40d047ac929d6effce407cdc9cc205ea90b09c1e2a74a00178fc711aafc18f6",
+    "2d/grey/top_view_1024.webp": "52b098e7e366b7099620b1a802c9fcc7998e1fd0c1d7dc85132823b47eef34df"
+  }
+}

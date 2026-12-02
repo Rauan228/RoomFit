@@ -1,0 +1,13 @@
+{
+  "asset_id": "desk-standing-140x70",
+  "generation_version": "v1-2e8b1a4eb048",
+  "files": {
+    "3d/model.glb": "6f7315e99c6863b3997e9f0a0c5e2da759582619bf8cf1acf85a5b1370b575d1",
+    "validation/coordinates.png": "3dbb11be009e6e6f738574678da656ea328b6e763bba23d7c5e4a3f05fc4a6c8",
+    "2d/original/top_view_1024.webp": "82bc44dc4316a65a27f5c36dd0010da9a45ef7d5df62cc5860aa69930fec7d53",
+    "2d/walnut/top_view_1024.webp": "ae5e34cc88dabba947c495ba683dfe31bd1b8683ca188c8e1ce3f001cb1ba150",
+    "2d/white/top_view_1024.webp": "3e1634e71f495ece5bc64e07022e3b95241ce4bd87cdd71dc6fe5f0e96b1d734",
+    "2d/black/top_view_1024.webp": "17081f0b102daf9799952d3476807eb8822c375fbc1a7fe01b38824f33fba4d6",
+    "2d/bleached/top_view_1024.webp": "c53c8dc121182f25b69e4f75f5c2f6cdf59f10f659f18308cfc25656dc1ccad6"
+  }
+}

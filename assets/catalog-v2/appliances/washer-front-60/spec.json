@@ -1,0 +1,71 @@
+{
+ "asset_id": "washer-front-60",
+ "name": "Стиральная машина фронтальная 60×60, 9 кг",
+ "catalog_category": "Техника",
+ "type": "washer",
+ "type_proposed": null,
+ "dimensions": {
+  "width_mm": 600,
+  "depth_mm": 600,
+  "height_mm": 850
+ },
+ "installation": "floor",
+ "elevation_mm": 0,
+ "clearance_mm": 900,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Белый",
+   "color": "#f3f3f1",
+   "roughness": 0.22
+  },
+  {
+   "id": "inox",
+   "name": "Серебристый (Inox)",
+   "color": "#b9bbbd",
+   "roughness": 0.3
+  }
+ ],
+ "tags": [
+  "стиральная машина",
+  "фронтальная загрузка",
+  "9 кг",
+  "60 см",
+  "инвертор",
+  "Samsung"
+ ],
+ "style": "modern",
+ "description_ru": "Полноразмерная стиральная машина 60×60×85 см на 9 кг: большой люк с тёмным ободом и тонированным стеклом, лоток для порошка слева, селектор программ и LED-дисплей.",
+ "license": "CC0-1.0",
+ "sources": [
+  "procedural"
+ ],
+ "inspiration": "Samsung WW90T4041CE: white cabinet, large porthole with dark-tinted ring, detergent drawer top-left, dial left of centre, display and buttons on the right.",
+ "tris": 5778,
+ "bytes": 185352,
+ "nodes": [
+  "door"
+ ],
+ "reference": {
+  "brand": "Samsung",
+  "model": "WW90T4041CE",
+  "url": "https://www.samsung.com/kz_ru/washers-and-dryers/"
+ },
+ "mounting": "freestanding",
+ "materials": [
+  "door_ring",
+  "door_glass",
+  "chrome",
+  "primary",
+  "dark",
+  "panel_print",
+  "knob",
+  "disp_glass",
+  "display",
+  "bezel",
+  "bellows",
+  "drum"
+ ],
+ "notes": "",
+ "generator": "asset_factory/catalog_v2/appliances/build.py"
+}

@@ -1,0 +1,12 @@
+{
+  "asset_id": "fridge-bottom-60-203",
+  "generation_version": "v1-97016dcb878b",
+  "files": {
+    "3d/model.glb": "d78423ff40cb49964cc1b5fd71a440414ce0c9ddc7a90e88a16fcbe35b4ad61d",
+    "validation/coordinates.png": "1b8399fdd7324834fee8c5e108f08760cd66b39aa83bf9abbacab48247c7d903",
+    "2d/original/top_view_1024.webp": "e5672dcc68b11883f3c8b549b1a353f8da56b07e1258e1af1d950d8f8b392f72",
+    "2d/black-steel/top_view_1024.webp": "8b048b806e7241ea1d8f32ea392e6b0b00ff657d1eaa6d98623fa346aa42d690",
+    "2d/beige/top_view_1024.webp": "3da556ada183c70300a60fc32ef79cc09d7a97c5f7137a9ae629483338ac82e6",
+    "2d/white/top_view_1024.webp": "d41dae83fd94a3ea959e87ad0fd3a9932b06115195bdde88aa0dfbdbaea86229"
+  }
+}

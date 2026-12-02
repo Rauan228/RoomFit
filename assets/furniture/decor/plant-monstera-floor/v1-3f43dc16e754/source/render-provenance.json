@@ -1,0 +1,13 @@
+{
+  "asset_id": "plant-monstera-floor",
+  "generation_version": "v1-3f43dc16e754",
+  "files": {
+    "3d/model.glb": "b89c5441d492b73c077b6c9c5d664f3aa4a7a0843336a17f2336d6e75bdeea9e",
+    "validation/coordinates.png": "9dd0be691ed09dbef515d6da5a35be2b1726af960576a41e749810475399d72b",
+    "2d/original/top_view_1024.webp": "46b6b89c29f9ee615625e00227315fa3f950879992e570d062fd12768ec3d6c5",
+    "2d/terracotta/top_view_1024.webp": "61cf6ddb64a24408344ad5784de455e2d54f28037add66c6076afaed9096e9c7",
+    "2d/graphite/top_view_1024.webp": "254e894ae88b8ba20c7db57e3740029c4d153ef50cb5a68ac94d9a8c82c9d542",
+    "2d/sage/top_view_1024.webp": "33e08bfe8174b92dd1c166a8d98174ae15ca121f0835460361d12b89263ebc29",
+    "2d/sand/top_view_1024.webp": "39afc22d3ead6e25deaf1b44f5648ef9e98a46e1441d2d436df3bcda38556edd"
+  }
+}

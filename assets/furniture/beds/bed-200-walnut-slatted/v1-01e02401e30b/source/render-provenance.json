@@ -1,0 +1,14 @@
+{
+  "asset_id": "bed-200-walnut-slatted",
+  "generation_version": "v1-01e02401e30b",
+  "files": {
+    "3d/model.glb": "8e6b58f8b597c171be8533a18e3115b2894f3729ba627b85ed918c332db1dc4e",
+    "validation/coordinates.png": "e797d17a52b898057ee13ebf197f96988043c54c8c8bf63af35bf1f20400df9e",
+    "2d/original/top_view_1024.webp": "3207cc46ee2b832d47b4b4cb942c81aafcda993c51f656fa3ce003df91324479",
+    "2d/oak/top_view_1024.webp": "60bd38e11b1d664443bfe5e361c75b0fa2a8eca4c4f67180c4f50fdc23a3d496",
+    "2d/whitewash/top_view_1024.webp": "5a10da8d686a05a176d76b5c088ca9d1427d764f6806a88664dbd47952cca43f",
+    "2d/black/top_view_1024.webp": "ee24ad7d0d9519520a5e5ff6190a2f7a426cbd596d6a9a5806977b0d52fded84",
+    "2d/ash/top_view_1024.webp": "173cb5a7533edb0ba1b276de139b425f356eaea9fad307dbf20ea4550e7f579b",
+    "2d/cherry/top_view_1024.webp": "de7df57378958c314d93d10903b142590ebb934e99b74bfe9bf96030d8bf9e20"
+  }
+}

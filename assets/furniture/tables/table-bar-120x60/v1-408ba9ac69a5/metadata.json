@@ -1,0 +1,397 @@
+{
+  "asset_id": "table-bar-120x60",
+  "name": "Стол барный 120×60, h 105",
+  "category": "tables",
+  "catalog_category": "Столы",
+  "type": "table",
+  "dimensions": {
+    "width_mm": 1200.0,
+    "depth_mm": 600.1,
+    "height_mm": 1050.0
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 700,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Дуб натуральный",
+      "color": "#b3825a",
+      "roughness": 0.55,
+      "top_2d": "2d/original/top_view_512.webp",
+      "top_128": "2d/original/top_view_128.webp",
+      "top_256": "2d/original/top_view_256.webp",
+      "top_1024": "2d/original/top_view_1024.webp"
+    },
+    {
+      "id": "walnut",
+      "name": "Орех",
+      "color": "#6b4a33",
+      "roughness": 0.5,
+      "top_2d": "2d/walnut/top_view_512.webp",
+      "top_128": "2d/walnut/top_view_128.webp",
+      "top_256": "2d/walnut/top_view_256.webp",
+      "top_1024": "2d/walnut/top_view_1024.webp"
+    },
+    {
+      "id": "white",
+      "name": "Белый матовый",
+      "color": "#ebe8e2",
+      "roughness": 0.45,
+      "top_2d": "2d/white/top_view_512.webp",
+      "top_128": "2d/white/top_view_128.webp",
+      "top_256": "2d/white/top_view_256.webp",
+      "top_1024": "2d/white/top_view_1024.webp"
+    },
+    {
+      "id": "black",
+      "name": "Чёрный",
+      "color": "#2a2826",
+      "roughness": 0.45,
+      "top_2d": "2d/black/top_view_512.webp",
+      "top_128": "2d/black/top_view_128.webp",
+      "top_256": "2d/black/top_view_256.webp",
+      "top_1024": "2d/black/top_view_1024.webp"
+    },
+    {
+      "id": "bleached",
+      "name": "Беленый дуб",
+      "color": "#d9c9ae",
+      "roughness": 0.55,
+      "top_2d": "2d/bleached/top_view_512.webp",
+      "top_128": "2d/bleached/top_view_128.webp",
+      "top_256": "2d/bleached/top_view_256.webp",
+      "top_1024": "2d/bleached/top_view_1024.webp"
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-408ba9ac69a5",
+  "tags": [
+    "барный",
+    "кухня",
+    "высота 105 см",
+    "металл"
+  ],
+  "style": "loft",
+  "description_ru": "Барный стол высотой 105 см для кухни-гостиной: толстая дубовая столешница, санные опоры из трубы, подставка для ног.",
+  "type_proposed": "bar-table",
+  "sources": [
+    "polyhaven:oak_veneer_05",
+    "procedural"
+  ],
+  "nodes": [],
+  "assets": {
+    "model_3d": "3d/model.glb",
+    "top_2d": "2d/original/top_view_512.webp",
+    "technical_2d": "2d/technical.svg",
+    "preview": "previews/isometric.webp",
+    "comparison": "comparison.jpg"
+  },
+  "top_frame_mm": {
+    "frame_width_mm": 1209.6000909805298,
+    "frame_depth_mm": 604.8000454902649
+  },
+  "footprints": {
+    "visual": [
+      {
+        "outer": [
+          {
+            "x": 0,
+            "y": 0.01676
+          },
+          {
+            "x": 0,
+            "y": 0.98324
+          },
+          {
+            "x": 0.00415,
+            "y": 0.99764
+          },
+          {
+            "x": 0.99164,
+            "y": 0.99999
+          },
+          {
+            "x": 0.9989,
+            "y": 0.99154
+          },
+          {
+            "x": 1,
+            "y": 0.01676
+          },
+          {
+            "x": 0.99585,
+            "y": 0.00236
+          },
+          {
+            "x": 0.00836,
+            "y": 1e-05
+          },
+          {
+            "x": 0.00244,
+            "y": 0.00492
+          }
+        ],
+        "holes": []
+      }
+    ],
+    "collision": [
+      {
+        "outer": [
+          {
+            "x": 0,
+            "y": 0.01676
+          },
+          {
+            "x": 0,
+            "y": 0.98324
+          },
+          {
+            "x": 0.00415,
+            "y": 0.99764
+          },
+          {
+            "x": 0.99164,
+            "y": 0.99999
+          },
+          {
+            "x": 0.9989,
+            "y": 0.99154
+          },
+          {
+            "x": 1,
+            "y": 0.01676
+          },
+          {
+            "x": 0.99585,
+            "y": 0.00236
+          },
+          {
+            "x": 0.00836,
+            "y": 1e-05
+          },
+          {
+            "x": 0.00244,
+            "y": 0.00492
+          }
+        ],
+        "holes": []
+      }
+    ],
+    "volumes": [
+      {
+        "min_height_mm": 1010.004,
+        "max_height_mm": 1049.995,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0,
+                "y": 0.01676
+              },
+              {
+                "x": 0,
+                "y": 0.98324
+              },
+              {
+                "x": 0.00415,
+                "y": 0.99764
+              },
+              {
+                "x": 0.99164,
+                "y": 0.99999
+              },
+              {
+                "x": 0.9989,
+                "y": 0.99154
+              },
+              {
+                "x": 1,
+                "y": 0.01676
+              },
+              {
+                "x": 0.99585,
+                "y": 0.00236
+              },
+              {
+                "x": 0.00836,
+                "y": 1e-05
+              },
+              {
+                "x": 0.00244,
+                "y": 0.00492
+              }
+            ],
+            "holes": []
+          }
+        ]
+      },
+      {
+        "min_height_mm": -0.0,
+        "max_height_mm": 1010.004,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.06751,
+                "y": 0.13344
+              },
+              {
+                "x": 0.06665,
+                "y": 0.86497
+              },
+              {
+                "x": 0.07874,
+                "y": 0.86656
+              },
+              {
+                "x": 0.07874,
+                "y": 0.88328
+              },
+              {
+                "x": 0.08252,
+                "y": 0.90147
+              },
+              {
+                "x": 0.09168,
+                "y": 0.90903
+              },
+              {
+                "x": 0.09666,
+                "y": 0.90488
+              },
+              {
+                "x": 0.90334,
+                "y": 0.90488
+              },
+              {
+                "x": 0.90832,
+                "y": 0.90903
+              },
+              {
+                "x": 0.91748,
+                "y": 0.90147
+              },
+              {
+                "x": 0.92126,
+                "y": 0.88328
+              },
+              {
+                "x": 0.92126,
+                "y": 0.86656
+              },
+              {
+                "x": 0.93323,
+                "y": 0.86583
+              },
+              {
+                "x": 0.93335,
+                "y": 0.13503
+              },
+              {
+                "x": 0.92126,
+                "y": 0.13344
+              },
+              {
+                "x": 0.92126,
+                "y": 0.11672
+              },
+              {
+                "x": 0.91748,
+                "y": 0.09853
+              },
+              {
+                "x": 0.90832,
+                "y": 0.09097
+              },
+              {
+                "x": 0.90143,
+                "y": 0.0967
+              },
+              {
+                "x": 0.09857,
+                "y": 0.0967
+              },
+              {
+                "x": 0.09168,
+                "y": 0.09097
+              },
+              {
+                "x": 0.08252,
+                "y": 0.09853
+              },
+              {
+                "x": 0.07874,
+                "y": 0.11672
+              },
+              {
+                "x": 0.07874,
+                "y": 0.13344
+              }
+            ],
+            "holes": [
+              [
+                {
+                  "x": 0.88336,
+                  "y": 0.13674
+                },
+                {
+                  "x": 0.88336,
+                  "y": 0.86155
+                },
+                {
+                  "x": 0.11664,
+                  "y": 0.86155
+                },
+                {
+                  "x": 0.11664,
+                  "y": 0.13674
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "technical_features": [],
+    "clearance_zones": [
+      {
+        "kind": "front_access",
+        "depth_mm": 700,
+        "points": [
+          {
+            "x": 0,
+            "y": 1
+          },
+          {
+            "x": 1,
+            "y": 1
+          },
+          {
+            "x": 1,
+            "y": 2.166472254624229
+          },
+          {
+            "x": 0,
+            "y": 2.166472254624229
+          }
+        ]
+      }
+    ]
+  },
+  "validation_status": "approved",
+  "triangles": 1772,
+  "glb_bytes": 247508
+}

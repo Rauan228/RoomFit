@@ -1,0 +1,14 @@
+{
+  "asset_id": "shelving-walkin-open",
+  "generation_version": "v1-3cfeb8c8b0c5",
+  "files": {
+    "3d/model.glb": "ea735425174874398cd4943bed753791de68a542caf00a68b7b927e0dc71445d",
+    "validation/coordinates.png": "7a1fcb15166f35cb54138a40c52601c5f4194cd07591300ebe37554f9c97a6d7",
+    "2d/original/top_view_1024.webp": "bea344a77e6e6e91cac5ecabc9248ba4b47db8f84f4d1c83f152cce85d0f973e",
+    "2d/white/top_view_1024.webp": "31b717da37cb240913f74f3f9742e6896854d1b8f1c0d12e489bfbed6e5a94d5",
+    "2d/oak/top_view_1024.webp": "c2115ee6baa27dbeb3d60e565a15d13a47afedabb883fb8b4a376f22ecde7e88",
+    "2d/walnut/top_view_1024.webp": "0ffe1c1e0f8f8d56e34bc2eb08dc7773459a1afb5027d42043890c6989678094",
+    "2d/graphite/top_view_1024.webp": "203e4c49d913174f419bafe9c14a3dfb2944c15c59bef1052e8cd976b444551e",
+    "2d/black/top_view_1024.webp": "1143f0185439e28e89fc5f45e70988bcfdc8c3f94a65b04f38e7a7505193088a"
+  }
+}

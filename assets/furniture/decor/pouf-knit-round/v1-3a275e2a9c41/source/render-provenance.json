@@ -1,0 +1,14 @@
+{
+  "asset_id": "pouf-knit-round",
+  "generation_version": "v1-3a275e2a9c41",
+  "files": {
+    "3d/model.glb": "80095b1b93dfb59a9d73e7fbbadd420ca7239f2ca7c20e28501920a32be8de4d",
+    "validation/coordinates.png": "1a2b892427c85981100bef0bb8b96525e19eb1ddcf34effb45b5dd7d9f18cb57",
+    "2d/original/top_view_1024.webp": "cec894099e037ce88841b78118a9b1e8145cd49bbe1310a80dba206bdaed73f6",
+    "2d/grey/top_view_1024.webp": "49ef0b691b2019ad7f189ee8e4b27edb24b873e5b66ed119ee772b702871dc7a",
+    "2d/mustard/top_view_1024.webp": "02b1b618e8cc76e72f964b0ff430d6c5f044b11a5b0a671093d330b57b86f1c3",
+    "2d/sage/top_view_1024.webp": "cb3f5c20af6a36f0193de3ce3ab3e564b8efe1037aa31b68911032bf754bba41",
+    "2d/blush/top_view_1024.webp": "037974cdff7e3a2dd42c359b85a97926b32c9893213790a46eb5d30196ace657",
+    "2d/graphite/top_view_1024.webp": "f006d27a44db9dced84142e4b965034382e03a6ca2a1b6440686e26869ca08c2"
+  }
+}

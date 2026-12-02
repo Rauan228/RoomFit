@@ -1,0 +1,14 @@
+{
+  "asset_id": "sofa-corner-left",
+  "generation_version": "v1-607f719f01d6",
+  "files": {
+    "3d/model.glb": "820aa17b7e800794e2806fa8d84ae5db35dade8e36f5a2a9dee611de1ddd9283",
+    "validation/coordinates.png": "7fde4af455638bf2e77d0f278a210f79ef8b55cbbaea84ec58ac948e42005fb2",
+    "2d/original/top_view_1024.webp": "875b58f7d1371240bf3f24abe84c8716b94323f7e3c92e63e5141d35b27eae96",
+    "2d/oat/top_view_1024.webp": "1dc1254da934ec617cc44c5ddca0c033facb160900ca70db928d7ae98948dde0",
+    "2d/graphite/top_view_1024.webp": "a405d3a1ee01ce8cf366ae57ba744e736122135a99300b91ef93e49af6bd0816",
+    "2d/forest/top_view_1024.webp": "2cb39e2825d3e37de2c488ec03ceb561bf3fe689b4fe4e10361f84305a13097a",
+    "2d/blue_grey/top_view_1024.webp": "9a7370b1249c4b786c970c911341c767f15ee7735ad27d2fd87c0495cabc122e",
+    "2d/walnut/top_view_1024.webp": "bbcceaff8bdd6ce53dbbce66875b69a82f89b97da9a504606e461f01d6c7c66b"
+  }
+}

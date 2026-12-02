@@ -1,0 +1,67 @@
+{
+  "asset_id": "cooker-electric-50",
+  "name": "Плита электрическая 50 см, стеклокерамика, белая",
+  "category": "appliances",
+  "catalog_category": "Техника",
+  "type": "stove",
+  "dimensions": {
+    "width_mm": 500.0,
+    "depth_mm": 641.5,
+    "height_mm": 850.4
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 900,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Белый",
+      "color": "#f2f1ee",
+      "roughness": 0.2
+    },
+    {
+      "id": "silver",
+      "name": "Серебристый",
+      "color": "#b9bbbd",
+      "roughness": 0.3
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-b22d5f0455fe",
+  "tags": [
+    "плита",
+    "электрическая",
+    "стеклокерамика",
+    "50 см",
+    "духовка",
+    "Gorenje"
+  ],
+  "style": "modern",
+  "description_ru": "Отдельностоящая электроплита 50×59,4×85 см: стеклокерамическая панель с 4 конфорками Hi-Light, ряд поворотных переключателей, духовка 71 л с двойным стеклом, ящик для посуды.",
+  "sources": [
+    "procedural"
+  ],
+  "nodes": [
+    "door",
+    "drawer"
+  ],
+  "reference": {
+    "brand": "Gorenje",
+    "model": "GEC5B41WG",
+    "url": "https://formulatv.ru/catalog/elektricheskie-pliti/gorenje-gec5b41wg.html"
+  },
+  "notes": "",
+  "mounting": "freestanding"
+}

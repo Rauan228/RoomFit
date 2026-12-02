@@ -1,0 +1,13 @@
+{
+  "asset_id": "towel-rail-ladder",
+  "generation_version": "v1-f204e502058e",
+  "files": {
+    "3d/model.glb": "d72281ad92280ad870554fd2a6601c41b44d750bc057d6571745ec040e2c4f17",
+    "validation/coordinates.png": "34d0ef67f4f0646db94d8d1d4eb27557935c7dd55e4ec8fb261464e37ac35998",
+    "2d/original/top_view_1024.webp": "072d143123141f91fc87e40e32a1eab82e6e6d4286287945e06032714d1da48b",
+    "2d/black-matte/top_view_1024.webp": "8dae985120157c97d446696dd273f158d23766c8035998b75fd4e41a72e8dd07",
+    "2d/brushed-gold/top_view_1024.webp": "b9d6d1214aba78192ad480e6f879871f6bc75b1b7c2dc598889a322bce819923",
+    "2d/brushed-steel/top_view_1024.webp": "aab90e1803d7239a0b239b75401d217dd1927bc19284ed280959519269cdcd30",
+    "2d/gunmetal/top_view_1024.webp": "8a182c0c4ca107ba01d347f0ea5aa35998c949c6e94f8e8843881d5c95a25a9e"
+  }
+}

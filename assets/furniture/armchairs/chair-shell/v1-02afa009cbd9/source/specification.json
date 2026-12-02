@@ -1,0 +1,83 @@
+{
+  "asset_id": "chair-shell",
+  "name": "Стул пластиковый на деревянных ножках",
+  "category": "armchairs",
+  "catalog_category": "Кресла",
+  "type": "chair",
+  "dimensions": {
+    "width_mm": 461.8,
+    "depth_mm": 525.7,
+    "height_mm": 808.8
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 600,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Белый",
+      "color": "#ecebe6",
+      "roughness": 0.35
+    },
+    {
+      "id": "black",
+      "name": "Чёрный",
+      "color": "#262626",
+      "roughness": 0.35
+    },
+    {
+      "id": "sage",
+      "name": "Шалфей",
+      "color": "#9daa94",
+      "roughness": 0.4
+    },
+    {
+      "id": "clay",
+      "name": "Глина",
+      "color": "#c98e6c",
+      "roughness": 0.4
+    },
+    {
+      "id": "sky",
+      "name": "Голубой",
+      "color": "#9fb6c8",
+      "roughness": 0.4
+    },
+    {
+      "id": "mustard",
+      "name": "Горчичный",
+      "color": "#d0a542",
+      "roughness": 0.4
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-02afa009cbd9",
+  "tags": [
+    "пластик",
+    "ракушка",
+    "обеденный",
+    "лёгкий"
+  ],
+  "style": "mid-century",
+  "description_ru": "Стул с цельной пластиковой чашей-сиденьем на конических ножках из бука — для кухни, кафе и рабочего места.",
+  "sources": [
+    "polyhaven:white_oak_veneer",
+    "procedural"
+  ],
+  "nodes": [
+    "legs",
+    "shell"
+  ]
+}

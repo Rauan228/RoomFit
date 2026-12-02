@@ -1,0 +1,13 @@
+{
+  "asset_id": "bath-builtin-170x75",
+  "generation_version": "v1-3aca79a73035",
+  "files": {
+    "3d/model.glb": "3671e1c77227bc40a929ac76580c49d5e66d42dfdea183a30eb5f100f5dab201",
+    "validation/coordinates.png": "85a55766d275d4e6df9e6ee2aa5aa8c324007d8331e7e79263fa5f93d392a76f",
+    "2d/original/top_view_1024.webp": "96b2b469e2ca088ab0acc1fd76a083d7353bed84f0eeddff6ce07cc0302223ab",
+    "2d/light-grey/top_view_1024.webp": "72201d3f5229ca0b2f19a6eb3a0bc09d4bc6052548a11b4c5bb1b44fa75b8da3",
+    "2d/graphite/top_view_1024.webp": "72201d3f5229ca0b2f19a6eb3a0bc09d4bc6052548a11b4c5bb1b44fa75b8da3",
+    "2d/sand/top_view_1024.webp": "96b2b469e2ca088ab0acc1fd76a083d7353bed84f0eeddff6ce07cc0302223ab",
+    "2d/oak/top_view_1024.webp": "febbe88759b78fc3b4d8837406cdc365ed3469157f7e29cf23bd24a6bbcc85b6"
+  }
+}

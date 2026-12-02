@@ -1,0 +1,10 @@
+{
+  "asset_id": "cooker-electric-50",
+  "generation_version": "v1-b22d5f0455fe",
+  "files": {
+    "3d/model.glb": "573862b38c83cd706359ea9ea3f99a0f19b8ef3a08fc6394b8b5d4a8e2e3ae9c",
+    "validation/coordinates.png": "9de96b66f7208e7da9215ee4372284f43d4c211d71edeb55be00d5d4c0e451bf",
+    "2d/original/top_view_1024.webp": "b7128ffd6ea6f93547fa773a7d8db8120418fd4046c01049eb17eed6fad292a6",
+    "2d/silver/top_view_1024.webp": "79d0681bb0e9b6e14f2fcf0190f5be355686e44fa5a0fbf4fa2652277f234331"
+  }
+}

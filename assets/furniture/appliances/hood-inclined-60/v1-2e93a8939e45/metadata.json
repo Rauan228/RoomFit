@@ -1,0 +1,436 @@
+{
+  "asset_id": "hood-inclined-60",
+  "name": "Вытяжка наклонная 60 см, чёрное стекло",
+  "category": "appliances",
+  "catalog_category": "Техника",
+  "type": "stove",
+  "dimensions": {
+    "width_mm": 596.0,
+    "depth_mm": 390.2,
+    "height_mm": 901.8
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "wall",
+  "elevation_mm": 1550,
+  "clearance_mm": 0,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Чёрное стекло",
+      "color": "#0b0b0c",
+      "roughness": 0.04,
+      "top_2d": "2d/original/top_view_512.webp",
+      "top_128": "2d/original/top_view_128.webp",
+      "top_256": "2d/original/top_view_256.webp",
+      "top_1024": "2d/original/top_view_1024.webp"
+    },
+    {
+      "id": "white-glass",
+      "name": "Белое стекло",
+      "color": "#efefed",
+      "roughness": 0.05,
+      "top_2d": "2d/white-glass/top_view_512.webp",
+      "top_128": "2d/white-glass/top_view_128.webp",
+      "top_256": "2d/white-glass/top_view_256.webp",
+      "top_1024": "2d/white-glass/top_view_1024.webp"
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-2e93a8939e45",
+  "tags": [
+    "вытяжка",
+    "наклонная",
+    "60 см",
+    "стекло",
+    "Bosch"
+  ],
+  "style": "modern",
+  "description_ru": "Наклонная настенная вытяжка 59,6×38,6 см с фронтальной панелью из чёрного стекла, сенсорным управлением на нижней кромке и стальным коробом (высота 75–108 см, в модели 90 см).",
+  "type_proposed": "hood",
+  "sources": [
+    "procedural"
+  ],
+  "nodes": [],
+  "reference": {
+    "brand": "Bosch",
+    "model": "DWK065G60R",
+    "url": "https://www.bosch-home.com/"
+  },
+  "notes": "",
+  "mounting": "freestanding",
+  "assets": {
+    "model_3d": "3d/model.glb",
+    "top_2d": "2d/original/top_view_512.webp",
+    "technical_2d": "2d/technical.svg",
+    "preview": "previews/isometric.webp",
+    "comparison": "comparison.jpg"
+  },
+  "top_frame_mm": {
+    "frame_width_mm": 600.7201075553894,
+    "frame_depth_mm": 393.04929971694946
+  },
+  "footprints": {
+    "visual": [
+      {
+        "outer": [
+          {
+            "x": 4e-05,
+            "y": 0.29024
+          },
+          {
+            "x": 0.0017,
+            "y": 0.99729
+          },
+          {
+            "x": 0.99664,
+            "y": 0.99898
+          },
+          {
+            "x": 0.99996,
+            "y": 0.99193
+          },
+          {
+            "x": 0.99996,
+            "y": 0.29024
+          },
+          {
+            "x": 0.99331,
+            "y": 0.28221
+          },
+          {
+            "x": 0.99183,
+            "y": 0.00229
+          },
+          {
+            "x": 0.01177,
+            "y": 3e-05
+          },
+          {
+            "x": 0.00669,
+            "y": 0.00765
+          },
+          {
+            "x": 0.00669,
+            "y": 0.28221
+          }
+        ],
+        "holes": []
+      }
+    ],
+    "collision": [
+      {
+        "outer": [
+          {
+            "x": 4e-05,
+            "y": 0.29024
+          },
+          {
+            "x": 0.0017,
+            "y": 0.99729
+          },
+          {
+            "x": 0.99664,
+            "y": 0.99898
+          },
+          {
+            "x": 0.99996,
+            "y": 0.99193
+          },
+          {
+            "x": 0.99996,
+            "y": 0.29024
+          },
+          {
+            "x": 0.99331,
+            "y": 0.28221
+          },
+          {
+            "x": 0.99183,
+            "y": 0.00229
+          },
+          {
+            "x": 0.01177,
+            "y": 3e-05
+          },
+          {
+            "x": 0.00669,
+            "y": 0.00765
+          },
+          {
+            "x": 0.00669,
+            "y": 0.28221
+          }
+        ],
+        "holes": []
+      }
+    ],
+    "volumes": [
+      {
+        "min_height_mm": 1.816,
+        "max_height_mm": 355.785,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.00669,
+                "y": 0.97683
+              },
+              {
+                "x": 0.01177,
+                "y": 0.98925
+              },
+              {
+                "x": 0.99183,
+                "y": 0.98699
+              },
+              {
+                "x": 0.99183,
+                "y": 0.00229
+              },
+              {
+                "x": 0.00817,
+                "y": 0.00229
+              }
+            ],
+            "holes": []
+          }
+        ]
+      },
+      {
+        "min_height_mm": 1.816,
+        "max_height_mm": 362.886,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 4e-05,
+                "y": 0.98614
+              },
+              {
+                "x": 0.00678,
+                "y": 0.99997
+              },
+              {
+                "x": 0.99664,
+                "y": 0.99898
+              },
+              {
+                "x": 0.9995,
+                "y": 0.2877
+              },
+              {
+                "x": 0.99322,
+                "y": 0.2822
+              },
+              {
+                "x": 0.00336,
+                "y": 0.28318
+              }
+            ],
+            "holes": []
+          }
+        ]
+      },
+      {
+        "min_height_mm": 20.806,
+        "max_height_mm": 32.806,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.40608,
+                "y": 0.99687
+              },
+              {
+                "x": 0.64758,
+                "y": 0.99431
+              },
+              {
+                "x": 0.40524,
+                "y": 0.99559
+              }
+            ],
+            "holes": []
+          }
+        ]
+      },
+      {
+        "min_height_mm": 0.275,
+        "max_height_mm": 3.798,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.54996,
+                "y": 0.90799
+              },
+              {
+                "x": 0.95,
+                "y": 0.90799
+              },
+              {
+                "x": 0.94713,
+                "y": 0.10259
+              },
+              {
+                "x": 0.54996,
+                "y": 0.10682
+              }
+            ],
+            "holes": []
+          },
+          {
+            "outer": [
+              {
+                "x": 0.05,
+                "y": 0.90799
+              },
+              {
+                "x": 0.45004,
+                "y": 0.90799
+              },
+              {
+                "x": 0.44717,
+                "y": 0.10259
+              },
+              {
+                "x": 0.05,
+                "y": 0.10682
+              }
+            ],
+            "holes": []
+          }
+        ]
+      },
+      {
+        "min_height_mm": 0.0,
+        "max_height_mm": 0.0,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.1337,
+                "y": 0.8431
+              },
+              {
+                "x": 0.13084,
+                "y": 0.87061
+              },
+              {
+                "x": 0.13813,
+                "y": 0.88599
+              },
+              {
+                "x": 0.15005,
+                "y": 0.89191
+              },
+              {
+                "x": 0.1663,
+                "y": 0.87922
+              },
+              {
+                "x": 0.17018,
+                "y": 0.86116
+              },
+              {
+                "x": 0.16187,
+                "y": 0.83619
+              },
+              {
+                "x": 0.14377,
+                "y": 0.83182
+              }
+            ],
+            "holes": []
+          }
+        ]
+      },
+      {
+        "min_height_mm": 0.0,
+        "max_height_mm": 0.0,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.8337,
+                "y": 0.8431
+              },
+              {
+                "x": 0.82982,
+                "y": 0.86116
+              },
+              {
+                "x": 0.83813,
+                "y": 0.88599
+              },
+              {
+                "x": 0.84995,
+                "y": 0.89191
+              },
+              {
+                "x": 0.8663,
+                "y": 0.87922
+              },
+              {
+                "x": 0.86916,
+                "y": 0.85157
+              },
+              {
+                "x": 0.86187,
+                "y": 0.83619
+              },
+              {
+                "x": 0.84377,
+                "y": 0.83182
+              }
+            ],
+            "holes": []
+          }
+        ]
+      },
+      {
+        "min_height_mm": 345.823,
+        "max_height_mm": 901.8,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.30197,
+                "y": 0.48688
+              },
+              {
+                "x": 0.70034,
+                "y": 0.48547
+              },
+              {
+                "x": 0.70034,
+                "y": 0.00159
+              },
+              {
+                "x": 0.29966,
+                "y": 0.00159
+              }
+            ],
+            "holes": []
+          }
+        ]
+      }
+    ],
+    "technical_features": [],
+    "clearance_zones": []
+  },
+  "validation_status": "approved",
+  "triangles": 1214,
+  "glb_bytes": 249100
+}

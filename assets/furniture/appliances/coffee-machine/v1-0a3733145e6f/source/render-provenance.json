@@ -1,0 +1,10 @@
+{
+  "asset_id": "coffee-machine",
+  "generation_version": "v1-0a3733145e6f",
+  "files": {
+    "3d/model.glb": "5c36d167246e26e8ea590357fc67259f928d784cbc619ad85c50c88be9e339de",
+    "validation/coordinates.png": "fa7dbf78a7f24e0d58929f672ebd85a3edaaf2515c1b658508062c68c1c71d52",
+    "2d/original/top_view_1024.webp": "e4be13cf472701cb279f7b64c9305d7198beac3cf99d2201dae34e3170ead724",
+    "2d/silver-black/top_view_1024.webp": "0fc362aea76181594d85c7f7cf4f3f1b05f07a73766dbc3a292299822d4f6d53"
+  }
+}

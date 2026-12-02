@@ -1,0 +1,87 @@
+{
+  "asset_id": "bed-120-arched-boucle",
+  "name": "Кровать полутороспальная 120×200, мягкая",
+  "category": "beds",
+  "catalog_category": "Кровати",
+  "type": "bed",
+  "dimensions": {
+    "width_mm": 1404.9,
+    "depth_mm": 2150.2,
+    "height_mm": 979.9
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 600,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Оригинальный",
+      "color": "#e2dacb",
+      "roughness": 0.95
+    },
+    {
+      "id": "sand",
+      "name": "Песочный",
+      "color": "#c9b696",
+      "roughness": 0.95
+    },
+    {
+      "id": "graphite",
+      "name": "Графит",
+      "color": "#55585c",
+      "roughness": 0.92
+    },
+    {
+      "id": "sage",
+      "name": "Шалфей",
+      "color": "#8d9a80",
+      "roughness": 0.93
+    },
+    {
+      "id": "terracotta",
+      "name": "Терракота",
+      "color": "#a2593a",
+      "roughness": 0.92
+    },
+    {
+      "id": "navy",
+      "name": "Тёмно-синий",
+      "color": "#2f3a4f",
+      "roughness": 0.9
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-74bf7b86b3f3",
+  "tags": [
+    "полутороспальная",
+    "120×200",
+    "мягкая",
+    "букле",
+    "арочное изголовье"
+  ],
+  "style": "modern",
+  "description_ru": "Полутороспальная мягкая кровать в ткани букле с арочным изголовьем и кантом, на деревянных ножках.",
+  "sources": [
+    "polyhaven:cotton_jersey",
+    "polyhaven:curly_teddy_natural",
+    "polyhaven:knitted_fleece",
+    "polyhaven:rough_linen",
+    "polyhaven:walnut_veneer",
+    "procedural"
+  ],
+  "nodes": [
+    "bed"
+  ]
+}

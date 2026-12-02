@@ -1,0 +1,101 @@
+{
+  "asset_id": "sofa-modular-chaise-r",
+  "name": "Диван модульный с углом и оттоманкой, зеркальный",
+  "category": "sofas",
+  "catalog_category": "Диваны",
+  "type": "sofa",
+  "dimensions": {
+    "width_mm": 3403.1,
+    "depth_mm": 1913.7,
+    "height_mm": 865.7
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 650,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Серо-голубой лён",
+      "color": "#7f8b93",
+      "roughness": 0.92
+    },
+    {
+      "id": "natural",
+      "name": "Натуральный лён",
+      "color": "#c4b59c",
+      "roughness": 0.92
+    },
+    {
+      "id": "anthracite",
+      "name": "Антрацит",
+      "color": "#3d3f43",
+      "roughness": 0.9
+    },
+    {
+      "id": "terracotta",
+      "name": "Терракота",
+      "color": "#a5654a",
+      "roughness": 0.92
+    },
+    {
+      "id": "white",
+      "name": "Белый",
+      "color": "#e5e1d8",
+      "roughness": 0.92
+    },
+    {
+      "id": "olive",
+      "name": "Олива",
+      "color": "#6e7050",
+      "roughness": 0.9
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-425b03fdd027",
+  "tags": [
+    "модульный",
+    "угловой",
+    "оттоманка",
+    "лён",
+    "без подлокотников"
+  ],
+  "style": "minimal",
+  "description_ru": "Модульный набор: угловой модуль, два прямых модуля без подлокотников, оттоманка и боковая секция. Модули с видимыми стыками на тонких металлических ножках.",
+  "sources": [
+    "polyhaven:knitted_fleece",
+    "polyhaven:rough_linen",
+    "polyhaven:velour_velvet",
+    "procedural"
+  ],
+  "nodes": [
+    "cushion_back_1",
+    "cushion_back_2",
+    "cushion_back_3",
+    "cushion_back_4",
+    "cushion_back_5",
+    "cushion_back_6",
+    "cushion_seat_1",
+    "cushion_seat_2",
+    "cushion_seat_3",
+    "cushion_seat_4",
+    "cushion_seat_5",
+    "frame",
+    "legs",
+    "pillow_1",
+    "pillow_2",
+    "pillow_3"
+  ],
+  "mirror_of": "sofa-modular-chaise"
+}

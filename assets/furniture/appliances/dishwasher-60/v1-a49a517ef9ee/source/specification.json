@@ -1,0 +1,67 @@
+{
+  "asset_id": "dishwasher-60",
+  "name": "Посудомоечная машина отдельностоящая 60 см, нерж.",
+  "category": "appliances",
+  "catalog_category": "Техника",
+  "type": "washer",
+  "dimensions": {
+    "width_mm": 600.0,
+    "depth_mm": 602.9,
+    "height_mm": 845.0
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 700,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Нержавеющая сталь",
+      "color": "#c6c8ca",
+      "roughness": 0.32
+    },
+    {
+      "id": "white",
+      "name": "Белый",
+      "color": "#f3f3f1",
+      "roughness": 0.25
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-a49a517ef9ee",
+  "tags": [
+    "посудомоечная машина",
+    "полноразмерная",
+    "60 см",
+    "отдельностоящая",
+    "нержавеющая сталь",
+    "Bosch"
+  ],
+  "style": "modern",
+  "description_ru": "Полноразмерная посудомоечная машина 60×60×84,5 см на 13 комплектов: дверца из матовой нержавеющей стали с защитой от отпечатков, панель управления с дисплеем, ручка-выемка.",
+  "type_proposed": "dishwasher",
+  "sources": [
+    "procedural"
+  ],
+  "nodes": [
+    "door"
+  ],
+  "reference": {
+    "brand": "Bosch",
+    "model": "SMS2HVI66 (G/E)",
+    "url": "https://www.bosch-home.co.uk/"
+  },
+  "notes": "",
+  "mounting": "freestanding"
+}

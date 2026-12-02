@@ -1,0 +1,71 @@
+{
+ "asset_id": "bath-freestanding-oval",
+ "name": "Ванна отдельностоящая овальная 170×80",
+ "catalog_category": "Ванная",
+ "type": "bath",
+ "type_proposed": null,
+ "dimensions": {
+  "width_mm": 1700,
+  "depth_mm": 800,
+  "height_mm": 600
+ },
+ "installation": "floor",
+ "elevation_mm": 0,
+ "clearance_mm": 700,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Белый глянец",
+   "color": "#f4f3ef",
+   "roughness": 0.07
+  },
+  {
+   "id": "matte-white",
+   "name": "Белый матовый",
+   "color": "#eceae5",
+   "roughness": 0.45
+  },
+  {
+   "id": "black-matte",
+   "name": "Чёрный матовый",
+   "color": "#2a2a2c",
+   "roughness": 0.5
+  },
+  {
+   "id": "grey-stone",
+   "name": "Серый камень",
+   "color": "#9c9a95",
+   "roughness": 0.55
+  },
+  {
+   "id": "beige",
+   "name": "Бежевый",
+   "color": "#d8ccb8",
+   "roughness": 0.3
+  }
+ ],
+ "tags": [
+  "отдельностоящая",
+  "овальная",
+  "двусторонняя",
+  "170×80"
+ ],
+ "style": "contemporary",
+ "description_ru": "Отдельностоящая овальная ванна из литьевого мрамора 170×80 см с симметричной чашей, тонким бортом и хромированным сливом. Внешняя поверхность перекрашивается.",
+ "license": "CC0-1.0",
+ "sources": [
+  "procedural"
+ ],
+ "inspiration": "Generic double-ended oval freestanding cast-stone bathtub.",
+ "tris": 24060,
+ "bytes": 82348,
+ "nodes": [],
+ "materials": [
+  "primary",
+  "ceramic",
+  "chrome",
+  "drain_slot"
+ ],
+ "notes": "Double-ended oval freestanding bath, thin rolled rim; outer skin = `primary` (recolourable, e.g. black-matte outside), inside always glossy white `ceramic`; central chrome drain.",
+ "generator": "asset_factory/catalog_v2/bathroom/build.py"
+}

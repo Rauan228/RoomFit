@@ -1,0 +1,24 @@
+{
+  "files": {
+    "2d/technical.svg": "4f10507556d57991e9fd2328fad2eb08051219f3842b1c1783910552f6cb61c1",
+    "2d/original/top_view_512.webp": "6bb13cf704d6673770f82af7814a39921e29f54ba2ae00c859217ad3bc7395ef",
+    "2d/original/top_view_256.webp": "451c32bcacf687b9e555608ccefc73e8f570f8887fed75892ec7d2fabcefa2b4",
+    "2d/original/top_view_128.webp": "313510d1950bee3db954d482169b6ac68d307e706ab13deec6de5123e5ee5471",
+    "2d/original/top_view_1024.webp": "9b8b7b92f01e56e285514616707bb7be64046a9e1a8dfc63f6c251c0de446990",
+    "2d/black/top_view_512.webp": "868ecbe140961cfbca921c04f8a00b1da245c7bf262765307a79abd3f14685fe",
+    "2d/black/top_view_256.webp": "55140ba53a603e9924fda238c076fef5b4c20b0d5920068f015fe50372f16098",
+    "2d/black/top_view_128.webp": "b9ee7f8e7db0627c3c8b1c2af59f2eaea14616180601493efafca54e8a093a45",
+    "2d/black/top_view_1024.webp": "538ddf721f38e52c299283184094bdbab5bc09cf1d7ca2949df9b3e814a620d6",
+    "2d/chrome/top_view_512.webp": "c3fd744b1dd7f3d081907132a89da7d3889ab338ae71fdf59497e32a304dffce",
+    "2d/chrome/top_view_256.webp": "deab4393ebfce0cd77746b98b274f9979bba1cee9ed227a582a9ac902cd152cc",
+    "2d/chrome/top_view_128.webp": "ddb28a51c16e7229471e13d6d36a31dc3a7e35c2d7115e323438066c62463d64",
+    "2d/chrome/top_view_1024.webp": "7a353b4728d53a12e337961a67f4a31634390e56e28bcd52f874c3b021cf74e2",
+    "2d/white/top_view_512.webp": "e25ed96ddea3305f79a0fc061f9bb84d2ff7676894271c7a88f0a7a648649d99",
+    "2d/white/top_view_256.webp": "cc40b5d60cd5b93bc9550b77bfc175b4070f4a552cd506857f2e42a1473b0424",
+    "2d/white/top_view_128.webp": "86fba5cdaad7aebbb07f637dcdefa91b531ab663758974672994b43389b5a530",
+    "2d/white/top_view_1024.webp": "a89a39a818ce5e320008b3be4ddea8d31a271a04a56ad65efa800bd608d774fe",
+    "3d/model.glb": "1393303ca8a23f3de050a8e2df9b0cc3e3d83a1fd0f6c806be0d95f5ee21da3e",
+    "previews/isometric.webp": "a3a0f5c682b359704fe536904cfd71f732198ecaf46bf211071b42a9e7102b1b",
+    "comparison.jpg": "d4cb010956495b605a649af706e3a4d74cb2e22a03aaa142174998d8de5e5b48"
+  }
+}

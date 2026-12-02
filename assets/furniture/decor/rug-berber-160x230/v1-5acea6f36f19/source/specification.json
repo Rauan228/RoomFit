@@ -1,0 +1,70 @@
+{
+  "asset_id": "rug-berber-160x230",
+  "name": "Ковёр берберский 160×230",
+  "category": "decor",
+  "catalog_category": "Декор",
+  "type": "rug",
+  "dimensions": {
+    "width_mm": 2448.7,
+    "depth_mm": 1600.0,
+    "height_mm": 21.5
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 0,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Кремовый",
+      "color": "#dcd3c4",
+      "roughness": 0.95
+    },
+    {
+      "id": "oat",
+      "name": "Овсяный",
+      "color": "#cbbca4",
+      "roughness": 0.95
+    },
+    {
+      "id": "grey",
+      "name": "Светло-серый",
+      "color": "#bdbbb6",
+      "roughness": 0.95
+    },
+    {
+      "id": "blush",
+      "name": "Пудровый",
+      "color": "#d8bcae",
+      "roughness": 0.95
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-5acea6f36f19",
+  "tags": [
+    "ковёр",
+    "бербер",
+    "ромбы",
+    "бахрома",
+    "160x230"
+  ],
+  "style": "boho",
+  "description_ru": "Ковёр 160×230 в берберском стиле: кремовый ворс 20 мм с неровной ромбической сеткой и бахромой.",
+  "sources": [
+    "procedural"
+  ],
+  "nodes": [
+    "rug"
+  ]
+}

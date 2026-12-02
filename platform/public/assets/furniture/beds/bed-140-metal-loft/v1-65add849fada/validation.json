@@ -1,0 +1,87 @@
+{
+  "asset_id": "bed-140-metal-loft",
+  "generation_version": "v1-65add849fada",
+  "status": "approved",
+  "checks": {
+    "renderer_provenance": true,
+    "dimensions": true,
+    "pivot": true,
+    "silhouettes": true,
+    "variant_geometry": true,
+    "orientation_not_mirrored": true,
+    "material": true,
+    "rotation": true,
+    "geometry_budget": true,
+    "valid_footprints": true,
+    "structural_parts_connected": true
+  },
+  "dimension_error_mm": 0.033724,
+  "pivot_error_mm": 9e-06,
+  "material_error": 0.0,
+  "coordinate_pass_max_error": 0.004373,
+  "triangles": 57994,
+  "glb_bytes": 473728,
+  "model_sha256": "aadbcf5b41bbd09536da773c7770fe216ecc772fc870973231250db242f09e8d",
+  "variants": [
+    {
+      "id": "original",
+      "silhouette_iou": 0.99691,
+      "transparent_background": true,
+      "geometry_mask_sha256": "b35bc3aef3e05ea9b2f18ec9d1123c08d541b83a1dbf35fdc19c8d756d11fae1"
+    },
+    {
+      "id": "white",
+      "silhouette_iou": 0.99691,
+      "transparent_background": true,
+      "geometry_mask_sha256": "b35bc3aef3e05ea9b2f18ec9d1123c08d541b83a1dbf35fdc19c8d756d11fae1"
+    },
+    {
+      "id": "bronze",
+      "silhouette_iou": 0.99691,
+      "transparent_background": true,
+      "geometry_mask_sha256": "b35bc3aef3e05ea9b2f18ec9d1123c08d541b83a1dbf35fdc19c8d756d11fae1"
+    },
+    {
+      "id": "gold",
+      "silhouette_iou": 0.99691,
+      "transparent_background": true,
+      "geometry_mask_sha256": "b35bc3aef3e05ea9b2f18ec9d1123c08d541b83a1dbf35fdc19c8d756d11fae1"
+    },
+    {
+      "id": "graphite",
+      "silhouette_iou": 0.99691,
+      "transparent_background": true,
+      "geometry_mask_sha256": "b35bc3aef3e05ea9b2f18ec9d1123c08d541b83a1dbf35fdc19c8d756d11fae1"
+    },
+    {
+      "id": "sage",
+      "silhouette_iou": 0.99691,
+      "transparent_background": true,
+      "geometry_mask_sha256": "b35bc3aef3e05ea9b2f18ec9d1123c08d541b83a1dbf35fdc19c8d756d11fae1"
+    }
+  ],
+  "rotations": [
+    {
+      "angle": 0,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 45,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 90,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 180,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 270,
+      "max_error_mm": 0.0
+    }
+  ],
+  "renderer": "Blender orthographic / transparent / no ground shadow",
+  "blender_version": "4.5.14 LTS"
+}

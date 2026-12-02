@@ -1,0 +1,70 @@
+{
+  "asset_id": "fridge-cross-door-91",
+  "name": "Холодильник четырёхдверный Cross Door 91 см, нерж.",
+  "category": "appliances",
+  "catalog_category": "Техника",
+  "type": "fridge",
+  "dimensions": {
+    "width_mm": 908.0,
+    "depth_mm": 738.0,
+    "height_mm": 1900.0
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 1000,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Нержавеющая сталь",
+      "color": "#bfc1c3",
+      "roughness": 0.34
+    },
+    {
+      "id": "black",
+      "name": "Чёрный",
+      "color": "#232426",
+      "roughness": 0.4
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-9bd3a3137f0c",
+  "tags": [
+    "холодильник",
+    "cross door",
+    "четырёхдверный",
+    "French Door",
+    "No Frost",
+    "91 см",
+    "Haier"
+  ],
+  "style": "modern",
+  "description_ru": "Четырёхдверный холодильник Cross Door 90,8×73,8×190 см: две распашные двери холодильной камеры сверху, две двери морозилки снизу, тонкие вертикальные ручки и сенсорный дисплей.",
+  "sources": [
+    "procedural"
+  ],
+  "nodes": [
+    "door_bottom_left",
+    "door_bottom_right",
+    "door_top_left",
+    "door_top_right"
+  ],
+  "reference": {
+    "brand": "Haier",
+    "model": "HTF-610DM7RU",
+    "url": "https://www.haier-europe.com/"
+  },
+  "notes": "",
+  "mounting": "freestanding"
+}

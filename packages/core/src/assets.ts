@@ -22,7 +22,7 @@ export interface AssetMetadata {
     pivot: "bottom_center";
     units: "meters";
   };
-  installation: "floor" | "wall";
+  installation: "floor" | "wall" | "ceiling";
   elevation_mm: number;
   clearance_mm: number;
   base_url: string;
@@ -54,6 +54,8 @@ export interface AssetMetadata {
     top_2d: string;
     top_128: string;
     top_256: string;
+    /** catalog v2: WebP high-resolution top view (stock models ship a PNG) */
+    top_1024?: string;
   }[];
   triangles: number;
   glb_bytes: number;

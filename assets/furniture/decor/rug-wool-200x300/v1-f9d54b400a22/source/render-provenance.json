@@ -1,0 +1,14 @@
+{
+  "asset_id": "rug-wool-200x300",
+  "generation_version": "v1-f9d54b400a22",
+  "files": {
+    "3d/model.glb": "fcf390eabd3aec82755e0b5eaa6b4b5c8f4b5085eead3b4dc564167905cc5411",
+    "validation/coordinates.png": "d131453f881706ddd0be060875ae30c46b920b71016074145db4994480c04cb1",
+    "2d/original/top_view_1024.webp": "d803519c0db3c6e68221bd3fd93e84e8d54646e092ce8a62aa414a8eacfa4419",
+    "2d/grey/top_view_1024.webp": "ed69a6e00833d7f1255c0bc34bae3a8371a4c4b3f33e11b8b8c27b5c9c887f0c",
+    "2d/sand/top_view_1024.webp": "5a6566880c19ce98bdd612b2153085f6b4742362e8bd587c253f199946ebba14",
+    "2d/charcoal/top_view_1024.webp": "3b61b3a385712c0bf425ba6564ac365ea03d24b1ae8556a9bfe6de8879a13276",
+    "2d/terracotta/top_view_1024.webp": "aa30f02238c3df67fffea7a2bb4111cf89c51df6c51509b65deaa6cac8a5cccd",
+    "2d/sage/top_view_1024.webp": "959a401e5547e28e8ee62b0d54f45b62c285051c8489ea270f38b07236c1120f"
+  }
+}

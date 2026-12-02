@@ -1,0 +1,76 @@
+{
+ "asset_id": "mirror-cabinet-60",
+ "name": "Зеркальный шкаф 60 с подсветкой",
+ "catalog_category": "Ванная",
+ "type": "wall-shelf",
+ "type_proposed": "mirror-cabinet",
+ "dimensions": {
+  "width_mm": 600,
+  "depth_mm": 171,
+  "height_mm": 700
+ },
+ "installation": "wall",
+ "elevation_mm": 1100,
+ "clearance_mm": 400,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Белый глянец",
+   "color": "#f2f1ed",
+   "roughness": 0.15
+  },
+  {
+   "id": "light-grey",
+   "name": "Светло-серый",
+   "color": "#c9c8c4",
+   "roughness": 0.4
+  },
+  {
+   "id": "graphite",
+   "name": "Графит",
+   "color": "#4a4c50",
+   "roughness": 0.45
+  },
+  {
+   "id": "sand",
+   "name": "Песочный",
+   "color": "#d3c3a7",
+   "roughness": 0.45
+  },
+  {
+   "id": "oak",
+   "name": "Под дуб",
+   "color": "#b48a5e",
+   "roughness": 0.6
+  }
+ ],
+ "tags": [
+  "зеркальный шкаф",
+  "навесной",
+  "подсветка",
+  "две дверцы",
+  "60 см"
+ ],
+ "style": "modern",
+ "description_ru": "Навесной зеркальный шкаф 60×70×15 см с двумя зеркальными дверцами, открытой нишей снизу и LED-подсветкой.",
+ "license": "CC0-1.0",
+ "sources": [
+  "procedural"
+ ],
+ "inspiration": "Generic 60 cm two-door mirror cabinet with open bottom niche and LED strip.",
+ "tris": 2388,
+ "bytes": 33072,
+ "nodes": [
+  "door_left",
+  "door_right"
+ ],
+ "materials": [
+  "primary",
+  "led",
+  "cup",
+  "bottle",
+  "mirror"
+ ],
+ "notes": "Mirror cabinet 60x70x15: carcass `primary` (white by default), two mirror doors `door_left` / `door_right` (origins on the hinges), open niche with warm LED strip (`led`, emissive), cup and bottle props. Pivot = bottom centre of the back face; recommended bottom at 1100 mm.",
+ "generator": "asset_factory/catalog_v2/bathroom/build.py"
+}

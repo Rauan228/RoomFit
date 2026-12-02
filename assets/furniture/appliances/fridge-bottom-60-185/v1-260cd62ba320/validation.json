@@ -1,0 +1,69 @@
+{
+  "asset_id": "fridge-bottom-60-185",
+  "generation_version": "v1-260cd62ba320",
+  "status": "approved",
+  "checks": {
+    "renderer_provenance": true,
+    "dimensions": true,
+    "pivot": true,
+    "silhouettes": true,
+    "variant_geometry": true,
+    "orientation_not_mirrored": true,
+    "material": true,
+    "rotation": true,
+    "geometry_budget": true,
+    "valid_footprints": true,
+    "structural_parts_connected": true
+  },
+  "dimension_error_mm": 9.5e-05,
+  "pivot_error_mm": 1.3e-05,
+  "material_error": 0.0,
+  "coordinate_pass_max_error": 0.004368,
+  "triangles": 2448,
+  "glb_bytes": 65840,
+  "model_sha256": "54d86309744514a064b92c9a533c4269a15830742e69e4918e79a47445c7e794",
+  "variants": [
+    {
+      "id": "original",
+      "silhouette_iou": 0.99789,
+      "transparent_background": true,
+      "geometry_mask_sha256": "0cc9d8f196d69d576981c9817a00826ada6d3eeeaa647c80076d8852377e956d"
+    },
+    {
+      "id": "white",
+      "silhouette_iou": 0.99789,
+      "transparent_background": true,
+      "geometry_mask_sha256": "0cc9d8f196d69d576981c9817a00826ada6d3eeeaa647c80076d8852377e956d"
+    },
+    {
+      "id": "beige",
+      "silhouette_iou": 0.99789,
+      "transparent_background": true,
+      "geometry_mask_sha256": "0cc9d8f196d69d576981c9817a00826ada6d3eeeaa647c80076d8852377e956d"
+    }
+  ],
+  "rotations": [
+    {
+      "angle": 0,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 45,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 90,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 180,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 270,
+      "max_error_mm": 0.0
+    }
+  ],
+  "renderer": "Blender orthographic / transparent / no ground shadow",
+  "blender_version": "4.5.14 LTS"
+}

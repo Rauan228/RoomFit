@@ -135,14 +135,17 @@ describe("Synchronized asset instances", () => {
         .freeArea,
     ).toBe(analyzeFloor(floor, [sofa]).freeArea);
   });
-  it("only exposes approved assets with real geometry and all four texture variants", () => {
-    expect(Object.keys(ASSET_MANIFEST)).toHaveLength(26);
+  it("only exposes approved assets with real geometry and texture variants", () => {
+    expect(Object.keys(ASSET_MANIFEST).length).toBeGreaterThanOrEqual(26);
     for (const asset of Object.values(ASSET_MANIFEST)) {
       expect(asset.validation_status).toBe("approved");
       expect(asset.footprints.visual.length).toBeGreaterThan(0);
       expect(asset.footprints.collision.length).toBeGreaterThan(0);
       expect(asset.footprints.volumes.length).toBeGreaterThan(0);
-      expect(asset.material_variants).toHaveLength(4);
+      // stock models have four finishes; catalog v2 lists the real finishes of each product
+      expect(asset.material_variants.length).toBeGreaterThanOrEqual(1);
+      for (const variant of asset.material_variants)
+        expect(variant.top_2d).toMatch(/top_view_512\.webp$/);
       expect(asset.orientation).toMatchObject({
         front: "+Z",
         up: "+Y",

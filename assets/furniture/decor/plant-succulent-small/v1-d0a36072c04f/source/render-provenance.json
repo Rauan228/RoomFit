@@ -1,0 +1,13 @@
+{
+  "asset_id": "plant-succulent-small",
+  "generation_version": "v1-d0a36072c04f",
+  "files": {
+    "3d/model.glb": "1a659eada514e4048efb53a2023da7cafc16e6427f8c8c2eba537cfa8c0807e2",
+    "validation/coordinates.png": "7d532c1197659b39709c5898bb9e7176c63e137cbd90755f20760b9d088d10f9",
+    "2d/original/top_view_1024.webp": "23d5fd9cadc54657ec15a70e27b679bbeaca9dfa6d712ac91f4a567dbe466df3",
+    "2d/pink/top_view_1024.webp": "7f6972fce90679da846699795e7402ffe4ea3d8b610fd5c3304dfcd2f5761236",
+    "2d/black/top_view_1024.webp": "fe01c3596c7436a5fb0ffe8f2f9d8522d46accac31fbbafea75e69c68362165a",
+    "2d/speckle/top_view_1024.webp": "be5f3fbb9badb63726558fe30eaca0b760a50a00409a5bc198477ced30252f21",
+    "2d/green/top_view_1024.webp": "1c31f4a747a36142de7fb71d03f826bfcd41c847f96fa991c94549eb3312048e"
+  }
+}

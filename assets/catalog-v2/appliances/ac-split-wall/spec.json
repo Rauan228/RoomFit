@@ -1,0 +1,56 @@
+{
+ "asset_id": "ac-split-wall",
+ "name": "Кондиционер настенный, внутренний блок 9000 BTU",
+ "catalog_category": "Техника",
+ "type": "wall-shelf",
+ "type_proposed": "air-conditioner",
+ "dimensions": {
+  "width_mm": 805,
+  "depth_mm": 198,
+  "height_mm": 285
+ },
+ "installation": "wall",
+ "elevation_mm": 2150,
+ "clearance_mm": 300,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Белый",
+   "color": "#f4f4f1",
+   "roughness": 0.32
+  }
+ ],
+ "tags": [
+  "кондиционер",
+  "сплит-система",
+  "внутренний блок",
+  "9000 BTU",
+  "настенный",
+  "Samsung"
+ ],
+ "style": "modern",
+ "description_ru": "Внутренний блок настенной сплит-системы 80,5×19,4×28,5 см (9000 BTU, до 25 м²): глянцевая белая лицевая панель, широкие жалюзи снизу, LED-индикатор температуры справа. Высота монтажа ~2,15 м до низа блока, 15 см до потолка.",
+ "license": "CC0-1.0",
+ "sources": [
+  "procedural"
+ ],
+ "inspiration": "Samsung AR35 (AR09TXHQASINUA) wall indoor unit: soft rounded white body, flat front panel, full-width bottom louvre, small temperature display front-right.",
+ "tris": 3466,
+ "bytes": 25544,
+ "nodes": [],
+ "reference": {
+  "brand": "Samsung",
+  "model": "AR09TXHQASINUA (AR35)",
+  "url": "https://www.samsung-climatesolutions.com/"
+ },
+ "mounting": "freestanding",
+ "materials": [
+  "primary",
+  "front_panel",
+  "outlet_dark",
+  "louver",
+  "display"
+ ],
+ "notes": "",
+ "generator": "asset_factory/catalog_v2/appliances/build.py"
+}

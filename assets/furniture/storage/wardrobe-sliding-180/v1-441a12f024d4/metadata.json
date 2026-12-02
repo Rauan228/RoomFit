@@ -1,0 +1,574 @@
+{
+  "asset_id": "wardrobe-sliding-180",
+  "name": "Шкаф-купе двухдверный, 180 см",
+  "category": "storage",
+  "catalog_category": "Шкафы",
+  "type": "wardrobe",
+  "dimensions": {
+    "width_mm": 1800.0,
+    "depth_mm": 600.0,
+    "height_mm": 2400.0
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 300,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Оригинальный",
+      "color": "#c9a57c",
+      "roughness": 0.55,
+      "top_2d": "2d/original/top_view_512.webp",
+      "top_128": "2d/original/top_view_128.webp",
+      "top_256": "2d/original/top_view_256.webp",
+      "top_1024": "2d/original/top_view_1024.webp"
+    },
+    {
+      "id": "white",
+      "name": "Белый матовый",
+      "color": "#ebe8e1",
+      "roughness": 0.6,
+      "top_2d": "2d/white/top_view_512.webp",
+      "top_128": "2d/white/top_view_128.webp",
+      "top_256": "2d/white/top_view_256.webp",
+      "top_1024": "2d/white/top_view_1024.webp"
+    },
+    {
+      "id": "sonoma",
+      "name": "Дуб сонома",
+      "color": "#c7a073",
+      "roughness": 0.55,
+      "top_2d": "2d/sonoma/top_view_512.webp",
+      "top_128": "2d/sonoma/top_view_128.webp",
+      "top_256": "2d/sonoma/top_view_256.webp",
+      "top_1024": "2d/sonoma/top_view_1024.webp"
+    },
+    {
+      "id": "walnut",
+      "name": "Тёплый орех",
+      "color": "#7b5639",
+      "roughness": 0.5,
+      "top_2d": "2d/walnut/top_view_512.webp",
+      "top_128": "2d/walnut/top_view_128.webp",
+      "top_256": "2d/walnut/top_view_256.webp",
+      "top_1024": "2d/walnut/top_view_1024.webp"
+    },
+    {
+      "id": "graphite",
+      "name": "Графит",
+      "color": "#4b4d50",
+      "roughness": 0.55,
+      "top_2d": "2d/graphite/top_view_512.webp",
+      "top_128": "2d/graphite/top_view_128.webp",
+      "top_256": "2d/graphite/top_view_256.webp",
+      "top_1024": "2d/graphite/top_view_1024.webp"
+    },
+    {
+      "id": "cashmere",
+      "name": "Кашемир",
+      "color": "#d3c5b3",
+      "roughness": 0.6,
+      "top_2d": "2d/cashmere/top_view_512.webp",
+      "top_128": "2d/cashmere/top_view_128.webp",
+      "top_256": "2d/cashmere/top_view_256.webp",
+      "top_1024": "2d/cashmere/top_view_1024.webp"
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-441a12f024d4",
+  "tags": [
+    "шкаф-купе",
+    "раздвижные двери",
+    "зеркало",
+    "180 см",
+    "до потолка"
+  ],
+  "style": "modern",
+  "description_ru": "Шкаф-купе 180×60×240 см: две раздвижные двери на алюминиевом профиле (зеркало и древесная панель), полки и штанга внутри.",
+  "sources": [
+    "polyhaven:oak_veneer_01",
+    "polyhaven:white_oak_veneer",
+    "procedural"
+  ],
+  "nodes": [
+    "door_1",
+    "door_2"
+  ],
+  "assets": {
+    "model_3d": "3d/model.glb",
+    "top_2d": "2d/original/top_view_512.webp",
+    "technical_2d": "2d/technical.svg",
+    "preview": "previews/isometric.webp",
+    "comparison": "comparison.jpg"
+  },
+  "top_frame_mm": {
+    "frame_width_mm": 1814.3999576568604,
+    "frame_depth_mm": 604.2093634605408
+  },
+  "footprints": {
+    "visual": [
+      {
+        "outer": [
+          {
+            "x": 0.00016,
+            "y": 0.99816
+          },
+          {
+            "x": 0.99939,
+            "y": 0.99951
+          },
+          {
+            "x": 0.99984,
+            "y": 0.00184
+          },
+          {
+            "x": 0.00061,
+            "y": 0.00049
+          }
+        ],
+        "holes": []
+      }
+    ],
+    "collision": [
+      {
+        "outer": [
+          {
+            "x": 0.00016,
+            "y": 0.99816
+          },
+          {
+            "x": 0.99939,
+            "y": 0.99951
+          },
+          {
+            "x": 0.99984,
+            "y": 0.00184
+          },
+          {
+            "x": 0.00061,
+            "y": 0.00049
+          }
+        ],
+        "holes": []
+      }
+    ],
+    "volumes": [
+      {
+        "min_height_mm": 0.0,
+        "max_height_mm": 2400.0,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.00016,
+                "y": 0.99816
+              },
+              {
+                "x": 0.99939,
+                "y": 0.99951
+              },
+              {
+                "x": 0.99984,
+                "y": 0.00184
+              },
+              {
+                "x": 0.00061,
+                "y": 0.00049
+              }
+            ],
+            "holes": []
+          }
+        ]
+      },
+      {
+        "min_height_mm": 78.0,
+        "max_height_mm": 2382.0,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.01011,
+                "y": 0.86792
+              },
+              {
+                "x": 0.01083,
+                "y": 0.99167
+              },
+              {
+                "x": 0.99,
+                "y": 0.98917
+              },
+              {
+                "x": 0.98917,
+                "y": 0.86667
+              }
+            ],
+            "holes": []
+          }
+        ]
+      },
+      {
+        "min_height_mm": 78.0,
+        "max_height_mm": 2322.0,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.01042,
+                "y": 0.858
+              },
+              {
+                "x": 0.98958,
+                "y": 0.858
+              },
+              {
+                "x": 0.98989,
+                "y": 0.01125
+              },
+              {
+                "x": 0.01042,
+                "y": 0.01033
+              }
+            ],
+            "holes": []
+          }
+        ]
+      },
+      {
+        "min_height_mm": 1957.0,
+        "max_height_mm": 1987.0,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.01,
+                "y": 0.41583
+              },
+              {
+                "x": 0.01065,
+                "y": 0.45721
+              },
+              {
+                "x": 0.01444,
+                "y": 0.45917
+              },
+              {
+                "x": 0.01667,
+                "y": 0.45
+              },
+              {
+                "x": 0.48833,
+                "y": 0.45
+              },
+              {
+                "x": 0.48898,
+                "y": 0.45721
+              },
+              {
+                "x": 0.49278,
+                "y": 0.45917
+              },
+              {
+                "x": 0.495,
+                "y": 0.4525
+              },
+              {
+                "x": 0.495,
+                "y": 0.41583
+              },
+              {
+                "x": 0.49435,
+                "y": 0.41112
+              },
+              {
+                "x": 0.49056,
+                "y": 0.40917
+              },
+              {
+                "x": 0.48833,
+                "y": 0.41833
+              },
+              {
+                "x": 0.01667,
+                "y": 0.41833
+              },
+              {
+                "x": 0.01602,
+                "y": 0.41112
+              },
+              {
+                "x": 0.01222,
+                "y": 0.40917
+              }
+            ],
+            "holes": []
+          }
+        ]
+      },
+      {
+        "min_height_mm": 84.0,
+        "max_height_mm": 2366.0,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.01278,
+                "y": 0.92833
+              },
+              {
+                "x": 0.02324,
+                "y": 0.92638
+              },
+              {
+                "x": 0.02389,
+                "y": 0.91333
+              },
+              {
+                "x": 0.025,
+                "y": 0.91667
+              },
+              {
+                "x": 0.49444,
+                "y": 0.91333
+              },
+              {
+                "x": 0.4951,
+                "y": 0.92638
+              },
+              {
+                "x": 0.50556,
+                "y": 0.92833
+              },
+              {
+                "x": 0.50778,
+                "y": 0.92167
+              },
+              {
+                "x": 0.50778,
+                "y": 0.87833
+              },
+              {
+                "x": 0.50556,
+                "y": 0.87167
+              },
+              {
+                "x": 0.49667,
+                "y": 0.87167
+              },
+              {
+                "x": 0.4951,
+                "y": 0.87362
+              },
+              {
+                "x": 0.49444,
+                "y": 0.88667
+              },
+              {
+                "x": 0.49333,
+                "y": 0.88333
+              },
+              {
+                "x": 0.02389,
+                "y": 0.88667
+              },
+              {
+                "x": 0.02324,
+                "y": 0.87362
+              },
+              {
+                "x": 0.01278,
+                "y": 0.87167
+              },
+              {
+                "x": 0.01056,
+                "y": 0.87833
+              },
+              {
+                "x": 0.01056,
+                "y": 0.92167
+              }
+            ],
+            "holes": []
+          }
+        ]
+      },
+      {
+        "min_height_mm": 145.0,
+        "max_height_mm": 2329.0,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.02222,
+                "y": 0.90667
+              },
+              {
+                "x": 0.49556,
+                "y": 0.90833
+              },
+              {
+                "x": 0.49611,
+                "y": 0.89333
+              },
+              {
+                "x": 0.02278,
+                "y": 0.89167
+              }
+            ],
+            "holes": []
+          }
+        ]
+      },
+      {
+        "min_height_mm": 84.0,
+        "max_height_mm": 2366.0,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.49444,
+                "y": 0.98833
+              },
+              {
+                "x": 0.5049,
+                "y": 0.98638
+              },
+              {
+                "x": 0.50556,
+                "y": 0.97333
+              },
+              {
+                "x": 0.97611,
+                "y": 0.97333
+              },
+              {
+                "x": 0.97676,
+                "y": 0.98638
+              },
+              {
+                "x": 0.98722,
+                "y": 0.98833
+              },
+              {
+                "x": 0.98944,
+                "y": 0.98167
+              },
+              {
+                "x": 0.98944,
+                "y": 0.93833
+              },
+              {
+                "x": 0.98722,
+                "y": 0.93167
+              },
+              {
+                "x": 0.97833,
+                "y": 0.93167
+              },
+              {
+                "x": 0.97676,
+                "y": 0.93362
+              },
+              {
+                "x": 0.97611,
+                "y": 0.94667
+              },
+              {
+                "x": 0.975,
+                "y": 0.94333
+              },
+              {
+                "x": 0.50556,
+                "y": 0.94667
+              },
+              {
+                "x": 0.5049,
+                "y": 0.93362
+              },
+              {
+                "x": 0.49444,
+                "y": 0.93167
+              },
+              {
+                "x": 0.49222,
+                "y": 0.93833
+              },
+              {
+                "x": 0.49222,
+                "y": 0.98167
+              }
+            ],
+            "holes": []
+          }
+        ]
+      },
+      {
+        "min_height_mm": 145.0,
+        "max_height_mm": 2329.0,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.50389,
+                "y": 0.9625
+              },
+              {
+                "x": 0.97722,
+                "y": 0.96417
+              },
+              {
+                "x": 0.97778,
+                "y": 0.9575
+              },
+              {
+                "x": 0.50444,
+                "y": 0.95583
+              }
+            ],
+            "holes": []
+          }
+        ]
+      }
+    ],
+    "technical_features": [],
+    "clearance_zones": [
+      {
+        "kind": "front_access",
+        "depth_mm": 300,
+        "points": [
+          {
+            "x": 0,
+            "y": 1
+          },
+          {
+            "x": 1,
+            "y": 1
+          },
+          {
+            "x": 1,
+            "y": 1.5
+          },
+          {
+            "x": 0,
+            "y": 1.5
+          }
+        ]
+      }
+    ]
+  },
+  "validation_status": "approved",
+  "triangles": 4536,
+  "glb_bytes": 308136
+}

@@ -1,0 +1,63 @@
+{
+  "asset_id": "robot-vacuum",
+  "generation_version": "v1-c6c4c45c6274",
+  "status": "approved",
+  "checks": {
+    "renderer_provenance": true,
+    "dimensions": true,
+    "pivot": true,
+    "silhouettes": true,
+    "variant_geometry": true,
+    "orientation_not_mirrored": true,
+    "material": true,
+    "rotation": true,
+    "geometry_budget": true,
+    "valid_footprints": true,
+    "structural_parts_connected": true
+  },
+  "dimension_error_mm": 0.018027,
+  "pivot_error_mm": 0.000953,
+  "material_error": 0.0,
+  "coordinate_pass_max_error": 0.004405,
+  "triangles": 3180,
+  "glb_bytes": 31644,
+  "model_sha256": "f76c76a329bd801e97595cbe856206e517df00288aef82ff7a491157fce8d51b",
+  "variants": [
+    {
+      "id": "original",
+      "silhouette_iou": 0.99588,
+      "transparent_background": true,
+      "geometry_mask_sha256": "92444a7150546586f3e0f12a2a2c44ca1fdc62c75ad77ecd1bfa4025ba9b2d99"
+    },
+    {
+      "id": "black",
+      "silhouette_iou": 0.99588,
+      "transparent_background": true,
+      "geometry_mask_sha256": "92444a7150546586f3e0f12a2a2c44ca1fdc62c75ad77ecd1bfa4025ba9b2d99"
+    }
+  ],
+  "rotations": [
+    {
+      "angle": 0,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 45,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 90,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 180,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 270,
+      "max_error_mm": 0.0
+    }
+  ],
+  "renderer": "Blender orthographic / transparent / no ground shadow",
+  "blender_version": "4.5.14 LTS"
+}

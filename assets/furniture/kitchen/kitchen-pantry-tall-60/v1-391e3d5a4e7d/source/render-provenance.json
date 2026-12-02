@@ -1,0 +1,14 @@
+{
+  "asset_id": "kitchen-pantry-tall-60",
+  "generation_version": "v1-391e3d5a4e7d",
+  "files": {
+    "3d/model.glb": "9fd9766d02700ab275b5b387a5a1774f9403b45cdfff33a8326c6b8c8f88cfa4",
+    "validation/coordinates.png": "1c71d993f65b063e6afba994d51a07426d3265e6527c14c7b59892059b24fc43",
+    "2d/original/top_view_1024.webp": "b1cc6c6c01b13470dd5fde4dc11eb6cb90eae3f8cd101e06b03b4a7814bc155e",
+    "2d/graphite/top_view_1024.webp": "7c194836eb832e9c14db47cc8cbec6345e2918a30dcdb222fbbd81801137ed6b",
+    "2d/oak/top_view_1024.webp": "9f2ea2114e45b8a582716540fd6845948c53d01bbc5a0176313c067ca0ba86d0",
+    "2d/sage/top_view_1024.webp": "44b2107762971eba72ef8ee359dc3e1e9c4f2b8ef45b499feb76a069cfca9a10",
+    "2d/navy/top_view_1024.webp": "d968c705a0b7789feb35caa4be628dfea8c9770727b8c42b5d21f258ed7a25d8",
+    "2d/cashmere/top_view_1024.webp": "b82269ee22fd10ee0e933834d798aeb060d772ee37110f073b6cec8127caff3b"
+  }
+}

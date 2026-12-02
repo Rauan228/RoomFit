@@ -1,0 +1,57 @@
+{
+  "asset_id": "dryer-heatpump-60",
+  "generation_version": "v1-ef547d50ecd6",
+  "status": "approved",
+  "checks": {
+    "renderer_provenance": true,
+    "dimensions": true,
+    "pivot": true,
+    "silhouettes": true,
+    "variant_geometry": true,
+    "orientation_not_mirrored": true,
+    "material": true,
+    "rotation": true,
+    "geometry_budget": true,
+    "valid_footprints": true,
+    "structural_parts_connected": true
+  },
+  "dimension_error_mm": 3.6e-05,
+  "pivot_error_mm": 0.0,
+  "material_error": 0.0,
+  "coordinate_pass_max_error": 0.004368,
+  "triangles": 4850,
+  "glb_bytes": 180000,
+  "model_sha256": "479d92a26d74b216fcdd24ed0781052ee2bb58a70875449325b5c35a27d38fc6",
+  "variants": [
+    {
+      "id": "original",
+      "silhouette_iou": 0.99802,
+      "transparent_background": true,
+      "geometry_mask_sha256": "57d6dcdc6f15a8d4c4f2f3ac3647342cc50ffecf6ba21d6d574768d3041060a7"
+    }
+  ],
+  "rotations": [
+    {
+      "angle": 0,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 45,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 90,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 180,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 270,
+      "max_error_mm": 0.0
+    }
+  ],
+  "renderer": "Blender orthographic / transparent / no ground shadow",
+  "blender_version": "4.5.14 LTS"
+}

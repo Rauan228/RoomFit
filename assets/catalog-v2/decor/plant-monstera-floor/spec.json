@@ -1,0 +1,91 @@
+{
+ "asset_id": "plant-monstera-floor",
+ "name": "Монстера в напольном кашпо",
+ "catalog_category": "Декор",
+ "type": "plant",
+ "type_proposed": null,
+ "dimensions": {
+  "width_mm": 1484,
+  "depth_mm": 1556,
+  "height_mm": 1438
+ },
+ "installation": "floor",
+ "elevation_mm": 0,
+ "clearance_mm": 0,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Молочная керамика",
+   "color": "#e8e2d6",
+   "roughness": 0.6
+  },
+  {
+   "id": "terracotta",
+   "name": "Терракота",
+   "color": "#b86a48",
+   "roughness": 0.75
+  },
+  {
+   "id": "graphite",
+   "name": "Графит",
+   "color": "#45474a",
+   "roughness": 0.55
+  },
+  {
+   "id": "sage",
+   "name": "Шалфей",
+   "color": "#9aa58e",
+   "roughness": 0.6
+  },
+  {
+   "id": "sand",
+   "name": "Песочный",
+   "color": "#cdb89a",
+   "roughness": 0.65
+  }
+ ],
+ "tags": [
+  "растение",
+  "крупное",
+  "монстера",
+  "напольное"
+ ],
+ "style": "modern",
+ "description_ru": "Крупная монстера (~1,2 м) с резными листьями в керамическом кашпо Ø40 см на дубовой подставке.",
+ "license": "CC0-1.0",
+ "sources": [
+  "polyhaven:oak_veneer_01",
+  "polyhaven:plaster_grey_04",
+  "procedural"
+ ],
+ "inspiration": "Large split-leaf floor plant in a cylindrical matte ceramic planter on a low wooden foot ring",
+ "tris": 4764,
+ "bytes": 263872,
+ "nodes": [
+  "foot",
+  "leaves",
+  "petiole_0",
+  "pot",
+  "pot_soil"
+ ],
+ "pivot": "bottom_center",
+ "bounds_mm": {
+  "min": [
+   -742,
+   0,
+   -778
+  ],
+  "max": [
+   742,
+   1438,
+   778
+  ]
+ },
+ "materials": [
+  "oak",
+  "leaf_monstera",
+  "stem",
+  "primary",
+  "soil"
+ ]
+}

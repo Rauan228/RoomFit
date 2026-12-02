@@ -1,0 +1,24 @@
+{
+  "files": {
+    "2d/technical.svg": "a9978cf26cb0c97b7ca9f853d81b0f91593aff7557d0b19616080a3e51b2d126",
+    "2d/original/top_view_512.webp": "7c8ac4b2880bae0d839c94acb24cdf8219c5967d8b025a00ad34f122126c5e70",
+    "2d/original/top_view_256.webp": "616014c865a63d467b86e6cd4736c676bf6f3e6a0df3ae8240bef2cb06265d48",
+    "2d/original/top_view_128.webp": "c92a5ca7b4dede2cb83f6bd0a072e378666bbeada89cd8ee1f784b5db7ccb47b",
+    "2d/original/top_view_1024.webp": "1f09fc36c59b7bc41019a671cfeb534431ccc6c5084bc3b396e7652c2855c8a7",
+    "2d/oat/top_view_512.webp": "0b4c766651669bcdb1b3631d8c998d0861dc517a58d93ea1c2da21be12fda229",
+    "2d/oat/top_view_256.webp": "93fcc408b74766da8c98a57f65fa3ac1f0649b308dd144371a3d01772c13f0cc",
+    "2d/oat/top_view_128.webp": "4bae2ce96671673b3be333ec764c9af8a4e03d148f34e85cbd74a7e2d65aa36d",
+    "2d/oat/top_view_1024.webp": "52c7f9b87b90ea711ecb4db13ca97c0ac1020e475e1ea37f445eceed4c8759c9",
+    "2d/grey/top_view_512.webp": "de18ceacb9abe8005c4e3b1138c00a9ee7a9b23374886f6955bc175db5ff4d3a",
+    "2d/grey/top_view_256.webp": "8fc21b94d29d8508fd955f4b76c9503cc1b114534b9d1d3278d7cef73ef935fa",
+    "2d/grey/top_view_128.webp": "e8d81798354f2653c928582ce9bd3e18aba905ab3f41dc5678846eb81bb80843",
+    "2d/grey/top_view_1024.webp": "0df8f16dc8cc5d6a3cf426fdfe9b6251206b786b85932124b2f32bff40f27098",
+    "2d/blush/top_view_512.webp": "daf535743dac1879e4ab5aa0cf3d4c6e3e33026acbfff2bc71629cbbf1b60c9f",
+    "2d/blush/top_view_256.webp": "1ed2401c0d23fe68ef4527ab2c81da39b451c07bdac4dd0929fca9ee96f63a33",
+    "2d/blush/top_view_128.webp": "6f90ad9ca34db891d6841bb126cf5c0675fc47c25ffac3d45b66f38727200a7f",
+    "2d/blush/top_view_1024.webp": "258497dc866e5c0db54e0f454220f58572ca68514a8a6ee6ae99e04538e8509c",
+    "3d/model.glb": "9d5ea3d008ee9a6e815386d0a58f20e1817de23e0f1374de36d23e715d1f51af",
+    "previews/isometric.webp": "9bf8041f62edacd500ea69d0cacc68d92bc9f96e457d60b118875e80cbf085f7",
+    "comparison.jpg": "918d7c6721d38a9b2853755b6ad9c38300f3306e5d88452ec9a8cd2e068e01ba"
+  }
+}

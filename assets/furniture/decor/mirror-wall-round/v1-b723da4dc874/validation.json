@@ -1,0 +1,75 @@
+{
+  "asset_id": "mirror-wall-round",
+  "generation_version": "v1-b723da4dc874",
+  "status": "approved",
+  "checks": {
+    "renderer_provenance": true,
+    "dimensions": true,
+    "pivot": true,
+    "silhouettes": true,
+    "variant_geometry": true,
+    "orientation_not_mirrored": true,
+    "material": true,
+    "rotation": true,
+    "geometry_budget": true,
+    "valid_footprints": true,
+    "structural_parts_connected": true
+  },
+  "dimension_error_mm": 0.028199,
+  "pivot_error_mm": 0.0,
+  "material_error": 0.0,
+  "coordinate_pass_max_error": 0.004368,
+  "triangles": 2176,
+  "glb_bytes": 18336,
+  "model_sha256": "65c5df7f7710f41d74abd293599eb0f40df35ebd8e39f256345ab086fc3cd079",
+  "variants": [
+    {
+      "id": "original",
+      "silhouette_iou": 0.99885,
+      "transparent_background": true,
+      "geometry_mask_sha256": "15ac648ffb294e6492ebe166d95b55d51c512d3eb55b69ac8bb93afe3100a24d"
+    },
+    {
+      "id": "black",
+      "silhouette_iou": 0.99885,
+      "transparent_background": true,
+      "geometry_mask_sha256": "15ac648ffb294e6492ebe166d95b55d51c512d3eb55b69ac8bb93afe3100a24d"
+    },
+    {
+      "id": "chrome",
+      "silhouette_iou": 0.99885,
+      "transparent_background": true,
+      "geometry_mask_sha256": "15ac648ffb294e6492ebe166d95b55d51c512d3eb55b69ac8bb93afe3100a24d"
+    },
+    {
+      "id": "white",
+      "silhouette_iou": 0.99885,
+      "transparent_background": true,
+      "geometry_mask_sha256": "15ac648ffb294e6492ebe166d95b55d51c512d3eb55b69ac8bb93afe3100a24d"
+    }
+  ],
+  "rotations": [
+    {
+      "angle": 0,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 45,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 90,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 180,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 270,
+      "max_error_mm": 0.0
+    }
+  ],
+  "renderer": "Blender orthographic / transparent / no ground shadow",
+  "blender_version": "4.5.14 LTS"
+}

@@ -1,0 +1,10 @@
+{
+  "asset_id": "dishwasher-60",
+  "generation_version": "v1-a49a517ef9ee",
+  "files": {
+    "3d/model.glb": "e171774b84d346428b23042ca84d8bc14933e2ead4fb239287c3a5a604c25b31",
+    "validation/coordinates.png": "ee590b698bb3a8e40ba31c721c5c018814f9f1184376dfed2b3513ffd32e0612",
+    "2d/original/top_view_1024.webp": "d02074656e1920c9450b6d5a1aa2a4596f27278eb054370df30109a3abcad7cb",
+    "2d/white/top_view_1024.webp": "e67b5a20fb7c6ef415a4b650fbf91b71395341e1d9bbc9b0d4e1a83bb181f5f0"
+  }
+}

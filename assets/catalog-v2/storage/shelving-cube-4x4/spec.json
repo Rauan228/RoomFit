@@ -1,0 +1,100 @@
+{
+ "asset_id": "shelving-cube-4x4",
+ "name": "Стеллаж с ячейками 4×4",
+ "catalog_category": "Шкафы",
+ "type": "shelf",
+ "type_proposed": null,
+ "dimensions": {
+  "width_mm": 1445,
+  "depth_mm": 390,
+  "height_mm": 1445
+ },
+ "installation": "floor",
+ "elevation_mm": 0,
+ "clearance_mm": 600,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Оригинальный",
+   "color": "#e2d3bc",
+   "roughness": 0.55
+  },
+  {
+   "id": "white",
+   "name": "Белый матовый",
+   "color": "#ebe8e1",
+   "roughness": 0.6
+  },
+  {
+   "id": "black",
+   "name": "Чёрный",
+   "color": "#2b2a29",
+   "roughness": 0.5
+  },
+  {
+   "id": "walnut",
+   "name": "Тёплый орех",
+   "color": "#7b5639",
+   "roughness": 0.5
+  },
+  {
+   "id": "sage",
+   "name": "Шалфей",
+   "color": "#9aa38c",
+   "roughness": 0.6
+  },
+  {
+   "id": "cashmere",
+   "name": "Кашемир",
+   "color": "#d3c5b3",
+   "roughness": 0.6
+  }
+ ],
+ "tags": [
+  "стеллаж",
+  "ячейки",
+  "4×4",
+  "короба",
+  "перегородка"
+ ],
+ "style": "scandinavian",
+ "description_ru": "Стеллаж из 16 ячеек 33×33 см с выдвижными тканевыми коробами; можно ставить у стены или как перегородку.",
+ "license": "CC0-1.0",
+ "sources": [
+  "polyhaven:fabric_leather_02",
+  "polyhaven:rough_linen",
+  "polyhaven:white_oak_veneer",
+  "procedural"
+ ],
+ "inspiration": "generic square cube storage unit, 4 by 4 compartments, with fabric bins",
+ "tris": 13060,
+ "bytes": 407688,
+ "nodes": [
+  "drawer_1",
+  "drawer_2",
+  "drawer_3",
+  "drawer_4"
+ ],
+ "materials": [
+  "primary",
+  "book_2",
+  "book_0",
+  "book_5",
+  "book_1",
+  "book_1.001",
+  "book_3.001",
+  "book_0.001",
+  "book_2.001",
+  "book_4.001",
+  "ceramic_clay",
+  "book_0.002",
+  "book_1.002",
+  "book_2.002",
+  "ceramic",
+  "ceramic_b",
+  "bin_fabric",
+  "tab_leather",
+  "bin_fabric_dark"
+ ],
+ "generator": "asset_factory/catalog_v2/storage/build.py"
+}

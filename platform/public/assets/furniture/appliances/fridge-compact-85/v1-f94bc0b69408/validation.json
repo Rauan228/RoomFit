@@ -1,0 +1,57 @@
+{
+  "asset_id": "fridge-compact-85",
+  "generation_version": "v1-f94bc0b69408",
+  "status": "approved",
+  "checks": {
+    "renderer_provenance": true,
+    "dimensions": true,
+    "pivot": true,
+    "silhouettes": true,
+    "variant_geometry": true,
+    "orientation_not_mirrored": true,
+    "material": true,
+    "rotation": true,
+    "geometry_budget": true,
+    "valid_footprints": true,
+    "structural_parts_connected": true
+  },
+  "dimension_error_mm": 3.6e-05,
+  "pivot_error_mm": 1.3e-05,
+  "material_error": 0.0,
+  "coordinate_pass_max_error": 0.004368,
+  "triangles": 1616,
+  "glb_bytes": 49488,
+  "model_sha256": "aeb33b649236501f212cf2152f5c1254512bb435436230bd4acac382fb6d3785",
+  "variants": [
+    {
+      "id": "original",
+      "silhouette_iou": 0.998,
+      "transparent_background": true,
+      "geometry_mask_sha256": "205e31d12b891cd598d6816a0a82a98fce1891fee24a41f706a8427f8a502e29"
+    }
+  ],
+  "rotations": [
+    {
+      "angle": 0,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 45,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 90,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 180,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 270,
+      "max_error_mm": 0.0
+    }
+  ],
+  "renderer": "Blender orthographic / transparent / no ground shadow",
+  "blender_version": "4.5.14 LTS"
+}

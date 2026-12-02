@@ -1,0 +1,74 @@
+{
+  "asset_id": "coffee-table-round-marble",
+  "name": "Стол журнальный круглый Ø80, мрамор",
+  "category": "tables",
+  "catalog_category": "Столы",
+  "type": "coffee",
+  "dimensions": {
+    "width_mm": 800.0,
+    "depth_mm": 800.0,
+    "height_mm": 400.9
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 450,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Мрамор белый",
+      "color": "#ece8e1",
+      "roughness": 0.18
+    },
+    {
+      "id": "grey",
+      "name": "Мрамор серый",
+      "color": "#a9a7a3",
+      "roughness": 0.2
+    },
+    {
+      "id": "black",
+      "name": "Мрамор чёрный",
+      "color": "#3a3937",
+      "roughness": 0.2
+    },
+    {
+      "id": "travertine",
+      "name": "Травертин",
+      "color": "#d8c3a2",
+      "roughness": 0.4
+    },
+    {
+      "id": "green",
+      "name": "Зелёный мрамор",
+      "color": "#5d7464",
+      "roughness": 0.2
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-9e0e43ffef80",
+  "tags": [
+    "журнальный",
+    "круглый",
+    "мрамор",
+    "металл"
+  ],
+  "style": "modern",
+  "description_ru": "Круглый журнальный столик: столешница под мрамор 20 мм на тонком латунном каркасе с двумя кольцами.",
+  "sources": [
+    "procedural:marble",
+    "procedural"
+  ],
+  "nodes": []
+}

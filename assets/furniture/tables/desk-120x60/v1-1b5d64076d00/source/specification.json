@@ -1,0 +1,77 @@
+{
+  "asset_id": "desk-120x60",
+  "name": "Стол письменный 120×60",
+  "category": "tables",
+  "catalog_category": "Столы",
+  "type": "desk",
+  "dimensions": {
+    "width_mm": 1200.0,
+    "depth_mm": 600.0,
+    "height_mm": 750.0
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 800,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Дуб натуральный",
+      "color": "#b3825a",
+      "roughness": 0.55
+    },
+    {
+      "id": "walnut",
+      "name": "Орех",
+      "color": "#6b4a33",
+      "roughness": 0.5
+    },
+    {
+      "id": "white",
+      "name": "Белый матовый",
+      "color": "#ebe8e2",
+      "roughness": 0.45
+    },
+    {
+      "id": "black",
+      "name": "Чёрный",
+      "color": "#2a2826",
+      "roughness": 0.45
+    },
+    {
+      "id": "bleached",
+      "name": "Беленый дуб",
+      "color": "#d9c9ae",
+      "roughness": 0.55
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-1b5d64076d00",
+  "tags": [
+    "письменный",
+    "120×60",
+    "металлический каркас",
+    "ящик"
+  ],
+  "style": "loft",
+  "description_ru": "Компактный письменный стол 120×60: дубовая столешница с подрезанной кромкой, П-образные металлические опоры, тонкий центральный ящик.",
+  "sources": [
+    "polyhaven:oak_veneer_05",
+    "procedural"
+  ],
+  "nodes": [
+    "body",
+    "drawer"
+  ]
+}

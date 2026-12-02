@@ -1,0 +1,95 @@
+{
+ "asset_id": "lamp-floor-arc",
+ "name": "Торшер дуговой",
+ "catalog_category": "Декор",
+ "type": "lamp",
+ "type_proposed": null,
+ "dimensions": {
+  "width_mm": 426,
+  "depth_mm": 1828,
+  "height_mm": 1962
+ },
+ "installation": "floor",
+ "elevation_mm": 0,
+ "clearance_mm": 0,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Чёрный",
+   "color": "#2b2b2d",
+   "roughness": 0.45
+  },
+  {
+   "id": "brass",
+   "name": "Латунь",
+   "color": "#c4a06b",
+   "roughness": 0.3
+  },
+  {
+   "id": "white",
+   "name": "Белый",
+   "color": "#eeece8",
+   "roughness": 0.4
+  },
+  {
+   "id": "chrome",
+   "name": "Хром",
+   "color": "#d5d6d8",
+   "roughness": 0.12
+  },
+  {
+   "id": "green",
+   "name": "Тёмно-зелёный",
+   "color": "#2f4a3c",
+   "roughness": 0.45
+  }
+ ],
+ "tags": [
+  "торшер",
+  "дуговой",
+  "мрамор",
+  "напольный"
+ ],
+ "style": "modern",
+ "description_ru": "Дуговой торшер высотой ~2 м с вылетом 1,5 м: мраморное основание, стальная дуга, металлический купол Ø42 см.",
+ "license": "CC0-1.0",
+ "sources": [
+  "polyhaven:marble_01",
+  "procedural"
+ ],
+ "inspiration": "Arc floor lamp with a round marble base, steel arc and a large metal dome shade",
+ "tris": 3212,
+ "bytes": 42840,
+ "nodes": [
+  "arc",
+  "base",
+  "bulb",
+  "shade",
+  "shade_in"
+ ],
+ "pivot": "bottom_center",
+ "bounds_mm": {
+  "min": [
+   -213,
+   0,
+   -914
+  ],
+  "max": [
+   213,
+   1962,
+   914
+  ]
+ },
+ "materials": [
+  "steel",
+  "base_marble",
+  "bulb_warm",
+  "primary",
+  "shade_inner"
+ ],
+ "light_mm": [
+  0,
+  1651,
+  701
+ ]
+}

@@ -1,0 +1,13 @@
+{
+  "asset_id": "table-dining-120x80",
+  "generation_version": "v1-c8f7ca96e169",
+  "files": {
+    "3d/model.glb": "a2b3cc8e4adca1943ff81b1dafbb712941a7a6a2046e35f4b6b85d0a3c864a94",
+    "validation/coordinates.png": "38a07080bf33700724826593cd4bdf39c0faacb282cf6995eac02bbb8da32558",
+    "2d/original/top_view_1024.webp": "a2159cd72b094346e830922eff9f8e5de7479924bd0522e79a0d4d0240e128ce",
+    "2d/walnut/top_view_1024.webp": "ee92cf6806338e491842dba43b20c9566a0a8575abb8c7c8fe38d5791f608f21",
+    "2d/white/top_view_1024.webp": "7c8d298a65e0873073f5b20e9173261446b86a7a6dface6b4198eab1ab191426",
+    "2d/black/top_view_1024.webp": "5b3962553dba7015341cad6bc17eb302b73c846f3a80d1c6e36c5901b1b95e52",
+    "2d/bleached/top_view_1024.webp": "6d3271cd41bce76f039addb633058fd84561a64529930c89fdd009f4583f17ef"
+  }
+}

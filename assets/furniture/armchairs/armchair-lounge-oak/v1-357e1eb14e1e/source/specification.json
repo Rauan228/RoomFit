@@ -1,0 +1,79 @@
+{
+  "asset_id": "armchair-lounge-oak",
+  "name": "Кресло лаунж на дубовом каркасе",
+  "category": "armchairs",
+  "catalog_category": "Кресла",
+  "type": "armchair",
+  "dimensions": {
+    "width_mm": 754.3,
+    "depth_mm": 861.9,
+    "height_mm": 814.1
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 600,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Льняной натуральный",
+      "color": "#cdbfa8",
+      "roughness": 0.92
+    },
+    {
+      "id": "oat",
+      "name": "Овсяный",
+      "color": "#e2d8c6",
+      "roughness": 0.92
+    },
+    {
+      "id": "sage",
+      "name": "Шалфей",
+      "color": "#8f9a83",
+      "roughness": 0.9
+    },
+    {
+      "id": "terracotta",
+      "name": "Терракота",
+      "color": "#a65d3c",
+      "roughness": 0.9
+    },
+    {
+      "id": "graphite",
+      "name": "Графит",
+      "color": "#55585c",
+      "roughness": 0.9
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-357e1eb14e1e",
+  "tags": [
+    "лаунж",
+    "деревянный каркас",
+    "съёмные подушки",
+    "скандинавский"
+  ],
+  "style": "scandinavian",
+  "description_ru": "Низкое кресло для отдыха: каркас из массива дуба с широкими подлокотниками, съёмные подушки сиденья и спинки с кантом.",
+  "sources": [
+    "polyhaven:oak_veneer_01",
+    "polyhaven:rough_linen",
+    "procedural"
+  ],
+  "nodes": [
+    "cushion_back",
+    "cushion_seat",
+    "frame"
+  ]
+}

@@ -1,0 +1,87 @@
+{
+ "asset_id": "plant-hanging-pothos",
+ "name": "Подвесное растение (сциндапсус)",
+ "catalog_category": "Декор",
+ "type": "plant",
+ "type_proposed": null,
+ "dimensions": {
+  "width_mm": 582,
+  "depth_mm": 581,
+  "height_mm": 1581
+ },
+ "installation": "ceiling",
+ "elevation_mm": 0,
+ "clearance_mm": 0,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Кремовый",
+   "color": "#e6ddd0",
+   "roughness": 0.55
+  },
+  {
+   "id": "terracotta",
+   "name": "Терракота",
+   "color": "#b86d4c",
+   "roughness": 0.7
+  },
+  {
+   "id": "white",
+   "name": "Белый",
+   "color": "#f1efea",
+   "roughness": 0.45
+  },
+  {
+   "id": "charcoal",
+   "name": "Графит",
+   "color": "#3c3d40",
+   "roughness": 0.55
+  }
+ ],
+ "tags": [
+  "растение",
+  "подвесное",
+  "кашпо",
+  "потолок"
+ ],
+ "style": "boho",
+ "description_ru": "Сциндапсус со свисающими плетями в керамической чаше на джутовых шнурах с латунным потолочным крюком.",
+ "license": "CC0-1.0",
+ "sources": [
+  "polyhaven:hessian_380",
+  "polyhaven:plaster_grey_04",
+  "procedural"
+ ],
+ "inspiration": "Trailing golden pothos in a ceramic bowl hanging on three natural cords",
+ "tris": 5980,
+ "bytes": 380480,
+ "nodes": [
+  "cord_0",
+  "hook",
+  "leaves",
+  "pot",
+  "pot_soil",
+  "vine_0"
+ ],
+ "pivot": "top_center",
+ "bounds_mm": {
+  "min": [
+   -291,
+   -1581,
+   -290
+  ],
+  "max": [
+   291,
+   0,
+   290
+  ]
+ },
+ "materials": [
+  "cord",
+  "brass",
+  "leaf_pothos",
+  "primary",
+  "soil",
+  "vine"
+ ]
+}

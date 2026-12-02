@@ -1,0 +1,14 @@
+{
+  "asset_id": "bed-single-90-oak",
+  "generation_version": "v1-e59b09d017c4",
+  "files": {
+    "3d/model.glb": "d9ab09a9fdc10d50c2c7fad03edd4e9077fb8687b5f10cc9dda8fd6378b40291",
+    "validation/coordinates.png": "2b446ca019d534b6ee2fdf28948affc590244d64d61f3c5698795a87a5923273",
+    "2d/original/top_view_1024.webp": "699d310758ec84f02d1d5b1f5492003d5585d128dedde79c20988fec8d3005cf",
+    "2d/whitewash/top_view_1024.webp": "255c2b443db7b5255ca2d85b1dcb887e9fb1e34ddbe6843ce2266561408e23a0",
+    "2d/walnut/top_view_1024.webp": "b22383ff2cee2708eeb48503510200321d82413e966ab45d735e12b38a32a439",
+    "2d/black/top_view_1024.webp": "eb1d6e73ac664e0fa10e8e37a0f2cc36b7b4ca509e04bdfa7f48882c48ff4e5b",
+    "2d/honey/top_view_1024.webp": "8e792ea14ccbf193b4154ad7d18463f5755c9ed53a0d610056333850bedeb3e1",
+    "2d/white/top_view_1024.webp": "5edc5af166b3d50fdd6e013d055e467cfa9f0eff4fea75d6725c695d18bf6b97"
+  }
+}

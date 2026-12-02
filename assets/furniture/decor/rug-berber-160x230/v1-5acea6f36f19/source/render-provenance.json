@@ -1,0 +1,12 @@
+{
+  "asset_id": "rug-berber-160x230",
+  "generation_version": "v1-5acea6f36f19",
+  "files": {
+    "3d/model.glb": "9d5ea3d008ee9a6e815386d0a58f20e1817de23e0f1374de36d23e715d1f51af",
+    "validation/coordinates.png": "5279e5cd59f75daa86cc87ba170570dc33b504aa03b8593705be12f57badf13c",
+    "2d/original/top_view_1024.webp": "1f09fc36c59b7bc41019a671cfeb534431ccc6c5084bc3b396e7652c2855c8a7",
+    "2d/oat/top_view_1024.webp": "52c7f9b87b90ea711ecb4db13ca97c0ac1020e475e1ea37f445eceed4c8759c9",
+    "2d/grey/top_view_1024.webp": "0df8f16dc8cc5d6a3cf426fdfe9b6251206b786b85932124b2f32bff40f27098",
+    "2d/blush/top_view_1024.webp": "258497dc866e5c0db54e0f454220f58572ca68514a8a6ee6ae99e04538e8509c"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "asset_id": "bed-kids-house-80",
+  "name": "Кровать детская «домик» 80×160 с бортиками",
+  "catalog_category": "Кровати",
+  "type": "bed",
+  "type_proposed": null,
+  "dimensions": {
+    "width_mm": 969,
+    "depth_mm": 1700,
+    "height_mm": 1501
+  },
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 600,
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Белый",
+      "color": "#efe9df",
+      "roughness": 0.55
+    },
+    {
+      "id": "natural",
+      "name": "Натуральный",
+      "color": "#c7a479",
+      "roughness": 0.6
+    },
+    {
+      "id": "grey",
+      "name": "Серый",
+      "color": "#a3a3a0",
+      "roughness": 0.55
+    },
+    {
+      "id": "sage",
+      "name": "Шалфей",
+      "color": "#a8b59c",
+      "roughness": 0.55
+    },
+    {
+      "id": "pink",
+      "name": "Пудровый",
+      "color": "#dcb8b0",
+      "roughness": 0.55
+    },
+    {
+      "id": "walnut",
+      "name": "Орех",
+      "color": "#6a4a34",
+      "roughness": 0.55
+    }
+  ],
+  "tags": [
+    "детская",
+    "80×160",
+    "домик",
+    "бортики",
+    "монтессори",
+    "дерево"
+  ],
+  "style": "scandinavian",
+  "description_ru": "Детская кровать-домик 80×160 из дерева с крышей-каркасом и защитными бортиками, низкая посадка для самостоятельного подъёма.",
+  "license": "CC0-1.0",
+  "sources": [
+    "polyhaven:cotton_jersey",
+    "polyhaven:knitted_fleece",
+    "polyhaven:waffle_pique_cotton",
+    "polyhaven:white_oak_veneer",
+    "procedural"
+  ],
+  "inspiration": "Montessori-style house-frame kids bed with low safety rails",
+  "tris": 32864,
+  "bytes": 569440,
+  "nodes": [
+    "bed"
+  ],
+  "materials": [
+    "primary",
+    "sheet",
+    "pillow_deco",
+    "cover"
+  ]
+}

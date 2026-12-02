@@ -1,0 +1,69 @@
+{
+ "asset_id": "armchair-recliner",
+ "name": "Кресло-реклайнер",
+ "catalog_category": "Кресла",
+ "type": "armchair",
+ "type_proposed": "recliner",
+ "dimensions": {
+  "width_mm": 939,
+  "depth_mm": 1042,
+  "height_mm": 1040
+ },
+ "installation": "floor",
+ "elevation_mm": 0,
+ "clearance_mm": 1000,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Коньячная кожа",
+   "color": "#7a4a2c",
+   "roughness": 0.55
+  },
+  {
+   "id": "black",
+   "name": "Чёрная",
+   "color": "#2a2826",
+   "roughness": 0.5
+  },
+  {
+   "id": "chocolate",
+   "name": "Шоколад",
+   "color": "#4b3226",
+   "roughness": 0.55
+  },
+  {
+   "id": "cream",
+   "name": "Кремовая",
+   "color": "#d9cbb4",
+   "roughness": 0.6
+  },
+  {
+   "id": "grey",
+   "name": "Серая",
+   "color": "#6f6c69",
+   "roughness": 0.55
+  }
+ ],
+ "tags": [
+  "реклайнер",
+  "экокожа",
+  "раскладное",
+  "для ТВ"
+ ],
+ "style": "modern",
+ "description_ru": "Мягкое кресло-реклайнер с секционной спинкой-подушкой, широкими подлокотниками и выдвижной подставкой для ног (сложена). При раскладывании нужно около 1 м спереди.",
+ "license": "CC0-1.0",
+ "sources": [
+  "polyhaven:brown_leather",
+  "procedural"
+ ],
+ "inspiration": "Generic upholstered power/manual recliner with pillow-top back and padded arms",
+ "tris": 51998,
+ "bytes": 899388,
+ "nodes": [
+  "body",
+  "cushion_back",
+  "cushion_seat",
+  "plinth"
+ ]
+}

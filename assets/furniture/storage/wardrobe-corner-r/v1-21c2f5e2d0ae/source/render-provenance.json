@@ -1,0 +1,14 @@
+{
+  "asset_id": "wardrobe-corner-r",
+  "generation_version": "v1-21c2f5e2d0ae",
+  "files": {
+    "3d/model.glb": "85702050569244d562044cb284f69ae5d5760770df554c1e1c05bcf9cae45c2d",
+    "validation/coordinates.png": "a066aa49307ceeb2737de51cda0f1fc5c1da3656f630962c3f2222259d64fb6b",
+    "2d/original/top_view_1024.webp": "8935acfa28f08eeeab2c1d470d9c99a392d15b7504af1ada73d19ca949fe26e4",
+    "2d/white/top_view_1024.webp": "48f1c99bf2a348de074889ee48545de4d0ffad11585c87eb2b76ccaabadc3420",
+    "2d/sonoma/top_view_1024.webp": "2884f925ad574df9316518af2d19467f67effe92b15b49a53b69a42ba1d9b758",
+    "2d/walnut/top_view_1024.webp": "24a8d88a8fbd3bfc04b051f51080500f05fbf2171b1fb45220f99d55a52f4a6b",
+    "2d/graphite/top_view_1024.webp": "d8222b9b0ea90e053528ad921909d5f108bde0dae8a6f5665ea2671eca971eee",
+    "2d/cashmere/top_view_1024.webp": "82fca60ff2b5201e53e9a7ffa8f20fc66dd48c1cd6164c3b7db389715ad5a69d"
+  }
+}

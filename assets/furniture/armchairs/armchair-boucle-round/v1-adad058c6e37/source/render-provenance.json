@@ -1,0 +1,13 @@
+{
+  "asset_id": "armchair-boucle-round",
+  "generation_version": "v1-adad058c6e37",
+  "files": {
+    "3d/model.glb": "2ce4656fde56703f1690f593df817fc6044842135603f03cbca380bad2e8522e",
+    "validation/coordinates.png": "e9eb9bf13286b0e71cfedc2a5efd493ebd1f155abdfaf3389607055dc43a924f",
+    "2d/original/top_view_1024.webp": "7bdcb3ed61b1a00a76256193ef6bf526eca52b384ab32982d4f7b615f7a7f8ff",
+    "2d/sand/top_view_1024.webp": "a29f09b9c9ec500d9a2347f7337a61a9b8b96d2c72d9c5e28026159991e07ec1",
+    "2d/taupe/top_view_1024.webp": "fe368f32731b4450eb10a3d4ab73314a86659e52ef67627472bb34eba5841015",
+    "2d/olive/top_view_1024.webp": "c13d3b17a6c912050039fcca5d159ee6bd4a25da5a6ae04eaba7f114c426f00d",
+    "2d/charcoal/top_view_1024.webp": "674dc3fb88977d33c59610410f9ec0c75e157c6570b2991d4c249a1da6c1c683"
+  }
+}

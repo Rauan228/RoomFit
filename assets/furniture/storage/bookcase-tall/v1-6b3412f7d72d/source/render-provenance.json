@@ -1,0 +1,14 @@
+{
+  "asset_id": "bookcase-tall",
+  "generation_version": "v1-6b3412f7d72d",
+  "files": {
+    "3d/model.glb": "86bf7886f69ec7d5732366e7bab7f7bf55fece2c837bad89f6e6c5edb8d44708",
+    "validation/coordinates.png": "8e628c30848cbd4540d40b894cfc59d8bbbe2764b3026007097d81cf722c62a1",
+    "2d/original/top_view_1024.webp": "fc3d6334616bc862fbee702199d68e9ae2532eeeba9a0acbfb92f7e9c3816c42",
+    "2d/white/top_view_1024.webp": "ceadb218ea68234264ddf3e60baa7eeac3ce50ce89623d0dcc1e937f6787571d",
+    "2d/walnut/top_view_1024.webp": "ae81eef21cc3d3a456e4535000609d29b71a5ac09c4aaa39a538a9bbd2436115",
+    "2d/graphite/top_view_1024.webp": "91ac0604b374283bb34a96d8b29d39ac2a6e56c780a04fbf7b9d6f65b557ec8d",
+    "2d/sonoma/top_view_1024.webp": "5a4ddd31821c75482ec9562c5a98e9b7658e0927f7a4ef00a15221b609986b1d",
+    "2d/sage/top_view_1024.webp": "6bc9346c8e0b58e8b2674f59f575632aa0c468391da1fd6c7deec4d380a4db75"
+  }
+}

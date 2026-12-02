@@ -1,0 +1,84 @@
+{
+  "asset_id": "lamp-pendant-dome",
+  "name": "Подвесной светильник купол",
+  "category": "decor",
+  "catalog_category": "Декор",
+  "type": "lamp",
+  "dimensions": {
+    "width_mm": 403.9,
+    "depth_mm": 403.9,
+    "height_mm": 953.0
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "ceiling",
+  "elevation_mm": 1747.0,
+  "clearance_mm": 0,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Графит",
+      "color": "#2d2e30",
+      "roughness": 0.5
+    },
+    {
+      "id": "white",
+      "name": "Белый",
+      "color": "#efede9",
+      "roughness": 0.45
+    },
+    {
+      "id": "brass",
+      "name": "Латунь",
+      "color": "#c4a06b",
+      "roughness": 0.3
+    },
+    {
+      "id": "sage",
+      "name": "Шалфей",
+      "color": "#8e9c88",
+      "roughness": 0.5
+    },
+    {
+      "id": "terracotta",
+      "name": "Терракота",
+      "color": "#b5694a",
+      "roughness": 0.5
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-e83363007a80",
+  "tags": [
+    "подвесной",
+    "люстра",
+    "купол",
+    "над столом"
+  ],
+  "style": "modern",
+  "description_ru": "Подвесной светильник-купол Ø40 см на шнуре 75 см с круглой потолочной чашкой — над столом или островом.",
+  "sources": [
+    "procedural"
+  ],
+  "nodes": [
+    "bulb",
+    "canopy",
+    "cap",
+    "cord",
+    "shade_in"
+  ],
+  "light_mm": [
+    0,
+    83.0,
+    0
+  ]
+}

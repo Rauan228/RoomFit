@@ -1,0 +1,24 @@
+{
+  "files": {
+    "2d/technical.svg": "a82602cf5065e940e43ec94b80aaf7d3cbeaed2df358a0bcf522a3311187840d",
+    "2d/original/top_view_512.webp": "2c9432ec269a8d4fbd3a4599351244a792576fb03cbe7a3ec90a1c9173c4bc96",
+    "2d/original/top_view_256.webp": "70cc46e7978f4c7263ca7a35a3140cf7b8cf5dcf5033bc8c609c5bfc7f3caa76",
+    "2d/original/top_view_128.webp": "6c6d4196867033d45d7e75b694d954b57a174995413100b6ec2b905b7ba3e9df",
+    "2d/original/top_view_1024.webp": "e5672dcc68b11883f3c8b549b1a353f8da56b07e1258e1af1d950d8f8b392f72",
+    "2d/black-steel/top_view_512.webp": "1c3d6c62963b4ee47c440763ff970dc4009ecadc56be47adbc355dabc7ad67b7",
+    "2d/black-steel/top_view_256.webp": "c01dae65e0edee654bcd3a5906b9f2b0682bbd5befdf1b57721bc3f33a624806",
+    "2d/black-steel/top_view_128.webp": "6ee7228f13dbc1796bd85d01cfa77080df1d53d0690039e57caec1d5c9a26ccb",
+    "2d/black-steel/top_view_1024.webp": "8b048b806e7241ea1d8f32ea392e6b0b00ff657d1eaa6d98623fa346aa42d690",
+    "2d/beige/top_view_512.webp": "3cf3457fd8ea0bef367c4418894f5678322eab1029e68cf2797af0df22d21fdd",
+    "2d/beige/top_view_256.webp": "8d484b762793394311b32d448805c11969f9a17f206e2d01e7ea230a747ce4dd",
+    "2d/beige/top_view_128.webp": "58a570b9de52175ee60597ebbb38fd0b33295b2ca95c48513a524f6f617f127e",
+    "2d/beige/top_view_1024.webp": "3da556ada183c70300a60fc32ef79cc09d7a97c5f7137a9ae629483338ac82e6",
+    "2d/white/top_view_512.webp": "eff2f51af5dc02f05f04e599584bffa5bd695b7ab19bfa44e01bf317f70c36f9",
+    "2d/white/top_view_256.webp": "0acb2e1159a5f38406539f7c5026a8418cf310f49860af8c9d2cc5ed96a064fe",
+    "2d/white/top_view_128.webp": "d6f41ca312a98649fe841c1e7760ffcb84b7c3374dc7cc2839255b69a6a360d0",
+    "2d/white/top_view_1024.webp": "d41dae83fd94a3ea959e87ad0fd3a9932b06115195bdde88aa0dfbdbaea86229",
+    "3d/model.glb": "d78423ff40cb49964cc1b5fd71a440414ce0c9ddc7a90e88a16fcbe35b4ad61d",
+    "previews/isometric.webp": "3cab9510071d7f7b66b626b87b84b9353975f3df8a9af7a023fb9d54685260aa",
+    "comparison.jpg": "c7fe3a36fcf13c208722c459f626a87853369b55483b0612db6e0076a163c83b"
+  }
+}

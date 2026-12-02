@@ -1,0 +1,71 @@
+{
+  "asset_id": "microwave-countertop",
+  "name": "Микроволновая печь соло 23 л, белая",
+  "category": "appliances",
+  "catalog_category": "Техника",
+  "type": "stove",
+  "dimensions": {
+    "width_mm": 489.0,
+    "depth_mm": 374.0,
+    "height_mm": 275.0
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 900,
+  "clearance_mm": 400,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Белый",
+      "color": "#f2f2ef",
+      "roughness": 0.3
+    },
+    {
+      "id": "black",
+      "name": "Чёрный",
+      "color": "#1d1e20",
+      "roughness": 0.3
+    },
+    {
+      "id": "silver",
+      "name": "Серебристый",
+      "color": "#b8babc",
+      "roughness": 0.32
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-f89d41fa3392",
+  "tags": [
+    "микроволновка",
+    "23 л",
+    "настольная",
+    "Samsung"
+  ],
+  "style": "modern",
+  "description_ru": "Настольная микроволновая печь 48,9×37,4×27,5 см: белый корпус, зеркальная чёрная дверца без ручки, панель управления справа с дисплеем и кнопкой открывания.",
+  "type_proposed": "microwave",
+  "sources": [
+    "procedural"
+  ],
+  "nodes": [
+    "door"
+  ],
+  "reference": {
+    "brand": "Samsung",
+    "model": "MS23K3513AW",
+    "url": "https://www.samsung.com/kz_ru/microwave-ovens/"
+  },
+  "notes": "",
+  "mounting": "countertop"
+}

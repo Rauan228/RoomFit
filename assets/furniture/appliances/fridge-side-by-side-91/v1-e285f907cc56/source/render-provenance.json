@@ -1,0 +1,10 @@
+{
+  "asset_id": "fridge-side-by-side-91",
+  "generation_version": "v1-e285f907cc56",
+  "files": {
+    "3d/model.glb": "fa622543f2a196cbe461dd457737fc134d8ee7c05617e919bea485a6575a36be",
+    "validation/coordinates.png": "e21863d8c1a7c69c4275fee2a8da7701611cf54972ba2c789ae5e03968d2247b",
+    "2d/original/top_view_1024.webp": "f13c591fefdd3395ca1a97acf69515d6e02bd9786cf035fa7494846814b628f7",
+    "2d/inox/top_view_1024.webp": "74ecfb58fc2d66d63c77afd85f240b27ecf86fca1fec5947462a2987ce35c8de"
+  }
+}

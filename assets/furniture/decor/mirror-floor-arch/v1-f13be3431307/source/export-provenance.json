@@ -1,0 +1,24 @@
+{
+  "files": {
+    "2d/technical.svg": "e033ebd999e5aebdc997a275114e4110ce88ec4230c0bf56cc0297aa3c9d3547",
+    "2d/original/top_view_512.webp": "68523b171d6fc3527476b9074a010700e16606dbe3bca222d9588aab75d8d5b8",
+    "2d/original/top_view_256.webp": "ed0621b41e98a4f6199263691ebb2439fe25f662681c7dbf4e91b4ca8de41a43",
+    "2d/original/top_view_128.webp": "f21cca615f7017f760d1870fca86d92e956d44821e5187f75e4282fb1c21fa06",
+    "2d/original/top_view_1024.webp": "21bd8aabe7678ca4167f6472d374ab0b85888ad17b0b5e2377009b1326c2e060",
+    "2d/black/top_view_512.webp": "bdb293003c162c5f5f4b4d48f657da0862102fcd1ccd7bdeca90078dd7935cbe",
+    "2d/black/top_view_256.webp": "cf013404726e638f3cb22c723e0f4e4c712fa6522cc7473aeda034d9338ec2fc",
+    "2d/black/top_view_128.webp": "6ff62b018bf2d566633be4327d1511522db24b85f3a78107bef36307ba61d2eb",
+    "2d/black/top_view_1024.webp": "5cb6f6cd8585f69e671732ab735af37d48bda2e77401e04c30ab90611c597d25",
+    "2d/white/top_view_512.webp": "83860851f167df5ef8631e2c19eaf7b73f1abbcbb61c3c6794419689c82b7396",
+    "2d/white/top_view_256.webp": "aadb3772ebeb9330be86070b39d16ade20bcd952581501cd483d1a5f87c99079",
+    "2d/white/top_view_128.webp": "4cb88ff49e186cea21d60c976c83e9699120a49bff4eda0c719de2ff83cdf394",
+    "2d/white/top_view_1024.webp": "02dd3857242f61550a031efe2c4183d6aa9305b2be724c3d69d484da626942d9",
+    "2d/walnut/top_view_512.webp": "2b1819bcdf87ec9e2dc365ac2126bf89879e1789b0730ace54d3c615ed70f926",
+    "2d/walnut/top_view_256.webp": "d46259025d1c4762fe8e08a961f2d99429abf8974bf1707ca321637616f275d6",
+    "2d/walnut/top_view_128.webp": "bba3a5b4b4ea9ef33087355333d08d00c27b2453592c315092cce29d9e0ac05e",
+    "2d/walnut/top_view_1024.webp": "e17cdf8f56bfac6d216309b888b70fc974b60becbe6f7efc5fb132cfb2fcdad5",
+    "3d/model.glb": "70367533398bd18bfb8001b8e2eaee8db3a57b83b85bfdc824cd040bf3de351a",
+    "previews/isometric.webp": "e49176c593702fe4b60cca050fa0c1afb3b78d7b5efc1ea09c242c170311ec3c",
+    "comparison.jpg": "2a80448bc1fc6cdef206562cce2b8026548e3bf4d2e5812b176adee74cea1acd"
+  }
+}

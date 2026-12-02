@@ -1,0 +1,73 @@
+{
+ "asset_id": "chair-shell",
+ "name": "Стул пластиковый на деревянных ножках",
+ "catalog_category": "Кресла",
+ "type": "chair",
+ "type_proposed": null,
+ "dimensions": {
+  "width_mm": 462,
+  "depth_mm": 526,
+  "height_mm": 809
+ },
+ "installation": "floor",
+ "elevation_mm": 0,
+ "clearance_mm": 600,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Белый",
+   "color": "#ecebe6",
+   "roughness": 0.35
+  },
+  {
+   "id": "black",
+   "name": "Чёрный",
+   "color": "#262626",
+   "roughness": 0.35
+  },
+  {
+   "id": "sage",
+   "name": "Шалфей",
+   "color": "#9daa94",
+   "roughness": 0.4
+  },
+  {
+   "id": "clay",
+   "name": "Глина",
+   "color": "#c98e6c",
+   "roughness": 0.4
+  },
+  {
+   "id": "sky",
+   "name": "Голубой",
+   "color": "#9fb6c8",
+   "roughness": 0.4
+  },
+  {
+   "id": "mustard",
+   "name": "Горчичный",
+   "color": "#d0a542",
+   "roughness": 0.4
+  }
+ ],
+ "tags": [
+  "пластик",
+  "ракушка",
+  "обеденный",
+  "лёгкий"
+ ],
+ "style": "mid-century",
+ "description_ru": "Стул с цельной пластиковой чашей-сиденьем на конических ножках из бука — для кухни, кафе и рабочего места.",
+ "license": "CC0-1.0",
+ "sources": [
+  "polyhaven:white_oak_veneer",
+  "procedural"
+ ],
+ "inspiration": "Generic moulded plastic shell chair on splayed wooden legs",
+ "tris": 51998,
+ "bytes": 415568,
+ "nodes": [
+  "legs",
+  "shell"
+ ]
+}

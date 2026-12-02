@@ -11,6 +11,11 @@ parser.add_argument("--refresh-catalog", action="store_true")
 args = parser.parse_args()
 with SessionLocal() as session:
     if args.refresh_catalog:
+        # catalogue items superseded by catalog v2; saved projects keep their own copies
+        for retired in json.loads(Path(__file__).with_name("catalog-retired.json").read_text(encoding="utf-8")):
+            record = session.get(Catalog, retired)
+            if record:
+                session.delete(record)
         for item in json.loads(Path(__file__).with_name("catalog.json").read_text(encoding="utf-8")):
             data = validate_catalog(item)
             record = session.get(Catalog, item["id"])

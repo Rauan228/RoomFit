@@ -1,0 +1,79 @@
+{
+ "asset_id": "mirror-wall-round",
+ "name": "Зеркало круглое настенное Ø80",
+ "catalog_category": "Декор",
+ "type": "wall-shelf",
+ "type_proposed": "mirror",
+ "dimensions": {
+  "width_mm": 800,
+  "depth_mm": 28,
+  "height_mm": 800
+ },
+ "installation": "wall",
+ "elevation_mm": 1150,
+ "clearance_mm": 0,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Латунь",
+   "color": "#c4a06b",
+   "roughness": 0.3
+  },
+  {
+   "id": "black",
+   "name": "Чёрный",
+   "color": "#262628",
+   "roughness": 0.45
+  },
+  {
+   "id": "chrome",
+   "name": "Хром",
+   "color": "#d5d6d8",
+   "roughness": 0.12
+  },
+  {
+   "id": "white",
+   "name": "Белый",
+   "color": "#eeece8",
+   "roughness": 0.45
+  }
+ ],
+ "tags": [
+  "зеркало",
+  "круглое",
+  "настенное",
+  "латунь"
+ ],
+ "style": "modern",
+ "description_ru": "Круглое настенное зеркало Ø80 см в тонкой металлической раме — над консолью, комодом или раковиной.",
+ "license": "CC0-1.0",
+ "sources": [
+  "procedural"
+ ],
+ "inspiration": "Round wall mirror with a slim rolled metal frame",
+ "tris": 2176,
+ "bytes": 17640,
+ "nodes": [
+  "back",
+  "frame",
+  "glass"
+ ],
+ "pivot": "wall_bottom_center",
+ "bounds_mm": {
+  "min": [
+   -400,
+   0,
+   0
+  ],
+  "max": [
+   400,
+   800,
+   28
+  ]
+ },
+ "materials": [
+  "backing",
+  "primary",
+  "mirror"
+ ]
+}

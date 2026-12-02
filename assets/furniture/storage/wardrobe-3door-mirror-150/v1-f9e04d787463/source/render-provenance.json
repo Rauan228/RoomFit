@@ -1,0 +1,14 @@
+{
+  "asset_id": "wardrobe-3door-mirror-150",
+  "generation_version": "v1-f9e04d787463",
+  "files": {
+    "3d/model.glb": "3a04f3984a87c3b059d1c9d45b1e6c094fa9ce8f7865b791f7993e3fdd51789d",
+    "validation/coordinates.png": "ac54d8077a59ed5760565688083efefc40084bb361d64e48351864f6edad0b63",
+    "2d/original/top_view_1024.webp": "56d9278a4d014e6df7653fdf985fbb56ad1b7b5f8191d9a43fb20c71549b8b38",
+    "2d/cashmere/top_view_1024.webp": "37bff764a75ffa78c64f08c868bc2793c6a2537477bee57156ae5f700fed640c",
+    "2d/oak/top_view_1024.webp": "03d6500e3d8d1c79e74f5db962b365d7a61f3b65996248bcdd9307a5dc47eb8c",
+    "2d/walnut/top_view_1024.webp": "3537a3ff4a912882cb2accaaae9c86603f6c1935d784283a6b43319f7b064125",
+    "2d/graphite/top_view_1024.webp": "8fbc3e782d4c137dcbd33ce4fd37c939206814227064fc82d9d4ee6d6cd72d21",
+    "2d/sage/top_view_1024.webp": "d1a6b09fed42e4be9fc4467716fcb5da04ff70e2b37dd8d6a5005aa0dce39a10"
+  }
+}

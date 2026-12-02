@@ -1,0 +1,14 @@
+{
+  "asset_id": "kitchen-drawers-60",
+  "generation_version": "v1-bb1e1c2d7e40",
+  "files": {
+    "3d/model.glb": "f37868875a30924aa59e5fd42c069799886dc0515adf17913fe5cfecbd396738",
+    "validation/coordinates.png": "6722d769401be62475308fef154667c5b3b17502ff52458966e05cf24073ab65",
+    "2d/original/top_view_1024.webp": "e4454b572be58310c3af79eb13adc07f4c437ed621742c33960353e9cb993078",
+    "2d/graphite/top_view_1024.webp": "55a6e15229b4bab5c16354665596b621ac6b2e5ed5544de65f2b18ab369b1f68",
+    "2d/oak/top_view_1024.webp": "807b38b9e9c5da9c9c5c7a922f1e063d2111b7f69d6c3a5f575dd8d5f3d8cefa",
+    "2d/sage/top_view_1024.webp": "1fe1374ea7e981f2cdda505c6bd5300801b4b8fd7e2335278fd15f992dbabd52",
+    "2d/navy/top_view_1024.webp": "04b0b0729a346b5f4024a831b8d774bfa7f82c45609df681a322454c7f1e2082",
+    "2d/cashmere/top_view_1024.webp": "284fc929da034f7ebe0fe459075a9629e06d7956dcbb23e3289d41571a3636bd"
+  }
+}

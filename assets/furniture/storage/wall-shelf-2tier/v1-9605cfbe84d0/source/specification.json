@@ -1,0 +1,74 @@
+{
+  "asset_id": "wall-shelf-2tier",
+  "name": "Полка настенная двухъярусная, 100 см",
+  "category": "storage",
+  "catalog_category": "Шкафы",
+  "type": "wall-shelf",
+  "dimensions": {
+    "width_mm": 1000,
+    "depth_mm": 255.0,
+    "height_mm": 570.0
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "wall",
+  "elevation_mm": 1200,
+  "clearance_mm": 300,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Оригинальный",
+      "color": "#d2b48c",
+      "roughness": 0.55
+    },
+    {
+      "id": "white",
+      "name": "Белый матовый",
+      "color": "#ebe8e1",
+      "roughness": 0.6
+    },
+    {
+      "id": "walnut",
+      "name": "Тёплый орех",
+      "color": "#7b5639",
+      "roughness": 0.5
+    },
+    {
+      "id": "black",
+      "name": "Чёрный",
+      "color": "#2b2a29",
+      "roughness": 0.5
+    },
+    {
+      "id": "sonoma",
+      "name": "Дуб сонома",
+      "color": "#c7a073",
+      "roughness": 0.55
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-9605cfbe84d0",
+  "tags": [
+    "полка",
+    "настенная",
+    "2 яруса",
+    "металл"
+  ],
+  "style": "industrial",
+  "description_ru": "Двухъярусная настенная полка 100 см: дубовые полки на чёрных стальных рамах.",
+  "sources": [
+    "polyhaven:oak_veneer_01",
+    "procedural"
+  ],
+  "nodes": []
+}

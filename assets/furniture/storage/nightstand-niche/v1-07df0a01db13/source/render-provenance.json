@@ -1,0 +1,14 @@
+{
+  "asset_id": "nightstand-niche",
+  "generation_version": "v1-07df0a01db13",
+  "files": {
+    "3d/model.glb": "58e04342ec8f518e9db9248882ff7706ecfd7d0cca4f7f4f81a01f833680dca5",
+    "validation/coordinates.png": "06b68e6df815a01d600ed7d47817ed96a95d0a4936fd10cb1e4e4e12d4b3fcf2",
+    "2d/original/top_view_1024.webp": "02c8dce513b22c5e3cbb592980c5e0d4e844c1e4c0248cdd24dd2a95e9c9dad3",
+    "2d/white/top_view_1024.webp": "d32c91bf4cd3da7dbbe9aaa443a1bde11adb28238cddc1386737b024e95fe114",
+    "2d/sage/top_view_1024.webp": "c70c4d3a9002bcaa6c2f61ca022b27a057d3669be87f31532b6e2ca45bdbaaa3",
+    "2d/graphite/top_view_1024.webp": "93793da70bb34efdb79ae902be71de3b260b0c162978fa6dcd50e069d45e6cf2",
+    "2d/clay/top_view_1024.webp": "1e4db88a2e27491bfc6d799263227f791003ae5fa7bf753dcd80ef10a6030e49",
+    "2d/cashmere/top_view_1024.webp": "97ad0693df4a631c2a43557a13e32fb37a27571b53352323f83c5c6f21d2ccd2"
+  }
+}

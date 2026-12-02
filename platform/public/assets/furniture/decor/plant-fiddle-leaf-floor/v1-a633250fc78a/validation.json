@@ -1,0 +1,78 @@
+{
+  "asset_id": "plant-fiddle-leaf-floor",
+  "generation_version": "v1-a633250fc78a",
+  "status": "approved",
+  "checks": {
+    "renderer_provenance": true,
+    "dimensions": true,
+    "pivot": true,
+    "silhouettes": true,
+    "variant_geometry": true,
+    "orientation_not_mirrored": true,
+    "material": true,
+    "rotation": true,
+    "geometry_budget": true,
+    "valid_footprints": true,
+    "structural_parts_connected": true
+  },
+  "dimension_error_mm": 0.041041,
+  "pivot_error_mm": 0.0,
+  "material_error": 0.0,
+  "coordinate_pass_max_error": 0.004398,
+  "triangles": 4466,
+  "glb_bytes": 292256,
+  "model_sha256": "971069b1d7f6fd77915d739df7eed81e859d30bfcee4a5fd3606862f9847e2bf",
+  "variants": [
+    {
+      "id": "original",
+      "silhouette_iou": 0.84317,
+      "transparent_background": true,
+      "geometry_mask_sha256": "a76287a3293763a2c163ef051802ba48a099fe455f7f958251d8610cd699136c"
+    },
+    {
+      "id": "white",
+      "silhouette_iou": 0.84317,
+      "transparent_background": true,
+      "geometry_mask_sha256": "a76287a3293763a2c163ef051802ba48a099fe455f7f958251d8610cd699136c"
+    },
+    {
+      "id": "anthracite",
+      "silhouette_iou": 0.84317,
+      "transparent_background": true,
+      "geometry_mask_sha256": "a76287a3293763a2c163ef051802ba48a099fe455f7f958251d8610cd699136c"
+    },
+    {
+      "id": "clay",
+      "silhouette_iou": 0.84317,
+      "transparent_background": true,
+      "geometry_mask_sha256": "a76287a3293763a2c163ef051802ba48a099fe455f7f958251d8610cd699136c"
+    }
+  ],
+  "rotations": [
+    {
+      "angle": 0,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 45,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 90,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 180,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 270,
+      "max_error_mm": 0.0
+    }
+  ],
+  "renderer": "Blender orthographic / transparent / no ground shadow",
+  "blender_version": "4.5.14 LTS",
+  "waived": {
+    "min_iou": 0.8
+  }
+}

@@ -1,0 +1,67 @@
+{
+ "asset_id": "pouf-beanbag",
+ "name": "Кресло-мешок",
+ "catalog_category": "Кресла",
+ "type": "armchair",
+ "type_proposed": "beanbag",
+ "dimensions": {
+  "width_mm": 938,
+  "depth_mm": 952,
+  "height_mm": 646
+ },
+ "installation": "floor",
+ "elevation_mm": 0,
+ "clearance_mm": 500,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Карамельный вельвет",
+   "color": "#b07a45",
+   "roughness": 0.92
+  },
+  {
+   "id": "grey",
+   "name": "Серый",
+   "color": "#8a8b8c",
+   "roughness": 0.92
+  },
+  {
+   "id": "forest",
+   "name": "Лесной зелёный",
+   "color": "#4f6048",
+   "roughness": 0.9
+  },
+  {
+   "id": "cream",
+   "name": "Сливочный",
+   "color": "#e3d8c4",
+   "roughness": 0.92
+  },
+  {
+   "id": "brick",
+   "name": "Кирпичный",
+   "color": "#8d4a36",
+   "roughness": 0.9
+  }
+ ],
+ "tags": [
+  "бескаркасное",
+  "мешок",
+  "вельвет",
+  "детская",
+  "лаунж"
+ ],
+ "style": "casual",
+ "description_ru": "Бескаркасное кресло-мешок из вельвета с наполнителем: принимает форму тела, мягкая спинка.",
+ "license": "CC0-1.0",
+ "sources": [
+  "polyhaven:ribbed_corduroy",
+  "procedural"
+ ],
+ "inspiration": "Generic frameless bean bag lounger with a raised back, corduroy cover",
+ "tris": 20480,
+ "bytes": 511740,
+ "nodes": [
+  "body"
+ ]
+}

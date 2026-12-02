@@ -1,0 +1,287 @@
+{
+  "asset_id": "tv-frame-55",
+  "name": "Телевизор-картина 55\" настенный, рама",
+  "category": "appliances",
+  "catalog_category": "Техника",
+  "type": "wall-shelf",
+  "dimensions": {
+    "width_mm": 1237.9,
+    "depth_mm": 24.9,
+    "height_mm": 708.8
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "wall",
+  "elevation_mm": 900,
+  "clearance_mm": 0,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Белая рамка",
+      "color": "#efede8",
+      "roughness": 0.55,
+      "top_2d": "2d/original/top_view_512.webp",
+      "top_128": "2d/original/top_view_128.webp",
+      "top_256": "2d/original/top_view_256.webp",
+      "top_1024": "2d/original/top_view_1024.webp"
+    },
+    {
+      "id": "black",
+      "name": "Чёрная рамка",
+      "color": "#1e1f21",
+      "roughness": 0.5,
+      "top_2d": "2d/black/top_view_512.webp",
+      "top_128": "2d/black/top_view_128.webp",
+      "top_256": "2d/black/top_view_256.webp",
+      "top_1024": "2d/black/top_view_1024.webp"
+    },
+    {
+      "id": "teak",
+      "name": "Тик",
+      "color": "#9a6b44",
+      "roughness": 0.55,
+      "top_2d": "2d/teak/top_view_512.webp",
+      "top_128": "2d/teak/top_view_128.webp",
+      "top_256": "2d/teak/top_view_256.webp",
+      "top_1024": "2d/teak/top_view_1024.webp"
+    },
+    {
+      "id": "beige",
+      "name": "Бежевая рамка",
+      "color": "#d9ccb4",
+      "roughness": 0.55,
+      "top_2d": "2d/beige/top_view_512.webp",
+      "top_128": "2d/beige/top_view_128.webp",
+      "top_256": "2d/beige/top_view_256.webp",
+      "top_1024": "2d/beige/top_view_1024.webp"
+    },
+    {
+      "id": "brown",
+      "name": "Коричневая рамка",
+      "color": "#5b4231",
+      "roughness": 0.55,
+      "top_2d": "2d/brown/top_view_512.webp",
+      "top_128": "2d/brown/top_view_128.webp",
+      "top_256": "2d/brown/top_view_256.webp",
+      "top_1024": "2d/brown/top_view_1024.webp"
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-f3d28fb154be",
+  "tags": [
+    "телевизор",
+    "55 дюймов",
+    "телевизор-картина",
+    "настенный",
+    "QLED",
+    "Samsung"
+  ],
+  "style": "modern",
+  "description_ru": "Телевизор-картина 55\" 123,8×70,9×2,5 см, вплотную к стене: сменная магнитная рамка, матовый антибликовый экран в режиме «Арт» (абстрактный пейзаж с паспарту).",
+  "type_proposed": "tv",
+  "sources": [
+    "procedural"
+  ],
+  "nodes": [
+    "screen"
+  ],
+  "reference": {
+    "brand": "Samsung",
+    "model": "The Frame QE55LS03D",
+    "url": "https://www.samsung.com/kz_ru/tvs/the-frame/"
+  },
+  "notes": "",
+  "mounting": "freestanding",
+  "assets": {
+    "model_3d": "3d/model.glb",
+    "top_2d": "2d/original/top_view_512.webp",
+    "technical_2d": "2d/technical.svg",
+    "preview": "previews/isometric.webp",
+    "comparison": "comparison.jpg"
+  },
+  "top_frame_mm": {
+    "frame_width_mm": 1247.8032112121582,
+    "frame_depth_mm": 25.58971382677555
+  },
+  "footprints": {
+    "visual": [
+      {
+        "outer": [
+          {
+            "x": 0,
+            "y": 0.93976
+          },
+          {
+            "x": 0.99879,
+            "y": 1
+          },
+          {
+            "x": 1,
+            "y": 0.06024
+          },
+          {
+            "x": 0.00121,
+            "y": 0
+          }
+        ],
+        "holes": []
+      }
+    ],
+    "collision": [
+      {
+        "outer": [
+          {
+            "x": 0,
+            "y": 0.93976
+          },
+          {
+            "x": 0.99879,
+            "y": 1
+          },
+          {
+            "x": 1,
+            "y": 0.06024
+          },
+          {
+            "x": 0.00121,
+            "y": 0
+          }
+        ],
+        "holes": []
+      }
+    ],
+    "volumes": [
+      {
+        "min_height_mm": 12.5,
+        "max_height_mm": 696.3,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.98966,
+                "y": 0.6
+              },
+              {
+                "x": 0.01034,
+                "y": 0.66024
+              },
+              {
+                "x": 0.9899,
+                "y": 0.64819
+              }
+            ],
+            "holes": []
+          }
+        ]
+      },
+      {
+        "min_height_mm": 12.5,
+        "max_height_mm": 696.3,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.0101,
+                "y": 0.68434
+              },
+              {
+                "x": 0.9899,
+                "y": 0.64418
+              },
+              {
+                "x": 0.00969,
+                "y": 0.66426
+              }
+            ],
+            "holes": []
+          }
+        ]
+      },
+      {
+        "min_height_mm": 4.0,
+        "max_height_mm": 704.8,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.00646,
+                "y": 0
+              },
+              {
+                "x": 0.00323,
+                "y": 0.16064
+              },
+              {
+                "x": 0.00418,
+                "y": 0.45295
+              },
+              {
+                "x": 0.00646,
+                "y": 0.5
+              },
+              {
+                "x": 0.99354,
+                "y": 0.5
+              },
+              {
+                "x": 0.99677,
+                "y": 0.33936
+              },
+              {
+                "x": 0.99582,
+                "y": 0.04705
+              },
+              {
+                "x": 0.99354,
+                "y": 0
+              }
+            ],
+            "holes": []
+          }
+        ]
+      },
+      {
+        "min_height_mm": 0.0,
+        "max_height_mm": 708.8,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0,
+                "y": 0.93976
+              },
+              {
+                "x": 0.99879,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0.06024
+              },
+              {
+                "x": 0.00121,
+                "y": 0
+              }
+            ],
+            "holes": []
+          }
+        ]
+      }
+    ],
+    "technical_features": [],
+    "clearance_zones": []
+  },
+  "validation_status": "approved",
+  "triangles": 576,
+  "glb_bytes": 58380
+}

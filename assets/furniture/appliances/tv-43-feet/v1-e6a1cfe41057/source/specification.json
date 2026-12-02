@@ -1,0 +1,60 @@
+{
+  "asset_id": "tv-43-feet",
+  "name": "Телевизор 43\" 4K, на ножках",
+  "category": "appliances",
+  "catalog_category": "Техника",
+  "type": "shelf",
+  "dimensions": {
+    "width_mm": 967.5,
+    "depth_mm": 189.1,
+    "height_mm": 609.7
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 0,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Чёрный",
+      "color": "#1d1e20",
+      "roughness": 0.4
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-e6a1cfe41057",
+  "tags": [
+    "телевизор",
+    "43 дюйма",
+    "4K UHD",
+    "Smart TV",
+    "Samsung"
+  ],
+  "style": "modern",
+  "description_ru": "Телевизор 43\" 4K: 96,8×61×19,1 см на подставке (экран 96,8×56,1×6 см). Тонкая рамка с трёх сторон, утолщённый низ, две тонкие наклонные ножки. Ставится на тумбу.",
+  "type_proposed": "tv",
+  "sources": [
+    "procedural"
+  ],
+  "nodes": [
+    "screen"
+  ],
+  "reference": {
+    "brand": "Samsung",
+    "model": "UE43DU7100UXCE",
+    "url": "https://www.samsung.com/kz_ru/tvs/"
+  },
+  "notes": "",
+  "mounting": "freestanding"
+}

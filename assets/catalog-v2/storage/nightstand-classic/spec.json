@@ -1,0 +1,74 @@
+{
+ "asset_id": "nightstand-classic",
+ "name": "Тумба прикроватная на ножках, 2 ящика",
+ "catalog_category": "Шкафы",
+ "type": "nightstand",
+ "type_proposed": null,
+ "dimensions": {
+  "width_mm": 496,
+  "depth_mm": 429,
+  "height_mm": 581
+ },
+ "installation": "floor",
+ "elevation_mm": 0,
+ "clearance_mm": 400,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Оригинальный",
+   "color": "#6a4730",
+   "roughness": 0.5
+  },
+  {
+   "id": "oak",
+   "name": "Светлый дуб",
+   "color": "#d2b48c",
+   "roughness": 0.55
+  },
+  {
+   "id": "white",
+   "name": "Белый матовый",
+   "color": "#ebe8e1",
+   "roughness": 0.6
+  },
+  {
+   "id": "graphite",
+   "name": "Графит",
+   "color": "#4b4d50",
+   "roughness": 0.55
+  },
+  {
+   "id": "sage",
+   "name": "Шалфей",
+   "color": "#9aa38c",
+   "roughness": 0.6
+  }
+ ],
+ "tags": [
+  "прикроватная тумба",
+  "2 ящика",
+  "ножки",
+  "латунные ручки"
+ ],
+ "style": "mid-century",
+ "description_ru": "Прикроватная тумба в стиле середины века: два ящика с латунными кнопками и наклонные точёные ножки.",
+ "license": "CC0-1.0",
+ "sources": [
+  "polyhaven:oak_veneer_01",
+  "polyhaven:walnut_veneer",
+  "procedural"
+ ],
+ "inspiration": "generic mid-century two-drawer bedside table on splayed tapered legs",
+ "tris": 2444,
+ "bytes": 383748,
+ "nodes": [
+  "drawer_1",
+  "drawer_2"
+ ],
+ "materials": [
+  "primary",
+  "drawer_box",
+  "brass"
+ ],
+ "generator": "asset_factory/catalog_v2/storage/build.py"
+}

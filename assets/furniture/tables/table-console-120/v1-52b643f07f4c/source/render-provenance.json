@@ -1,0 +1,13 @@
+{
+  "asset_id": "table-console-120",
+  "generation_version": "v1-52b643f07f4c",
+  "files": {
+    "3d/model.glb": "a263b0ff0ae0f3fd77dfe5de1257d491209d37f6ec197dbb2f80255db9d35f7a",
+    "validation/coordinates.png": "1263fa7879fc8b13548c4d2088e44ff996bb5ab7b9f3fb02069fe6af077dee51",
+    "2d/original/top_view_1024.webp": "09ab26a141b26270cb6ee3053c687c0658c98dc844b6fc602cd8cd3ea374a5bb",
+    "2d/oak/top_view_1024.webp": "0741c7777cafcc65e68db585b06b185ae7f8768018af2950f3fbf94804d7fe35",
+    "2d/white/top_view_1024.webp": "06d18917524d22b7e829940d72410ab22542f96315b796a117b033c7de3f326d",
+    "2d/black/top_view_1024.webp": "f6816433f9daae8a776aa91b2921be8801878e729b9ca155348076c02b757f25",
+    "2d/grey/top_view_1024.webp": "e9b65797953ececc74333c3d11f37d7e69af70f5f667fdee039e5ce73529550c"
+  }
+}

@@ -1,0 +1,67 @@
+{
+ "asset_id": "stool-bar-75",
+ "name": "Барный стул поворотный 75 см",
+ "catalog_category": "Кресла",
+ "type": "chair",
+ "type_proposed": "bar-stool",
+ "dimensions": {
+  "width_mm": 458,
+  "depth_mm": 474,
+  "height_mm": 971
+ },
+ "installation": "floor",
+ "elevation_mm": 0,
+ "clearance_mm": 500,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Коньячная кожа",
+   "color": "#7a4a2c",
+   "roughness": 0.55
+  },
+  {
+   "id": "black",
+   "name": "Чёрная",
+   "color": "#2a2826",
+   "roughness": 0.5
+  },
+  {
+   "id": "chocolate",
+   "name": "Шоколад",
+   "color": "#4b3226",
+   "roughness": 0.55
+  },
+  {
+   "id": "cream",
+   "name": "Кремовая",
+   "color": "#d9cbb4",
+   "roughness": 0.6
+  },
+  {
+   "id": "grey",
+   "name": "Серая",
+   "color": "#6f6c69",
+   "roughness": 0.55
+  }
+ ],
+ "tags": [
+  "барный",
+  "75 см",
+  "поворотный",
+  "экокожа"
+ ],
+ "style": "modern",
+ "description_ru": "Барный стул для стойки 105–110 см: мягкая чаша сиденья на высоте 75 см, поворотная опора на круглом основании, кольцо-подножка.",
+ "license": "CC0-1.0",
+ "sources": [
+  "polyhaven:brown_leather",
+  "procedural"
+ ],
+ "inspiration": "Generic swivel bar stool on a round pedestal base with footrest ring",
+ "tris": 51998,
+ "bytes": 878700,
+ "nodes": [
+  "base",
+  "seat"
+ ]
+}

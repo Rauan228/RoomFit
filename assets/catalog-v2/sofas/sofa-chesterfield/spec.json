@@ -1,0 +1,77 @@
+{
+ "asset_id": "sofa-chesterfield",
+ "name": "Диван «честерфилд», кожа",
+ "catalog_category": "Диваны",
+ "type": "sofa",
+ "type_proposed": null,
+ "dimensions": {
+  "width_mm": 2226,
+  "depth_mm": 944,
+  "height_mm": 781
+ },
+ "installation": "floor",
+ "elevation_mm": 0,
+ "clearance_mm": 600,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Коньячная кожа",
+   "color": "#6b3b22",
+   "roughness": 0.7
+  },
+  {
+   "id": "oxblood",
+   "name": "Бордо",
+   "color": "#5a1f1c",
+   "roughness": 0.65
+  },
+  {
+   "id": "black",
+   "name": "Чёрная",
+   "color": "#262321",
+   "roughness": 0.6
+  },
+  {
+   "id": "tan",
+   "name": "Светло-коричневая",
+   "color": "#9a6a40",
+   "roughness": 0.7
+  },
+  {
+   "id": "bottle",
+   "name": "Бутылочный зелёный",
+   "color": "#2c4a3a",
+   "roughness": 0.65
+  },
+  {
+   "id": "ivory",
+   "name": "Слоновая кость",
+   "color": "#d9cfbd",
+   "roughness": 0.7
+  }
+ ],
+ "tags": [
+  "классический",
+  "каретная стяжка",
+  "кожа",
+  "трёхместный"
+ ],
+ "style": "classic",
+ "description_ru": "Классический трёхместный диван с каретной стяжкой на спинке и подлокотниках одной высоты, скруглёнными подлокотниками-валиками и точёными ножками. Обивка — кожа.",
+ "license": "CC0-1.0",
+ "sources": [
+  "polyhaven:brown_leather",
+  "polyhaven:walnut_veneer",
+  "procedural"
+ ],
+ "inspiration": "Generic chesterfield archetype: deep-buttoned back and rolled arms of equal height, loose seat cushions, bun feet",
+ "tris": 58494,
+ "bytes": 535236,
+ "nodes": [
+  "cushion_seat_1",
+  "cushion_seat_2",
+  "cushion_seat_3",
+  "frame",
+  "legs"
+ ]
+}

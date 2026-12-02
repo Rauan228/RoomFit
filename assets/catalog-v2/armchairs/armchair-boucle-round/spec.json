@@ -1,0 +1,68 @@
+{
+ "asset_id": "armchair-boucle-round",
+ "name": "Кресло круглое букле",
+ "catalog_category": "Кресла",
+ "type": "armchair",
+ "type_proposed": null,
+ "dimensions": {
+  "width_mm": 832,
+  "depth_mm": 834,
+  "height_mm": 744
+ },
+ "installation": "floor",
+ "elevation_mm": 0,
+ "clearance_mm": 550,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Молочный букле",
+   "color": "#ebe4d8",
+   "roughness": 0.97
+  },
+  {
+   "id": "sand",
+   "name": "Песочный",
+   "color": "#cdb99a",
+   "roughness": 0.97
+  },
+  {
+   "id": "taupe",
+   "name": "Тауп",
+   "color": "#9b8b7b",
+   "roughness": 0.96
+  },
+  {
+   "id": "olive",
+   "name": "Оливковый",
+   "color": "#7b7a56",
+   "roughness": 0.96
+  },
+  {
+   "id": "charcoal",
+   "name": "Угольный",
+   "color": "#4a4846",
+   "roughness": 0.96
+  }
+ ],
+ "tags": [
+  "букле",
+  "округлое",
+  "акцентное",
+  "мягкое"
+ ],
+ "style": "contemporary",
+ "description_ru": "Округлое акцентное кресло-«ракушка» в ткани букле: цельная мягкая спинка-подлокотник и пухлая круглая подушка.",
+ "license": "CC0-1.0",
+ "sources": [
+  "polyhaven:curly_teddy_natural",
+  "procedural"
+ ],
+ "inspiration": "Contemporary barrel / tub accent chair in boucle with a continuous rounded back-and-arm shell",
+ "tris": 51998,
+ "bytes": 545972,
+ "nodes": [
+  "body",
+  "cushion_seat",
+  "plinth"
+ ]
+}

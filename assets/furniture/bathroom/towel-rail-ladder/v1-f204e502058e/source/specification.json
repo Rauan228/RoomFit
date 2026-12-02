@@ -1,0 +1,76 @@
+{
+  "asset_id": "towel-rail-ladder",
+  "name": "Полотенцесушитель-лесенка 50×80",
+  "category": "bathroom",
+  "catalog_category": "Ванная",
+  "type": "wall-shelf",
+  "dimensions": {
+    "width_mm": 552.0,
+    "depth_mm": 121.6,
+    "height_mm": 800.0
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "wall",
+  "elevation_mm": 900,
+  "clearance_mm": 300,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Хром",
+      "color": "#f0f0f0",
+      "roughness": 0.06
+    },
+    {
+      "id": "black-matte",
+      "name": "Чёрный матовый",
+      "color": "#232323",
+      "roughness": 0.45
+    },
+    {
+      "id": "brushed-gold",
+      "name": "Брашированное золото",
+      "color": "#c9a56b",
+      "roughness": 0.3
+    },
+    {
+      "id": "brushed-steel",
+      "name": "Сатин (сталь)",
+      "color": "#c4c4c1",
+      "roughness": 0.32
+    },
+    {
+      "id": "gunmetal",
+      "name": "Оружейная сталь",
+      "color": "#5a5c5f",
+      "roughness": 0.3
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-f204e502058e",
+  "tags": [
+    "полотенцесушитель",
+    "лесенка",
+    "50×80",
+    "настенный"
+  ],
+  "style": "modern",
+  "description_ru": "Настенный полотенцесушитель-лесенка 50×80 см (межосевое 500 мм) с шестью перекладинами и вафельным полотенцем.",
+  "type_proposed": "towel-rail",
+  "sources": [
+    "polyhaven:waffle_pique_cotton",
+    "procedural"
+  ],
+  "nodes": [],
+  "notes": "Ladder towel warmer 50x80 (centres 500 mm): round tubes, six rungs, four wall brackets with roses (`primary`, chrome by default), waffle towel `towel` folded over a rung. Pivot = bottom centre of the back face (wall); recommended bottom at 900 mm."
+}

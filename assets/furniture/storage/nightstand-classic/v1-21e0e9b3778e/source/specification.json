@@ -1,0 +1,78 @@
+{
+  "asset_id": "nightstand-classic",
+  "name": "Тумба прикроватная на ножках, 2 ящика",
+  "category": "storage",
+  "catalog_category": "Шкафы",
+  "type": "nightstand",
+  "dimensions": {
+    "width_mm": 496.0,
+    "depth_mm": 429.0,
+    "height_mm": 581.5
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 400,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Оригинальный",
+      "color": "#6a4730",
+      "roughness": 0.5
+    },
+    {
+      "id": "oak",
+      "name": "Светлый дуб",
+      "color": "#d2b48c",
+      "roughness": 0.55
+    },
+    {
+      "id": "white",
+      "name": "Белый матовый",
+      "color": "#ebe8e1",
+      "roughness": 0.6
+    },
+    {
+      "id": "graphite",
+      "name": "Графит",
+      "color": "#4b4d50",
+      "roughness": 0.55
+    },
+    {
+      "id": "sage",
+      "name": "Шалфей",
+      "color": "#9aa38c",
+      "roughness": 0.6
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-21e0e9b3778e",
+  "tags": [
+    "прикроватная тумба",
+    "2 ящика",
+    "ножки",
+    "латунные ручки"
+  ],
+  "style": "mid-century",
+  "description_ru": "Прикроватная тумба в стиле середины века: два ящика с латунными кнопками и наклонные точёные ножки.",
+  "sources": [
+    "polyhaven:oak_veneer_01",
+    "polyhaven:walnut_veneer",
+    "procedural"
+  ],
+  "nodes": [
+    "drawer_1",
+    "drawer_2"
+  ]
+}

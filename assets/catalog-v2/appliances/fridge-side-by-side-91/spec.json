@@ -1,0 +1,72 @@
+{
+ "asset_id": "fridge-side-by-side-91",
+ "name": "Холодильник Side-by-Side 91 см с диспенсером, чёрный матовый",
+ "catalog_category": "Техника",
+ "type": "fridge",
+ "type_proposed": null,
+ "dimensions": {
+  "width_mm": 912,
+  "depth_mm": 716,
+  "height_mm": 1780
+ },
+ "installation": "floor",
+ "elevation_mm": 0,
+ "clearance_mm": 1000,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Чёрный матовый",
+   "color": "#26272a",
+   "roughness": 0.5
+  },
+  {
+   "id": "inox",
+   "name": "Нержавеющая сталь",
+   "color": "#b8bbbd",
+   "roughness": 0.34
+  }
+ ],
+ "tags": [
+  "холодильник",
+  "side-by-side",
+  "диспенсер",
+  "No Frost",
+  "91 см",
+  "Samsung"
+ ],
+ "style": "modern",
+ "description_ru": "Двухдверный холодильник Side-by-Side 91,2×71,6×178 см: морозильная камера слева с диспенсером льда и воды, холодильная справа, вертикальные ручки-планки.",
+ "license": "CC0-1.0",
+ "sources": [
+  "procedural"
+ ],
+ "inspiration": "Samsung RS64R5331B4 side-by-side: gentle-black matt doors, ice & water dispenser on the freezer door, vertical bar handles, black hinge covers.",
+ "tris": 3776,
+ "bytes": 294204,
+ "nodes": [
+  "door_freezer",
+  "door_fridge"
+ ],
+ "reference": {
+  "brand": "Samsung",
+  "model": "RS64R5331B4",
+  "url": "https://www.samsung.com/kz_ru/refrigerators/side-by-side/"
+ },
+ "mounting": "freestanding",
+ "materials": [
+  "primary",
+  "dispenser",
+  "gasket",
+  "paddle",
+  "black_glass",
+  "icons",
+  "drip_grid",
+  "handle",
+  "back",
+  "plinth",
+  "vent_dark",
+  "hinge_cap"
+ ],
+ "notes": "",
+ "generator": "asset_factory/catalog_v2/appliances/build.py"
+}

@@ -1,0 +1,55 @@
+{
+ "asset_id": "tv-75-feet",
+ "name": "Телевизор QLED 75\" ультратонкий, на ножках",
+ "catalog_category": "Техника",
+ "type": "shelf",
+ "type_proposed": "tv",
+ "dimensions": {
+  "width_mm": 1677,
+  "depth_mm": 324,
+  "height_mm": 1000
+ },
+ "installation": "floor",
+ "elevation_mm": 0,
+ "clearance_mm": 0,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Титановый чёрный",
+   "color": "#2a2b2e",
+   "roughness": 0.35
+  }
+ ],
+ "tags": [
+  "телевизор",
+  "75 дюймов",
+  "QLED",
+  "4K",
+  "AirSlim",
+  "Samsung"
+ ],
+ "style": "modern",
+ "description_ru": "QLED-телевизор 75\": 167,7×99,7×32 см на подставке (экран 167,7×96×2,7 см) — ровная тонкая панель AirSlim, одинаковая узкая рамка, две ножки.",
+ "license": "CC0-1.0",
+ "sources": [
+  "procedural"
+ ],
+ "inspiration": "Samsung Q60D 75\" AirSlim: uniformly thin flat panel, even narrow titan-black bezel, two feet inset ~1.26 m apart.",
+ "tris": 1568,
+ "bytes": 17928,
+ "nodes": [
+  "screen"
+ ],
+ "reference": {
+  "brand": "Samsung",
+  "model": "QE75Q60DAUXCE",
+  "url": "https://www.samsung.com/kz_ru/tvs/"
+ },
+ "mounting": "freestanding",
+ "materials": [
+  "screen",
+  "primary"
+ ],
+ "notes": "",
+ "generator": "asset_factory/catalog_v2/appliances/build.py"
+}

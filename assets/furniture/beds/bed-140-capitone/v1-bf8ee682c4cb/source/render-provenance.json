@@ -1,0 +1,14 @@
+{
+  "asset_id": "bed-140-capitone",
+  "generation_version": "v1-bf8ee682c4cb",
+  "files": {
+    "3d/model.glb": "d118985fe746f6c49beb8ec1c0f39d095702108d0acbf9a7c246f9b7606123fe",
+    "validation/coordinates.png": "19079e128a5c6f2ca59788db130c5a778d9a2312ad8f46fb11e02844734114e7",
+    "2d/original/top_view_1024.webp": "20aa61a3aeb4ef4cadedab11d93f46102232ecb7adc82cded29d1d5d35d32863",
+    "2d/graphite/top_view_1024.webp": "6571d3a259d5ee202e88ff5b4afb2dd5ddf43478648782e8b4e66cb3b8fff944",
+    "2d/sand/top_view_1024.webp": "029e8f9b0a98c5dab356c28b082aae0b62b96700d58f795cd0b6d65a59c01cf3",
+    "2d/emerald/top_view_1024.webp": "7b54b74d3923015979fc75e85a3a8bf6f63d9cd1d1832b91dbb0c8da95496ce4",
+    "2d/blush/top_view_1024.webp": "e02263228f92024e02bf5ef341b2619220de47e37966269a806707fb07a1c0da",
+    "2d/navy/top_view_1024.webp": "81d06220ea816afb841f03e4d083a85469b1bab3c975f3f060d7d3d20f1ec55b"
+  }
+}

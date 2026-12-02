@@ -1,0 +1,455 @@
+{
+  "asset_id": "dresser-3-drawer",
+  "name": "Комод с тремя ящиками, 80 см",
+  "category": "storage",
+  "catalog_category": "Шкафы",
+  "type": "dresser",
+  "dimensions": {
+    "width_mm": 800.0,
+    "depth_mm": 450.0,
+    "height_mm": 800.0
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 800,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Оригинальный",
+      "color": "#e3dcd0",
+      "roughness": 0.6,
+      "top_2d": "2d/original/top_view_512.webp",
+      "top_128": "2d/original/top_view_128.webp",
+      "top_256": "2d/original/top_view_256.webp",
+      "top_1024": "2d/original/top_view_1024.webp"
+    },
+    {
+      "id": "cashmere",
+      "name": "Кашемир",
+      "color": "#d3c5b3",
+      "roughness": 0.6,
+      "top_2d": "2d/cashmere/top_view_512.webp",
+      "top_128": "2d/cashmere/top_view_128.webp",
+      "top_256": "2d/cashmere/top_view_256.webp",
+      "top_1024": "2d/cashmere/top_view_1024.webp"
+    },
+    {
+      "id": "sage",
+      "name": "Шалфей",
+      "color": "#9aa38c",
+      "roughness": 0.6,
+      "top_2d": "2d/sage/top_view_512.webp",
+      "top_128": "2d/sage/top_view_128.webp",
+      "top_256": "2d/sage/top_view_256.webp",
+      "top_1024": "2d/sage/top_view_1024.webp"
+    },
+    {
+      "id": "oak",
+      "name": "Светлый дуб",
+      "color": "#d2b48c",
+      "roughness": 0.55,
+      "top_2d": "2d/oak/top_view_512.webp",
+      "top_128": "2d/oak/top_view_128.webp",
+      "top_256": "2d/oak/top_view_256.webp",
+      "top_1024": "2d/oak/top_view_1024.webp"
+    },
+    {
+      "id": "graphite",
+      "name": "Графит",
+      "color": "#4b4d50",
+      "roughness": 0.55,
+      "top_2d": "2d/graphite/top_view_512.webp",
+      "top_128": "2d/graphite/top_view_128.webp",
+      "top_256": "2d/graphite/top_view_256.webp",
+      "top_1024": "2d/graphite/top_view_1024.webp"
+    },
+    {
+      "id": "clay",
+      "name": "Терракота",
+      "color": "#b9785a",
+      "roughness": 0.6,
+      "top_2d": "2d/clay/top_view_512.webp",
+      "top_128": "2d/clay/top_view_128.webp",
+      "top_256": "2d/clay/top_view_256.webp",
+      "top_1024": "2d/clay/top_view_1024.webp"
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-c8660eae640f",
+  "tags": [
+    "комод",
+    "3 ящика",
+    "без ручек",
+    "интегрированная ручка"
+  ],
+  "style": "minimal",
+  "description_ru": "Лаконичный комод 80 см с тремя глубокими ящиками и интегрированными ручками-пазами, на утопленном цоколе.",
+  "sources": [
+    "polyhaven:oak_veneer_01",
+    "polyhaven:white_oak_veneer",
+    "procedural"
+  ],
+  "nodes": [
+    "drawer_1",
+    "drawer_2",
+    "drawer_3"
+  ],
+  "assets": {
+    "model_3d": "3d/model.glb",
+    "top_2d": "2d/original/top_view_512.webp",
+    "technical_2d": "2d/technical.svg",
+    "preview": "previews/isometric.webp",
+    "comparison": "comparison.jpg"
+  },
+  "top_frame_mm": {
+    "frame_width_mm": 806.4000010490417,
+    "frame_depth_mm": 453.5999894142151
+  },
+  "footprints": {
+    "visual": [
+      {
+        "outer": [
+          {
+            "x": 0.00138,
+            "y": 0.95712
+          },
+          {
+            "x": 0.04688,
+            "y": 0.96
+          },
+          {
+            "x": 0.00242,
+            "y": 0.96098
+          },
+          {
+            "x": 0.00462,
+            "y": 1
+          },
+          {
+            "x": 0.99732,
+            "y": 0.99857
+          },
+          {
+            "x": 0.99758,
+            "y": 0.96098
+          },
+          {
+            "x": 0.95312,
+            "y": 0.96
+          },
+          {
+            "x": 0.99725,
+            "y": 0.95778
+          },
+          {
+            "x": 1,
+            "y": 0.95289
+          },
+          {
+            "x": 0.99963,
+            "y": 0.00245
+          },
+          {
+            "x": 0.00138,
+            "y": 0.00065
+          }
+        ],
+        "holes": []
+      }
+    ],
+    "collision": [
+      {
+        "outer": [
+          {
+            "x": 0.00138,
+            "y": 0.95712
+          },
+          {
+            "x": 0.04688,
+            "y": 0.96
+          },
+          {
+            "x": 0.00242,
+            "y": 0.96098
+          },
+          {
+            "x": 0.00462,
+            "y": 1
+          },
+          {
+            "x": 0.99732,
+            "y": 0.99857
+          },
+          {
+            "x": 0.99758,
+            "y": 0.96098
+          },
+          {
+            "x": 0.95312,
+            "y": 0.96
+          },
+          {
+            "x": 0.99725,
+            "y": 0.95778
+          },
+          {
+            "x": 1,
+            "y": 0.95289
+          },
+          {
+            "x": 0.99963,
+            "y": 0.00245
+          },
+          {
+            "x": 0.00138,
+            "y": 0.00065
+          }
+        ],
+        "holes": []
+      }
+    ],
+    "volumes": [
+      {
+        "min_height_mm": 0.0,
+        "max_height_mm": 800.0,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.00037,
+                "y": 0.95533
+              },
+              {
+                "x": 0.99862,
+                "y": 0.95712
+              },
+              {
+                "x": 0.99963,
+                "y": 0.00245
+              },
+              {
+                "x": 0.00138,
+                "y": 0.00065
+              }
+            ],
+            "holes": []
+          }
+        ]
+      },
+      {
+        "min_height_mm": 566.317,
+        "max_height_mm": 774.5,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.00375,
+                "y": 0.96
+              },
+              {
+                "x": 0.00462,
+                "y": 1
+              },
+              {
+                "x": 0.99537,
+                "y": 1
+              },
+              {
+                "x": 0.99813,
+                "y": 0.99511
+              },
+              {
+                "x": 0.99625,
+                "y": 0.96
+              }
+            ],
+            "holes": []
+          }
+        ]
+      },
+      {
+        "min_height_mm": 591.317,
+        "max_height_mm": 739.5,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.95312,
+                "y": 0.06889
+              },
+              {
+                "x": 0.04562,
+                "y": 0.07111
+              },
+              {
+                "x": 0.04688,
+                "y": 0.96
+              },
+              {
+                "x": 0.95437,
+                "y": 0.95778
+              }
+            ],
+            "holes": []
+          }
+        ]
+      },
+      {
+        "min_height_mm": 335.021,
+        "max_height_mm": 563.317,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.00375,
+                "y": 0.96
+              },
+              {
+                "x": 0.00462,
+                "y": 1
+              },
+              {
+                "x": 0.99537,
+                "y": 1
+              },
+              {
+                "x": 0.99813,
+                "y": 0.99511
+              },
+              {
+                "x": 0.99625,
+                "y": 0.96
+              }
+            ],
+            "holes": []
+          }
+        ]
+      },
+      {
+        "min_height_mm": 360.021,
+        "max_height_mm": 528.317,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.95312,
+                "y": 0.06889
+              },
+              {
+                "x": 0.04562,
+                "y": 0.07111
+              },
+              {
+                "x": 0.04688,
+                "y": 0.96
+              },
+              {
+                "x": 0.95437,
+                "y": 0.95778
+              }
+            ],
+            "holes": []
+          }
+        ]
+      },
+      {
+        "min_height_mm": 63.5,
+        "max_height_mm": 332.021,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.00375,
+                "y": 0.96
+              },
+              {
+                "x": 0.00462,
+                "y": 1
+              },
+              {
+                "x": 0.99537,
+                "y": 1
+              },
+              {
+                "x": 0.99813,
+                "y": 0.99511
+              },
+              {
+                "x": 0.99625,
+                "y": 0.96
+              }
+            ],
+            "holes": []
+          }
+        ]
+      },
+      {
+        "min_height_mm": 88.5,
+        "max_height_mm": 297.021,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.95312,
+                "y": 0.06889
+              },
+              {
+                "x": 0.04562,
+                "y": 0.07111
+              },
+              {
+                "x": 0.04688,
+                "y": 0.96
+              },
+              {
+                "x": 0.95437,
+                "y": 0.95778
+              }
+            ],
+            "holes": []
+          }
+        ]
+      }
+    ],
+    "technical_features": [],
+    "clearance_zones": [
+      {
+        "kind": "front_access",
+        "depth_mm": 800,
+        "points": [
+          {
+            "x": 0,
+            "y": 1
+          },
+          {
+            "x": 1,
+            "y": 1
+          },
+          {
+            "x": 1,
+            "y": 2.7777777777777777
+          },
+          {
+            "x": 0,
+            "y": 2.7777777777777777
+          }
+        ]
+      }
+    ]
+  },
+  "validation_status": "approved",
+  "triangles": 2352,
+  "glb_bytes": 253276
+}

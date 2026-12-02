@@ -1,0 +1,9 @@
+{
+  "asset_id": "ac-split-wall",
+  "generation_version": "v1-40a6f0755e8f",
+  "files": {
+    "3d/model.glb": "f244459037a0701b481b3bdbe00ea0e7320ebbfb554052934fbf3d79f11accfc",
+    "validation/coordinates.png": "e0ac7cacd0fa67f0b766617d77e21f9abbeeff9633e28f74883c3a624fb4173a",
+    "2d/original/top_view_1024.webp": "78fdda65a6e1e24d9155f53288d513486b6d500805149986134c43ba9564b767"
+  }
+}

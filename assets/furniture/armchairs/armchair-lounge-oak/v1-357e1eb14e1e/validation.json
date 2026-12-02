@@ -1,0 +1,81 @@
+{
+  "asset_id": "armchair-lounge-oak",
+  "generation_version": "v1-357e1eb14e1e",
+  "status": "approved",
+  "checks": {
+    "renderer_provenance": true,
+    "dimensions": true,
+    "pivot": true,
+    "silhouettes": true,
+    "variant_geometry": true,
+    "orientation_not_mirrored": true,
+    "material": true,
+    "rotation": true,
+    "geometry_budget": true,
+    "valid_footprints": true,
+    "structural_parts_connected": true
+  },
+  "dimension_error_mm": 0.040142,
+  "pivot_error_mm": 8e-06,
+  "material_error": 0.0,
+  "coordinate_pass_max_error": 0.00439,
+  "triangles": 51998,
+  "glb_bytes": 992676,
+  "model_sha256": "ec2e4bbd463165f1d5ee52d97f50bfbc0fd1b6cf73ebf6978aef0ecccab2400c",
+  "variants": [
+    {
+      "id": "original",
+      "silhouette_iou": 0.99639,
+      "transparent_background": true,
+      "geometry_mask_sha256": "2d4cb1f2e5ad4bc7fc1e994fad8e51f26409f57ef2960e2039187d087cd501cf"
+    },
+    {
+      "id": "oat",
+      "silhouette_iou": 0.99639,
+      "transparent_background": true,
+      "geometry_mask_sha256": "2d4cb1f2e5ad4bc7fc1e994fad8e51f26409f57ef2960e2039187d087cd501cf"
+    },
+    {
+      "id": "sage",
+      "silhouette_iou": 0.99639,
+      "transparent_background": true,
+      "geometry_mask_sha256": "2d4cb1f2e5ad4bc7fc1e994fad8e51f26409f57ef2960e2039187d087cd501cf"
+    },
+    {
+      "id": "terracotta",
+      "silhouette_iou": 0.99639,
+      "transparent_background": true,
+      "geometry_mask_sha256": "2d4cb1f2e5ad4bc7fc1e994fad8e51f26409f57ef2960e2039187d087cd501cf"
+    },
+    {
+      "id": "graphite",
+      "silhouette_iou": 0.99639,
+      "transparent_background": true,
+      "geometry_mask_sha256": "2d4cb1f2e5ad4bc7fc1e994fad8e51f26409f57ef2960e2039187d087cd501cf"
+    }
+  ],
+  "rotations": [
+    {
+      "angle": 0,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 45,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 90,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 180,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 270,
+      "max_error_mm": 0.0
+    }
+  ],
+  "renderer": "Blender orthographic / transparent / no ground shadow",
+  "blender_version": "4.5.14 LTS"
+}

@@ -1,0 +1,9 @@
+{
+  "asset_id": "microwave-builtin",
+  "generation_version": "v1-252178ef4a0c",
+  "files": {
+    "3d/model.glb": "5c5032e1fc8f39f3a59c61e86638cc9b8e376bfbff7541c5a21eff8b674ff5c3",
+    "validation/coordinates.png": "8805e5fedc86ee5f0c0e6d9c3e4ae45faeec70453d47fb1a2de435dffd281486",
+    "2d/original/top_view_1024.webp": "a3fb5cd6195a8468698ad4bde400b72bb31bf6088f2032909f87e748903d9d2f"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "asset_id": "sofa-mid-century",
+  "generation_version": "v1-954dd8454296",
+  "files": {
+    "3d/model.glb": "ebd84039fd9b8f6ed4d316306909edf528a0c3a1d62fb368db1cd9b387fd968f",
+    "validation/coordinates.png": "58c7af19d4dd5c672f2a2b7f736608fe48cc7dfbb7bf962741893863b3b6295a",
+    "2d/original/top_view_1024.webp": "a58967e9653bd6d7fa5eb199dbccfef25b1136278f0e504ef3264dd55841c16f",
+    "2d/teal/top_view_1024.webp": "1b3e0b8fa9363ca1c3efd0756b16ff75a12433bfc9b88388a4e18acb30254f52",
+    "2d/rust/top_view_1024.webp": "7e4ccdc26a695354de1e1113666197d68639b925f60e6b1f086c124b899e9723",
+    "2d/grey/top_view_1024.webp": "f369d99b454f6b3dbdb85ea0718e905eae3b43f539fd7c57a82909b68c930505",
+    "2d/olive/top_view_1024.webp": "6231f30e4e694b3660066c034fc1d7f236690efe32c30f32ae236b6599d38486",
+    "2d/navy/top_view_1024.webp": "42d6ec08de204b67ac4b0fecb35d3a468d96e31cb91b797167c89fe0e9d227f3"
+  }
+}

@@ -1,0 +1,74 @@
+{
+ "asset_id": "sofa-daybed",
+ "name": "Кушетка (дейбед)",
+ "catalog_category": "Диваны",
+ "type": "sofa",
+ "type_proposed": "daybed",
+ "dimensions": {
+  "width_mm": 2010,
+  "depth_mm": 803,
+  "height_mm": 848
+ },
+ "installation": "floor",
+ "elevation_mm": 0,
+ "clearance_mm": 600,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Шалфейный бархат",
+   "color": "#7c8c74",
+   "roughness": 0.85
+  },
+  {
+   "id": "dusty_pink",
+   "name": "Пыльная роза",
+   "color": "#b88a86",
+   "roughness": 0.85
+  },
+  {
+   "id": "ink",
+   "name": "Чернильный",
+   "color": "#2c3550",
+   "roughness": 0.82
+  },
+  {
+   "id": "champagne",
+   "name": "Шампань",
+   "color": "#cdb994",
+   "roughness": 0.85
+  },
+  {
+   "id": "bordeaux",
+   "name": "Бордо",
+   "color": "#5e2430",
+   "roughness": 0.82
+  }
+ ],
+ "tags": [
+  "кушетка",
+  "софа",
+  "оттоманка",
+  "бархат",
+  "на ножках"
+ ],
+ "style": "neoclassic",
+ "description_ru": "Кушетка с наклонным изголовьем, низкой полуспинкой и валиком. Бархатная обивка, деревянная царга и наклонные ножки.",
+ "license": "CC0-1.0",
+ "sources": [
+  "polyhaven:curly_teddy_natural",
+  "polyhaven:oak_veneer_01",
+  "polyhaven:rough_linen",
+  "polyhaven:velour_velvet",
+  "procedural"
+ ],
+ "inspiration": "Daybed / chaise longue with a raked head end, a low half back, a round bolster, wooden apron and splayed legs",
+ "tris": 29532,
+ "bytes": 331776,
+ "nodes": [
+  "bolster",
+  "cushion_seat_1",
+  "frame",
+  "legs",
+  "pillow_1"
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "asset_id": "table-bar-120x60",
+ "name": "Стол барный 120×60, h 105",
+ "catalog_category": "Столы",
+ "type": "table",
+ "type_proposed": "bar-table",
+ "dimensions": {
+  "width_mm": 1200,
+  "depth_mm": 600,
+  "height_mm": 1050
+ },
+ "installation": "floor",
+ "elevation_mm": 0,
+ "clearance_mm": 700,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Дуб натуральный",
+   "color": "#b3825a",
+   "roughness": 0.55
+  },
+  {
+   "id": "walnut",
+   "name": "Орех",
+   "color": "#6b4a33",
+   "roughness": 0.5
+  },
+  {
+   "id": "white",
+   "name": "Белый матовый",
+   "color": "#ebe8e2",
+   "roughness": 0.45
+  },
+  {
+   "id": "black",
+   "name": "Чёрный",
+   "color": "#2a2826",
+   "roughness": 0.45
+  },
+  {
+   "id": "bleached",
+   "name": "Беленый дуб",
+   "color": "#d9c9ae",
+   "roughness": 0.55
+  }
+ ],
+ "tags": [
+  "барный",
+  "кухня",
+  "высота 105 см",
+  "металл"
+ ],
+ "style": "loft",
+ "description_ru": "Барный стол высотой 105 см для кухни-гостиной: толстая дубовая столешница, санные опоры из трубы, подставка для ног.",
+ "license": "CC0-1.0",
+ "sources": [
+  "polyhaven:oak_veneer_05",
+  "procedural"
+ ],
+ "inspiration": "Generic bar-height kitchen table on two tubular sled frames with a front foot rail.",
+ "tris": 1772,
+ "bytes": 246540,
+ "nodes": [],
+ "materials": [
+  "primary",
+  "metal"
+ ],
+ "pivot": "bottom_center",
+ "front": "+Z",
+ "generator": "asset_factory/catalog_v2/tables/build.py"
+}

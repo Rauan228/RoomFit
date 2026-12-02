@@ -1,0 +1,10 @@
+{
+  "asset_id": "hob-gas-60",
+  "generation_version": "v1-892f421abe4d",
+  "files": {
+    "3d/model.glb": "c224ff4ed55faed092f2b167db50b6f8eb249b7a9c795e59aa0032e0b655dcd4",
+    "validation/coordinates.png": "f2b7e345fa9c03081643003354c6f1ced749727bc2cb6d5880da5599d2e0e104",
+    "2d/original/top_view_1024.webp": "0ced250d98fb292d0a35658c2a2a50e24a8598c19bb3b5129ed12f5bb85b4572",
+    "2d/white-glass/top_view_1024.webp": "64b6684e58577f931e9955b90be6f19bc521b2ba363e6b7a141c03e33bcda460"
+  }
+}

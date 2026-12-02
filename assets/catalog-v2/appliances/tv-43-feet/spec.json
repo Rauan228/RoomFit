@@ -1,0 +1,56 @@
+{
+ "asset_id": "tv-43-feet",
+ "name": "Телевизор 43\" 4K, на ножках",
+ "catalog_category": "Техника",
+ "type": "shelf",
+ "type_proposed": "tv",
+ "dimensions": {
+  "width_mm": 967,
+  "depth_mm": 189,
+  "height_mm": 610
+ },
+ "installation": "floor",
+ "elevation_mm": 0,
+ "clearance_mm": 0,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Чёрный",
+   "color": "#1d1e20",
+   "roughness": 0.4
+  }
+ ],
+ "tags": [
+  "телевизор",
+  "43 дюйма",
+  "4K UHD",
+  "Smart TV",
+  "Samsung"
+ ],
+ "style": "modern",
+ "description_ru": "Телевизор 43\" 4K: 96,8×61×19,1 см на подставке (экран 96,8×56,1×6 см). Тонкая рамка с трёх сторон, утолщённый низ, две тонкие наклонные ножки. Ставится на тумбу.",
+ "license": "CC0-1.0",
+ "sources": [
+  "procedural"
+ ],
+ "inspiration": "Samsung Crystal UHD DU7100 43\": thin black three-side bezel, slightly deeper bottom edge, two slim angled feet inset from the ends.",
+ "tris": 1910,
+ "bytes": 39776,
+ "nodes": [
+  "screen"
+ ],
+ "reference": {
+  "brand": "Samsung",
+  "model": "UE43DU7100UXCE",
+  "url": "https://www.samsung.com/kz_ru/tvs/"
+ },
+ "mounting": "freestanding",
+ "materials": [
+  "screen",
+  "primary",
+  "standby_led",
+  "back_plastic"
+ ],
+ "notes": "",
+ "generator": "asset_factory/catalog_v2/appliances/build.py"
+}

@@ -1,0 +1,82 @@
+{
+  "asset_id": "plant-medium-stand",
+  "name": "Растение среднее на подставке",
+  "category": "decor",
+  "catalog_category": "Декор",
+  "type": "plant",
+  "dimensions": {
+    "width_mm": 416.8,
+    "depth_mm": 394.3,
+    "height_mm": 798.9
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 0,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Слоновая кость",
+      "color": "#d9d3c7",
+      "roughness": 0.5
+    },
+    {
+      "id": "black",
+      "name": "Чёрный матовый",
+      "color": "#2c2c2e",
+      "roughness": 0.6
+    },
+    {
+      "id": "terracotta",
+      "name": "Терракота",
+      "color": "#b5694a",
+      "roughness": 0.7
+    },
+    {
+      "id": "blue",
+      "name": "Синий глазурь",
+      "color": "#4a6080",
+      "roughness": 0.35
+    },
+    {
+      "id": "olive",
+      "name": "Олива",
+      "color": "#7c7d58",
+      "roughness": 0.55
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-46800b461510",
+  "tags": [
+    "растение",
+    "среднее",
+    "подставка",
+    "сингониум"
+  ],
+  "style": "mid-century",
+  "description_ru": "Сингониум в рифлёном керамическом горшке на дубовой подставке на ножках; высота около 1 м.",
+  "sources": [
+    "polyhaven:oak_veneer_01",
+    "polyhaven:plaster_grey_04",
+    "polyhaven:potted_plant_02",
+    "procedural"
+  ],
+  "nodes": [
+    "leg_0",
+    "pot",
+    "potted_plant_02_dirt",
+    "potted_plant_02_leaves"
+  ],
+  "notes": "Poly Haven foliage scaled x0.59"
+}

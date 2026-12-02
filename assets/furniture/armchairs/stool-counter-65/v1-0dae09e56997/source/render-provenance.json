@@ -1,0 +1,13 @@
+{
+  "asset_id": "stool-counter-65",
+  "generation_version": "v1-0dae09e56997",
+  "files": {
+    "3d/model.glb": "ef6392427a66c402cba1e590a2c1ae64bbd81bdc5ba19e573f20e8610377be4a",
+    "validation/coordinates.png": "bd5d3a5d1d2ee37d6806e2bba31b6bdc7409e2ab3ca68be5c56c4731ea7f6bc4",
+    "2d/original/top_view_1024.webp": "7cdc1c7ef4569c1b34fba82c05436f58b562ac5ad394e00ea2c8e499cb34a36d",
+    "2d/graphite/top_view_1024.webp": "8ff5f22e8a0dacdadd27b99edf9c0c3ab76c3c0e48bf1f18b9294cf5ef228833",
+    "2d/sage/top_view_1024.webp": "ea7a7213f5d68d8f638ee35d16fa7978079683d5d1f3d3627ad6571a5936b181",
+    "2d/terracotta/top_view_1024.webp": "68e6cbfa1f45648f5766a099cdbab69e1d0ff182030681a4264e5778bac7acca",
+    "2d/oat/top_view_1024.webp": "4abbe8c064c9bfc2c62ecb32f004c8acc0172e3f942d22251cee5fdafe19851a"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "asset_id": "armchair-egg-swivel",
+  "generation_version": "v1-c12fc2d87324",
+  "files": {
+    "3d/model.glb": "c4663749e6bcafdd869f05efc6a9f04c71c5c08f29e812f86e502a7fd5aac2d7",
+    "validation/coordinates.png": "7d681079a0101046902dbe7d7bff2672abff183346d4aecccfabb30d48800ce0",
+    "2d/original/top_view_1024.webp": "df02e0f428526527c2c524308f815eab1a6e382cd2309237074459bb89a31423",
+    "2d/camel/top_view_1024.webp": "b9f339d68f9cf17f52c93020a02d125b0dc81cee05e38138918b5168162d73d4",
+    "2d/moss/top_view_1024.webp": "6a59d318ba57878cdd681169cc0e5997612160090eca9c9dbaab0a7646e116e9",
+    "2d/blue_grey/top_view_1024.webp": "71b1466743f24e6e5fed259eed26172de878990782c20f8529e3f07c5ac46e06",
+    "2d/ink/top_view_1024.webp": "b4752d3a31558f06e805c618e034bd61e089176ab519df466718bbc2c8079765"
+  }
+}

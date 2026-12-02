@@ -1,0 +1,66 @@
+{
+ "asset_id": "washer-slim-45",
+ "name": "Стиральная машина узкая 45 см, 7 кг",
+ "catalog_category": "Техника",
+ "type": "washer",
+ "type_proposed": null,
+ "dimensions": {
+  "width_mm": 600,
+  "depth_mm": 480,
+  "height_mm": 850
+ },
+ "installation": "floor",
+ "elevation_mm": 0,
+ "clearance_mm": 900,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Белый",
+   "color": "#f4f4f2",
+   "roughness": 0.22
+  }
+ ],
+ "tags": [
+  "стиральная машина",
+  "узкая",
+  "фронтальная загрузка",
+  "7 кг",
+  "45 см",
+  "Direct Drive",
+  "LG"
+ ],
+ "style": "modern",
+ "description_ru": "Узкая стиральная машина 60×48×85 см (корпус 45,5 см) на 7 кг: чёрная тонированная дверца из закалённого стекла, хромированный селектор и сенсорный дисплей.",
+ "license": "CC0-1.0",
+ "sources": [
+  "procedural"
+ ],
+ "inspiration": "LG F2V5HS0W slim washer: flat white front, full black tinted-glass round door with a thin chrome rim, large metal-finish knob, LED display.",
+ "tris": 5184,
+ "bytes": 179408,
+ "nodes": [
+  "door"
+ ],
+ "reference": {
+  "brand": "LG",
+  "model": "F2V5HS0W",
+  "url": "https://www.lg.com/kz/washing-machines/lg-F2V5HS0W"
+ },
+ "mounting": "freestanding",
+ "materials": [
+  "chrome",
+  "door_glass",
+  "door_inner",
+  "primary",
+  "dark",
+  "panel_print",
+  "knob",
+  "disp_glass",
+  "display",
+  "bezel",
+  "bellows",
+  "drum"
+ ],
+ "notes": "",
+ "generator": "asset_factory/catalog_v2/appliances/build.py"
+}

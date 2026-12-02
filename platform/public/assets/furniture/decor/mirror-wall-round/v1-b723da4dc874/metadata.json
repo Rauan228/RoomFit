@@ -1,0 +1,303 @@
+{
+  "asset_id": "mirror-wall-round",
+  "name": "Зеркало круглое настенное Ø80",
+  "category": "decor",
+  "catalog_category": "Декор",
+  "type": "wall-shelf",
+  "dimensions": {
+    "width_mm": 800.0,
+    "depth_mm": 28.0,
+    "height_mm": 800.0
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "wall",
+  "elevation_mm": 1150,
+  "clearance_mm": 0,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Латунь",
+      "color": "#c4a06b",
+      "roughness": 0.3,
+      "top_2d": "2d/original/top_view_512.webp",
+      "top_128": "2d/original/top_view_128.webp",
+      "top_256": "2d/original/top_view_256.webp",
+      "top_1024": "2d/original/top_view_1024.webp"
+    },
+    {
+      "id": "black",
+      "name": "Чёрный",
+      "color": "#262628",
+      "roughness": 0.45,
+      "top_2d": "2d/black/top_view_512.webp",
+      "top_128": "2d/black/top_view_128.webp",
+      "top_256": "2d/black/top_view_256.webp",
+      "top_1024": "2d/black/top_view_1024.webp"
+    },
+    {
+      "id": "chrome",
+      "name": "Хром",
+      "color": "#d5d6d8",
+      "roughness": 0.12,
+      "top_2d": "2d/chrome/top_view_512.webp",
+      "top_128": "2d/chrome/top_view_128.webp",
+      "top_256": "2d/chrome/top_view_256.webp",
+      "top_1024": "2d/chrome/top_view_1024.webp"
+    },
+    {
+      "id": "white",
+      "name": "Белый",
+      "color": "#eeece8",
+      "roughness": 0.45,
+      "top_2d": "2d/white/top_view_512.webp",
+      "top_128": "2d/white/top_view_128.webp",
+      "top_256": "2d/white/top_view_256.webp",
+      "top_1024": "2d/white/top_view_1024.webp"
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-b723da4dc874",
+  "tags": [
+    "зеркало",
+    "круглое",
+    "настенное",
+    "латунь"
+  ],
+  "style": "modern",
+  "description_ru": "Круглое настенное зеркало Ø80 см в тонкой металлической раме — над консолью, комодом или раковиной.",
+  "type_proposed": "mirror",
+  "sources": [
+    "procedural"
+  ],
+  "nodes": [
+    "back",
+    "frame",
+    "glass"
+  ],
+  "assets": {
+    "model_3d": "3d/model.glb",
+    "top_2d": "2d/original/top_view_512.webp",
+    "technical_2d": "2d/technical.svg",
+    "preview": "previews/isometric.webp",
+    "comparison": "comparison.jpg"
+  },
+  "top_frame_mm": {
+    "frame_width_mm": 806.4000010490417,
+    "frame_depth_mm": 28.349999338388443
+  },
+  "footprints": {
+    "visual": [
+      {
+        "outer": [
+          {
+            "x": 0.99628,
+            "y": 0
+          },
+          {
+            "x": 0.00372,
+            "y": 0
+          },
+          {
+            "x": 0,
+            "y": 0.10762
+          },
+          {
+            "x": 0,
+            "y": 0.74938
+          },
+          {
+            "x": 0.005,
+            "y": 0.96388
+          },
+          {
+            "x": 0.01123,
+            "y": 1
+          },
+          {
+            "x": 0.98877,
+            "y": 1
+          },
+          {
+            "x": 0.99499,
+            "y": 0.96388
+          },
+          {
+            "x": 1,
+            "y": 0.74938
+          },
+          {
+            "x": 1,
+            "y": 0.10762
+          }
+        ],
+        "holes": []
+      }
+    ],
+    "collision": [
+      {
+        "outer": [
+          {
+            "x": 0.99628,
+            "y": 0
+          },
+          {
+            "x": 0.00372,
+            "y": 0
+          },
+          {
+            "x": 0,
+            "y": 0.10762
+          },
+          {
+            "x": 0,
+            "y": 0.74938
+          },
+          {
+            "x": 0.005,
+            "y": 0.96388
+          },
+          {
+            "x": 0.01123,
+            "y": 1
+          },
+          {
+            "x": 0.98877,
+            "y": 1
+          },
+          {
+            "x": 0.99499,
+            "y": 0.96388
+          },
+          {
+            "x": 1,
+            "y": 0.74938
+          },
+          {
+            "x": 1,
+            "y": 0.10762
+          }
+        ],
+        "holes": []
+      }
+    ],
+    "volumes": [
+      {
+        "min_height_mm": 6.0,
+        "max_height_mm": 794.0,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.0075,
+                "y": 0.21364
+              },
+              {
+                "x": 0.9925,
+                "y": 0.21364
+              },
+              {
+                "x": 0.9925,
+                "y": 0.00064
+              },
+              {
+                "x": 0.0075,
+                "y": 0.00064
+              }
+            ],
+            "holes": []
+          }
+        ]
+      },
+      {
+        "min_height_mm": 0.0,
+        "max_height_mm": 800.0,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.005,
+                "y": 0.96388
+              },
+              {
+                "x": 0.98877,
+                "y": 1
+              },
+              {
+                "x": 0.99499,
+                "y": 0.96388
+              },
+              {
+                "x": 1,
+                "y": 0.74938
+              },
+              {
+                "x": 1,
+                "y": 0.10762
+              },
+              {
+                "x": 0.99628,
+                "y": 0
+              },
+              {
+                "x": 0.00372,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0.10762
+              },
+              {
+                "x": 0,
+                "y": 0.74938
+              }
+            ],
+            "holes": []
+          }
+        ]
+      },
+      {
+        "min_height_mm": 14.0,
+        "max_height_mm": 786.0,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.9825,
+                "y": 0.21372
+              },
+              {
+                "x": 0.0175,
+                "y": 0.21372
+              },
+              {
+                "x": 0.0175,
+                "y": 0.42913
+              },
+              {
+                "x": 0.9825,
+                "y": 0.42913
+              }
+            ],
+            "holes": []
+          }
+        ]
+      }
+    ],
+    "technical_features": [],
+    "clearance_zones": []
+  },
+  "validation_status": "approved",
+  "triangles": 2176,
+  "glb_bytes": 18336
+}

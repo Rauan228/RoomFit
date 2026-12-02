@@ -1,0 +1,12 @@
+{
+  "asset_id": "plant-fiddle-leaf-floor",
+  "generation_version": "v1-a633250fc78a",
+  "files": {
+    "3d/model.glb": "971069b1d7f6fd77915d739df7eed81e859d30bfcee4a5fd3606862f9847e2bf",
+    "validation/coordinates.png": "471dc2e5ebe7b4b66cc031969f26b278d7184399b0592918595224d26f319fcb",
+    "2d/original/top_view_1024.webp": "95917325c4da695ba8fc37833f287d1e6388f4ebd3b3050a7de91ed555ad10f6",
+    "2d/white/top_view_1024.webp": "a6fb0038ac8e0d4bb98dcd946b80c53f4e764a6cb30a6c098d8dafe531c0533b",
+    "2d/anthracite/top_view_1024.webp": "960f27642a98ff1f700fa88123b456faabcad789e566cc8faf62a6ecbc357feb",
+    "2d/clay/top_view_1024.webp": "3198301e61df1707f744c9754ad0fbb58eb494fd8c839abc0d188bd675804024"
+  }
+}

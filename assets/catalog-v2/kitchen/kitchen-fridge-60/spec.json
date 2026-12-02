@@ -1,0 +1,67 @@
+{
+ "asset_id": "kitchen-fridge-60",
+ "name": "Холодильник 60 см с нижней морозилкой",
+ "catalog_category": "Кухня",
+ "type": "fridge",
+ "type_proposed": null,
+ "dimensions": {
+  "width_mm": 595,
+  "depth_mm": 669,
+  "height_mm": 2005
+ },
+ "installation": "floor",
+ "elevation_mm": 0,
+ "clearance_mm": 1000,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Белый",
+   "color": "#f0efeb",
+   "roughness": 0.3
+  },
+  {
+   "id": "silver",
+   "name": "Серебристый металлик",
+   "color": "#bfc0bd",
+   "roughness": 0.32
+  },
+  {
+   "id": "black",
+   "name": "Чёрный",
+   "color": "#1f2022",
+   "roughness": 0.3
+  },
+  {
+   "id": "graphite",
+   "name": "Графит",
+   "color": "#4a4d51",
+   "roughness": 0.34
+  },
+  {
+   "id": "beige",
+   "name": "Бежевый",
+   "color": "#d9cdb6",
+   "roughness": 0.34
+  }
+ ],
+ "tags": [
+  "холодильник",
+  "60 см",
+  "нижняя морозилка",
+  "No Frost"
+ ],
+ "style": "modern",
+ "description_ru": "Отдельностоящий двухкамерный холодильник 60×65×201 см с нижней морозильной камерой.",
+ "license": "CC0-1.0",
+ "sources": [
+  "polyhaven:ash_veneer",
+  "procedural"
+ ],
+ "inspiration": "generic bottom-freezer refrigerator",
+ "tris": 1472,
+ "bytes": 24496,
+ "nodes": [
+  "door_0",
+  "door_1"
+ ]
+}

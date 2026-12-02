@@ -1,0 +1,440 @@
+{
+  "asset_id": "desk-120x60",
+  "name": "Стол письменный 120×60",
+  "category": "tables",
+  "catalog_category": "Столы",
+  "type": "desk",
+  "dimensions": {
+    "width_mm": 1200.0,
+    "depth_mm": 600.0,
+    "height_mm": 750.0
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 800,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Дуб натуральный",
+      "color": "#b3825a",
+      "roughness": 0.55,
+      "top_2d": "2d/original/top_view_512.webp",
+      "top_128": "2d/original/top_view_128.webp",
+      "top_256": "2d/original/top_view_256.webp",
+      "top_1024": "2d/original/top_view_1024.webp"
+    },
+    {
+      "id": "walnut",
+      "name": "Орех",
+      "color": "#6b4a33",
+      "roughness": 0.5,
+      "top_2d": "2d/walnut/top_view_512.webp",
+      "top_128": "2d/walnut/top_view_128.webp",
+      "top_256": "2d/walnut/top_view_256.webp",
+      "top_1024": "2d/walnut/top_view_1024.webp"
+    },
+    {
+      "id": "white",
+      "name": "Белый матовый",
+      "color": "#ebe8e2",
+      "roughness": 0.45,
+      "top_2d": "2d/white/top_view_512.webp",
+      "top_128": "2d/white/top_view_128.webp",
+      "top_256": "2d/white/top_view_256.webp",
+      "top_1024": "2d/white/top_view_1024.webp"
+    },
+    {
+      "id": "black",
+      "name": "Чёрный",
+      "color": "#2a2826",
+      "roughness": 0.45,
+      "top_2d": "2d/black/top_view_512.webp",
+      "top_128": "2d/black/top_view_128.webp",
+      "top_256": "2d/black/top_view_256.webp",
+      "top_1024": "2d/black/top_view_1024.webp"
+    },
+    {
+      "id": "bleached",
+      "name": "Беленый дуб",
+      "color": "#d9c9ae",
+      "roughness": 0.55,
+      "top_2d": "2d/bleached/top_view_512.webp",
+      "top_128": "2d/bleached/top_view_128.webp",
+      "top_256": "2d/bleached/top_view_256.webp",
+      "top_1024": "2d/bleached/top_view_1024.webp"
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-1b5d64076d00",
+  "tags": [
+    "письменный",
+    "120×60",
+    "металлический каркас",
+    "ящик"
+  ],
+  "style": "loft",
+  "description_ru": "Компактный письменный стол 120×60: дубовая столешница с подрезанной кромкой, П-образные металлические опоры, тонкий центральный ящик.",
+  "sources": [
+    "polyhaven:oak_veneer_05",
+    "procedural"
+  ],
+  "nodes": [
+    "body",
+    "drawer"
+  ],
+  "assets": {
+    "model_3d": "3d/model.glb",
+    "top_2d": "2d/original/top_view_512.webp",
+    "technical_2d": "2d/technical.svg",
+    "preview": "previews/isometric.webp",
+    "comparison": "comparison.jpg"
+  },
+  "top_frame_mm": {
+    "frame_width_mm": 1209.6000909805298,
+    "frame_depth_mm": 604.8000454902649
+  },
+  "footprints": {
+    "visual": [
+      {
+        "outer": [
+          {
+            "x": 0.00089,
+            "y": 0.99333
+          },
+          {
+            "x": 0.00667,
+            "y": 1
+          },
+          {
+            "x": 0.99667,
+            "y": 0.99821
+          },
+          {
+            "x": 1,
+            "y": 0.98667
+          },
+          {
+            "x": 0.99911,
+            "y": 0.00667
+          },
+          {
+            "x": 0.99333,
+            "y": 0
+          },
+          {
+            "x": 0.00333,
+            "y": 0.00179
+          },
+          {
+            "x": 0,
+            "y": 0.01333
+          }
+        ],
+        "holes": []
+      }
+    ],
+    "collision": [
+      {
+        "outer": [
+          {
+            "x": 0.00089,
+            "y": 0.99333
+          },
+          {
+            "x": 0.00667,
+            "y": 1
+          },
+          {
+            "x": 0.99667,
+            "y": 0.99821
+          },
+          {
+            "x": 1,
+            "y": 0.98667
+          },
+          {
+            "x": 0.99911,
+            "y": 0.00667
+          },
+          {
+            "x": 0.99333,
+            "y": 0
+          },
+          {
+            "x": 0.00333,
+            "y": 0.00179
+          },
+          {
+            "x": 0,
+            "y": 0.01333
+          }
+        ],
+        "holes": []
+      }
+    ],
+    "volumes": [
+      {
+        "min_height_mm": 660.0,
+        "max_height_mm": 750.0,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.00023,
+                "y": 0.00988
+              },
+              {
+                "x": 0,
+                "y": 0.98667
+              },
+              {
+                "x": 0.00333,
+                "y": 0.99821
+              },
+              {
+                "x": 0.99333,
+                "y": 1
+              },
+              {
+                "x": 0.99911,
+                "y": 0.99333
+              },
+              {
+                "x": 1,
+                "y": 0.01333
+              },
+              {
+                "x": 0.99667,
+                "y": 0.00179
+              },
+              {
+                "x": 0.00667,
+                "y": 0
+              }
+            ],
+            "holes": []
+          }
+        ]
+      },
+      {
+        "min_height_mm": 0.0,
+        "max_height_mm": 725.0,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.92917,
+                "y": 0.945
+              },
+              {
+                "x": 0.93167,
+                "y": 0.95
+              },
+              {
+                "x": 0.96833,
+                "y": 0.95
+              },
+              {
+                "x": 0.97083,
+                "y": 0.945
+              },
+              {
+                "x": 0.97083,
+                "y": 0.055
+              },
+              {
+                "x": 0.96833,
+                "y": 0.05
+              },
+              {
+                "x": 0.93167,
+                "y": 0.05
+              },
+              {
+                "x": 0.92917,
+                "y": 0.055
+              }
+            ],
+            "holes": []
+          },
+          {
+            "outer": [
+              {
+                "x": 0.02917,
+                "y": 0.055
+              },
+              {
+                "x": 0.02917,
+                "y": 0.945
+              },
+              {
+                "x": 0.03167,
+                "y": 0.95
+              },
+              {
+                "x": 0.06833,
+                "y": 0.95
+              },
+              {
+                "x": 0.07083,
+                "y": 0.945
+              },
+              {
+                "x": 0.0705,
+                "y": 0.0525
+              },
+              {
+                "x": 0.03167,
+                "y": 0.05
+              }
+            ],
+            "holes": []
+          },
+          {
+            "outer": [
+              {
+                "x": 0.07117,
+                "y": 0.08083
+              },
+              {
+                "x": 0.92667,
+                "y": 0.08333
+              },
+              {
+                "x": 0.92917,
+                "y": 0.07833
+              },
+              {
+                "x": 0.92917,
+                "y": 0.055
+              },
+              {
+                "x": 0.92667,
+                "y": 0.05
+              },
+              {
+                "x": 0.07333,
+                "y": 0.05
+              },
+              {
+                "x": 0.07083,
+                "y": 0.055
+              }
+            ],
+            "holes": []
+          }
+        ]
+      },
+      {
+        "min_height_mm": 661.5,
+        "max_height_mm": 723.5,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.295,
+                "y": 0.86667
+              },
+              {
+                "x": 0.29292,
+                "y": 0.87083
+              },
+              {
+                "x": 0.29292,
+                "y": 0.88917
+              },
+              {
+                "x": 0.295,
+                "y": 0.89333
+              },
+              {
+                "x": 0.705,
+                "y": 0.89333
+              },
+              {
+                "x": 0.70708,
+                "y": 0.88917
+              },
+              {
+                "x": 0.70708,
+                "y": 0.87083
+              },
+              {
+                "x": 0.705,
+                "y": 0.86667
+              }
+            ],
+            "holes": []
+          }
+        ]
+      },
+      {
+        "min_height_mm": 720.5,
+        "max_height_mm": 723.5,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.43333,
+                "y": 0.91333
+              },
+              {
+                "x": 0.56583,
+                "y": 0.915
+              },
+              {
+                "x": 0.56667,
+                "y": 0.89333
+              },
+              {
+                "x": 0.43417,
+                "y": 0.89167
+              }
+            ],
+            "holes": []
+          }
+        ]
+      }
+    ],
+    "technical_features": [],
+    "clearance_zones": [
+      {
+        "kind": "front_access",
+        "depth_mm": 800,
+        "points": [
+          {
+            "x": 0,
+            "y": 1
+          },
+          {
+            "x": 1,
+            "y": 1
+          },
+          {
+            "x": 1,
+            "y": 2.333333333333333
+          },
+          {
+            "x": 0,
+            "y": 2.333333333333333
+          }
+        ]
+      }
+    ]
+  },
+  "validation_status": "approved",
+  "triangles": 2364,
+  "glb_bytes": 263088
+}

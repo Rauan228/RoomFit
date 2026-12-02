@@ -28,11 +28,27 @@ interface Report {
   checks: Record<string, boolean>;
 }
 
-const assets = Object.values(ASSET_MANIFEST) as Extra[];
+// legacy models stay in the manifest only so saved projects keep resolving
+const ORDER = [
+  "Диваны",
+  "Кровати",
+  "Кресла",
+  "Столы",
+  "Шкафы",
+  "Кухня",
+  "Ванная",
+  "Техника",
+  "Декор",
+];
+const rank = (a: AssetMetadata) =>
+  (ORDER.indexOf(a.catalog_category) + ORDER.length + 1) % (ORDER.length + 1);
+const assets = (Object.values(ASSET_MANIFEST) as Extra[])
+  .filter((a) => !(a as Extra & { legacy?: boolean }).legacy)
+  .sort((a, b) => rank(a) - rank(b));
 const url = (asset: AssetMetadata, path: string) => asset.base_url + path;
 const mm = (asset: AssetMetadata) => {
   const d = asset.dimensions;
-  return `${d.width_mm} × ${d.depth_mm} × ${d.height_mm} мм`;
+  return `${Math.round(d.width_mm)} × ${Math.round(d.depth_mm)} × ${Math.round(d.height_mm)} мм`;
 };
 const kb = (bytes: number) =>
   bytes > 1024 * 1024
@@ -337,16 +353,23 @@ export function FurnitureDetail() {
               ["back", "Сзади"],
               ["isometric", "Изометрия"],
               ["closeup", "Крупный план"],
-            ].map(([view, label]) => (
-              <figure key={view}>
-                <img
-                  src={url(asset, `previews/${view}.webp`)}
-                  alt={`${asset.name}: ${label}`}
-                  loading="lazy"
-                />
-                <figcaption>{label}</figcaption>
-              </figure>
-            ))}
+            ]
+              // catalog v2 models ship one studio preview
+              .filter(
+                ([view]) =>
+                  (asset as Extra & { generator?: string }).generator !==
+                    "catalog-v2" || view === "isometric",
+              )
+              .map(([view, label]) => (
+                <figure key={view}>
+                  <img
+                    src={url(asset, `previews/${view}.webp`)}
+                    alt={`${asset.name}: ${label}`}
+                    loading="lazy"
+                  />
+                  <figcaption>{label}</figcaption>
+                </figure>
+              ))}
           </div>
         </section>
       </main>

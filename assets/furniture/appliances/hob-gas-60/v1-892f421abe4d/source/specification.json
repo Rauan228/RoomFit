@@ -1,0 +1,70 @@
+{
+  "asset_id": "hob-gas-60",
+  "name": "Варочная панель газовая 60 см, газ на стекле",
+  "category": "appliances",
+  "catalog_category": "Техника",
+  "type": "stove",
+  "dimensions": {
+    "width_mm": 590.0,
+    "depth_mm": 520.0,
+    "height_mm": 56.8
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 874,
+  "clearance_mm": 0,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Чёрное стекло",
+      "color": "#0b0b0c",
+      "roughness": 0.04
+    },
+    {
+      "id": "white-glass",
+      "name": "Белое стекло",
+      "color": "#eeeeec",
+      "roughness": 0.05
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-892f421abe4d",
+  "tags": [
+    "варочная панель",
+    "газовая",
+    "газ на стекле",
+    "чугунные решётки",
+    "встраиваемая",
+    "60 см",
+    "Bosch"
+  ],
+  "style": "modern",
+  "description_ru": "Встраиваемая газовая панель 59×52 см на закалённом стекле: 4 конфорки, две секции чугунных решёток, ручки вдоль правого края.",
+  "type_proposed": "hob",
+  "sources": [
+    "procedural"
+  ],
+  "nodes": [],
+  "reference": {
+    "brand": "Bosch",
+    "model": "PPP6A6B20",
+    "url": "https://www.bosch-home.com/"
+  },
+  "notes": "",
+  "mounting": "built-in",
+  "cutout_mm": {
+    "width_mm": 560,
+    "depth_mm": 490
+  }
+}

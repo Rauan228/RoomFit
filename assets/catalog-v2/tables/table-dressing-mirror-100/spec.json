@@ -1,0 +1,79 @@
+{
+ "asset_id": "table-dressing-mirror-100",
+ "name": "Туалетный столик с зеркалом 100×45",
+ "catalog_category": "Столы",
+ "type": "desk",
+ "type_proposed": "dressing-table",
+ "dimensions": {
+  "width_mm": 1000,
+  "depth_mm": 458,
+  "height_mm": 1450
+ },
+ "installation": "floor",
+ "elevation_mm": 0,
+ "clearance_mm": 700,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Белый + дуб",
+   "color": "#eeeae3",
+   "roughness": 0.45
+  },
+  {
+   "id": "cream",
+   "name": "Кремовый",
+   "color": "#e6dccb",
+   "roughness": 0.45
+  },
+  {
+   "id": "sage",
+   "name": "Шалфей",
+   "color": "#a7b39f",
+   "roughness": 0.45
+  },
+  {
+   "id": "grey",
+   "name": "Серый",
+   "color": "#9c9a96",
+   "roughness": 0.45
+  },
+  {
+   "id": "black",
+   "name": "Чёрный",
+   "color": "#2a2826",
+   "roughness": 0.45
+  }
+ ],
+ "tags": [
+  "туалетный",
+  "с зеркалом",
+  "3 ящика",
+  "спальня"
+ ],
+ "style": "modern-classic",
+ "description_ru": "Туалетный столик: столешница на высоте 76 см, три ящика с латунными кнопками, арочное зеркало в дубовой раме.",
+ "license": "CC0-1.0",
+ "sources": [
+  "polyhaven:oak_veneer_03",
+  "polyhaven:oak_veneer_05",
+  "procedural"
+ ],
+ "inspiration": "Generic dressing table: painted top and drawer fronts, oak legs and aprons, arched freestanding mirror.",
+ "tris": 4792,
+ "bytes": 362840,
+ "nodes": [
+  "body",
+  "drawer_centre",
+  "drawer_left",
+  "drawer_right"
+ ],
+ "materials": [
+  "primary",
+  "frame",
+  "mirror",
+  "brass"
+ ],
+ "pivot": "bottom_center",
+ "front": "+Z",
+ "generator": "asset_factory/catalog_v2/tables/build.py"
+}

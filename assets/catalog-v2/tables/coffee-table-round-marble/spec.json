@@ -1,0 +1,71 @@
+{
+ "asset_id": "coffee-table-round-marble",
+ "name": "Стол журнальный круглый Ø80, мрамор",
+ "catalog_category": "Столы",
+ "type": "coffee",
+ "type_proposed": null,
+ "dimensions": {
+  "width_mm": 800,
+  "depth_mm": 800,
+  "height_mm": 401
+ },
+ "installation": "floor",
+ "elevation_mm": 0,
+ "clearance_mm": 450,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Мрамор белый",
+   "color": "#ece8e1",
+   "roughness": 0.18
+  },
+  {
+   "id": "grey",
+   "name": "Мрамор серый",
+   "color": "#a9a7a3",
+   "roughness": 0.2
+  },
+  {
+   "id": "black",
+   "name": "Мрамор чёрный",
+   "color": "#3a3937",
+   "roughness": 0.2
+  },
+  {
+   "id": "travertine",
+   "name": "Травертин",
+   "color": "#d8c3a2",
+   "roughness": 0.4
+  },
+  {
+   "id": "green",
+   "name": "Зелёный мрамор",
+   "color": "#5d7464",
+   "roughness": 0.2
+  }
+ ],
+ "tags": [
+  "журнальный",
+  "круглый",
+  "мрамор",
+  "металл"
+ ],
+ "style": "modern",
+ "description_ru": "Круглый журнальный столик: столешница под мрамор 20 мм на тонком латунном каркасе с двумя кольцами.",
+ "license": "CC0-1.0",
+ "sources": [
+  "procedural:marble",
+  "procedural"
+ ],
+ "inspiration": "Generic round marble-top coffee table on a slim brass rod frame with upper and lower rings.",
+ "tris": 3964,
+ "bytes": 49000,
+ "nodes": [],
+ "materials": [
+  "primary",
+  "metal"
+ ],
+ "pivot": "bottom_center",
+ "front": "+Z",
+ "generator": "asset_factory/catalog_v2/tables/build.py"
+}

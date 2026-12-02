@@ -1,0 +1,76 @@
+{
+ "asset_id": "rug-jute-round-200",
+ "name": "Ковёр круглый джутовый Ø200",
+ "catalog_category": "Декор",
+ "type": "rug",
+ "type_proposed": null,
+ "dimensions": {
+  "width_mm": 2000,
+  "depth_mm": 2000,
+  "height_mm": 12
+ },
+ "installation": "floor",
+ "elevation_mm": 0,
+ "clearance_mm": 0,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Натуральный джут",
+   "color": "#c9ac83",
+   "roughness": 1.0
+  },
+  {
+   "id": "bleached",
+   "name": "Выбеленный",
+   "color": "#ddcfb6",
+   "roughness": 1.0
+  },
+  {
+   "id": "grey",
+   "name": "Серый",
+   "color": "#9c968b",
+   "roughness": 1.0
+  },
+  {
+   "id": "dark",
+   "name": "Тёмный",
+   "color": "#6d5a45",
+   "roughness": 1.0
+  }
+ ],
+ "tags": [
+  "ковёр",
+  "круглый",
+  "джут",
+  "плетёный",
+  "Ø200"
+ ],
+ "style": "natural",
+ "description_ru": "Круглый плетёный ковёр из джута Ø200 см, спиральная коса, высота 12 мм.",
+ "license": "CC0-1.0",
+ "sources": [
+  "procedural"
+ ],
+ "inspiration": "Round braided natural-jute rug with a continuous spiral braid",
+ "tris": 14560,
+ "bytes": 528384,
+ "nodes": [
+  "rug"
+ ],
+ "pivot": "bottom_center",
+ "bounds_mm": {
+  "min": [
+   -1000,
+   0,
+   -1000
+  ],
+  "max": [
+   1000,
+   12,
+   1000
+  ]
+ },
+ "materials": [
+  "primary"
+ ]
+}

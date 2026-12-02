@@ -1,0 +1,13 @@
+{
+  "asset_id": "table-dining-extendable-140",
+  "generation_version": "v1-1ddaa21bc24f",
+  "files": {
+    "3d/model.glb": "947f4ea1143f6a8513dc71e8c6188c87673f458f597763205f573924f859647f",
+    "validation/coordinates.png": "c048e3f983a95d0e68abd86817b463de00b165ad3d0e6ac4e64d11dbeaa26a1f",
+    "2d/original/top_view_1024.webp": "7667b9c8a78d5ee0ba847bd9b6428f94f9f3eefbd17251571032f710359362c9",
+    "2d/walnut/top_view_1024.webp": "cdb40dcb708db3b1fd0c6ed763e8a82de4fb0f4f95929f695b3492712e2e80c3",
+    "2d/white/top_view_1024.webp": "d677bfbc9f6b88da94766e7e0d5bd1a985ab932d7ad412b84c5342ffbbd1197b",
+    "2d/black/top_view_1024.webp": "97f5269d49e0be7443c3d40018fde63c93bd2d9f1d66838d59cf404e9c24288a",
+    "2d/bleached/top_view_1024.webp": "ac3facb15ad4fc9350997ad0210c5fce5a8411b77618e91fb16cd7a7bf9fe7ee"
+  }
+}

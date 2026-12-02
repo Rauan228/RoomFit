@@ -1,0 +1,56 @@
+{
+ "asset_id": "soundbar",
+ "name": "Саундбар 3.1 с металлической решёткой",
+ "catalog_category": "Техника",
+ "type": "shelf",
+ "type_proposed": "soundbar",
+ "dimensions": {
+  "width_mm": 1030,
+  "depth_mm": 106,
+  "height_mm": 59
+ },
+ "installation": "floor",
+ "elevation_mm": 0,
+ "clearance_mm": 0,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Чёрный",
+   "color": "#1e1f21",
+   "roughness": 0.5
+  }
+ ],
+ "tags": [
+  "саундбар",
+  "акустика",
+  "Dolby Atmos",
+  "Samsung"
+ ],
+ "style": "modern",
+ "description_ru": "Саундбар 103×10,5×5,7 см: обтекаемый корпус с металлической перфорированной решёткой спереди, кнопки сверху, LED-индикатор справа. Сабвуфер не входит в модель.",
+ "license": "CC0-1.0",
+ "sources": [
+  "procedural"
+ ],
+ "inspiration": "Samsung HW-Q600C main bar: low rounded black body, wrap-around perforated metal grille, top buttons, small front-right LED display.",
+ "tris": 1936,
+ "bytes": 223728,
+ "nodes": [],
+ "reference": {
+  "brand": "Samsung",
+  "model": "HW-Q600C",
+  "url": "https://www.samsung.com/kz_ru/audio-video/"
+ },
+ "mounting": "freestanding",
+ "materials": [
+  "primary",
+  "grille",
+  "top_gloss",
+  "buttons",
+  "display",
+  "rubber",
+  "rubber.001"
+ ],
+ "notes": "",
+ "generator": "asset_factory/catalog_v2/appliances/build.py"
+}

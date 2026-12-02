@@ -1,0 +1,9 @@
+{
+  "asset_id": "soundbar",
+  "generation_version": "v1-7ff6716aa61c",
+  "files": {
+    "3d/model.glb": "ec55f7cba42c87a0143bbf840d4a4d4e6c0ff315956e8495be4e434a854e76b5",
+    "validation/coordinates.png": "97a074f41d6f1702f703f17cedfda248d1756244217fdd3cbf914af7e7353fd0",
+    "2d/original/top_view_1024.webp": "226cc46710f3f801b239d1e11f1cb7d33dd4b4b6914b285cf7d414d7b6a4452c"
+  }
+}

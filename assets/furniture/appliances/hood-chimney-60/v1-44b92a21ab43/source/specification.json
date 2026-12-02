@@ -1,0 +1,65 @@
+{
+  "asset_id": "hood-chimney-60",
+  "name": "Вытяжка купольная Т-образная 60 см, нерж.",
+  "category": "appliances",
+  "catalog_category": "Техника",
+  "type": "stove",
+  "dimensions": {
+    "width_mm": 599.9,
+    "depth_mm": 504.0,
+    "height_mm": 801.8
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "wall",
+  "elevation_mm": 1550,
+  "clearance_mm": 0,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Нержавеющая сталь",
+      "color": "#c9cbcd",
+      "roughness": 0.3
+    },
+    {
+      "id": "black",
+      "name": "Чёрный",
+      "color": "#222325",
+      "roughness": 0.35
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-44b92a21ab43",
+  "tags": [
+    "вытяжка",
+    "Т-образная",
+    "каминная",
+    "60 см",
+    "нержавеющая сталь",
+    "Bosch"
+  ],
+  "style": "modern",
+  "description_ru": "Настенная Т-образная вытяжка 60×50 см: плоский козырёк 5,3 см с кнопками на передней кромке, прямоугольный стальной короб (высота 63,5–96,5 см, в модели 80 см).",
+  "type_proposed": "hood",
+  "sources": [
+    "procedural"
+  ],
+  "nodes": [],
+  "reference": {
+    "brand": "Bosch",
+    "model": "DWB66DM50",
+    "url": "https://www.bosch-home.com/"
+  },
+  "notes": "",
+  "mounting": "freestanding"
+}

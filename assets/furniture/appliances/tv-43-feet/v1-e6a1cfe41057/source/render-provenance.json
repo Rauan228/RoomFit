@@ -1,0 +1,9 @@
+{
+  "asset_id": "tv-43-feet",
+  "generation_version": "v1-e6a1cfe41057",
+  "files": {
+    "3d/model.glb": "6cf3b201a5a392cd0ab7761ef95d99d4551f9c828745605c6e2268eecf704cf6",
+    "validation/coordinates.png": "6d964b3f99232a9ff0e595541a53035187229d3bb62aba20dd1f56fe9003f4e9",
+    "2d/original/top_view_1024.webp": "2a53b98cbdead1209f406407a688322f0665ab2fad3fa557f3c5fe8305cbf4e1"
+  }
+}

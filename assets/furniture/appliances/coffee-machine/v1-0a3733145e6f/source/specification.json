@@ -1,0 +1,64 @@
+{
+  "asset_id": "coffee-machine",
+  "name": "Кофемашина автоматическая с капучинатором",
+  "category": "appliances",
+  "catalog_category": "Техника",
+  "type": "kitchen",
+  "dimensions": {
+    "width_mm": 238.0,
+    "depth_mm": 430.0,
+    "height_mm": 351.0
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 900,
+  "clearance_mm": 300,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Чёрный",
+      "color": "#1b1c1e",
+      "roughness": 0.3
+    },
+    {
+      "id": "silver-black",
+      "name": "Серебристо-чёрный",
+      "color": "#8e9195",
+      "roughness": 0.3
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-0a3733145e6f",
+  "tags": [
+    "кофемашина",
+    "автоматическая",
+    "зерновая",
+    "капучинатор",
+    "De'Longhi"
+  ],
+  "style": "modern",
+  "description_ru": "Автоматическая зерновая кофемашина 23,8×43×35,1 см: высокий чёрный корпус, панель с двумя регуляторами и кнопками, регулируемый по высоте носик, капучинатор справа, поддон с решёткой.",
+  "type_proposed": "coffee-machine",
+  "sources": [
+    "procedural"
+  ],
+  "nodes": [],
+  "reference": {
+    "brand": "De'Longhi",
+    "model": "Magnifica S ECAM22.110.B",
+    "url": "https://www.delonghi.com/"
+  },
+  "notes": "",
+  "mounting": "countertop"
+}

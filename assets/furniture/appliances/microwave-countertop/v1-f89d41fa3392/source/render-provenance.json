@@ -1,0 +1,11 @@
+{
+  "asset_id": "microwave-countertop",
+  "generation_version": "v1-f89d41fa3392",
+  "files": {
+    "3d/model.glb": "12e77ee22b0973584e0bbe8b001a541942ca3c880861106b8ea2c98ef1b9f647",
+    "validation/coordinates.png": "14473619d38ddb0172b931ad049557ad8a762b9a71c46ca4e5e8be9e70236e03",
+    "2d/original/top_view_1024.webp": "5c4ee4b4c1a154ba016f2f9ad284c34621b6bb79164a7b08af5bcfee7240cd2f",
+    "2d/black/top_view_1024.webp": "37f2cd69401d06426e4b5806e7d467792847d7bd711169b35b114bdb935531fe",
+    "2d/silver/top_view_1024.webp": "c20ebfad48e2a30bc63299c8a73982d73708ad68070457fa121a18bee77e04bb"
+  }
+}

@@ -1,0 +1,75 @@
+{
+ "asset_id": "tv-55-stand",
+ "name": "Телевизор 55\" на подставке",
+ "catalog_category": "Декор",
+ "type": "shelf",
+ "type_proposed": "tv",
+ "dimensions": {
+  "width_mm": 1231,
+  "depth_mm": 240,
+  "height_mm": 780
+ },
+ "installation": "floor",
+ "elevation_mm": 0,
+ "clearance_mm": 1800,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Чёрный",
+   "color": "#2a2b2e",
+   "roughness": 0.45
+  },
+  {
+   "id": "silver",
+   "name": "Серебристый",
+   "color": "#a9abae",
+   "roughness": 0.35
+  },
+  {
+   "id": "white",
+   "name": "Белый",
+   "color": "#e9e9e7",
+   "roughness": 0.4
+  }
+ ],
+ "tags": [
+  "телевизор",
+  "55 дюймов",
+  "ТВ",
+  "на подставке"
+ ],
+ "style": "modern",
+ "description_ru": "Телевизор 55\" (123×71 см) на центральной подставке — ставится на тумбу; общая высота 78 см.",
+ "license": "CC0-1.0",
+ "sources": [
+  "procedural"
+ ],
+ "inspiration": "Generic 55-inch thin-bezel flat TV on a central pedestal stand",
+ "tris": 940,
+ "bytes": 16280,
+ "nodes": [
+  "back_box",
+  "body",
+  "screen",
+  "stand_neck",
+  "stand_plate"
+ ],
+ "pivot": "bottom_center",
+ "bounds_mm": {
+  "min": [
+   -615,
+   0,
+   -120
+  ],
+  "max": [
+   615,
+   780,
+   120
+  ]
+ },
+ "materials": [
+  "primary",
+  "screen",
+  "stand"
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "asset_id": "tv-65-wall",
+ "name": "Телевизор 65\" настенный",
+ "catalog_category": "Декор",
+ "type": "wall-shelf",
+ "type_proposed": "tv",
+ "dimensions": {
+  "width_mm": 1446,
+  "depth_mm": 84,
+  "height_mm": 830
+ },
+ "installation": "wall",
+ "elevation_mm": 900,
+ "clearance_mm": 2400,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Чёрный",
+   "color": "#2a2b2e",
+   "roughness": 0.45
+  },
+  {
+   "id": "silver",
+   "name": "Серебристый",
+   "color": "#a9abae",
+   "roughness": 0.35
+  },
+  {
+   "id": "white",
+   "name": "Белый",
+   "color": "#e9e9e7",
+   "roughness": 0.4
+  }
+ ],
+ "tags": [
+  "телевизор",
+  "65 дюймов",
+  "ТВ",
+  "настенный",
+  "кронштейн"
+ ],
+ "style": "modern",
+ "description_ru": "Телевизор 65\" (145×83 см) на плоском настенном кронштейне, глубина от стены 7 см. Низ на высоте ~90 см.",
+ "license": "CC0-1.0",
+ "sources": [
+  "procedural"
+ ],
+ "inspiration": "Generic 65-inch slim TV on a low-profile fixed wall bracket",
+ "tris": 752,
+ "bytes": 13048,
+ "nodes": [
+  "back_box",
+  "body",
+  "bracket",
+  "screen"
+ ],
+ "pivot": "wall_bottom_center",
+ "bounds_mm": {
+  "min": [
+   -723,
+   0,
+   0
+  ],
+  "max": [
+   723,
+   830,
+   84
+  ]
+ },
+ "materials": [
+  "primary",
+  "bracket",
+  "screen"
+ ]
+}

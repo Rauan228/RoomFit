@@ -1,0 +1,13 @@
+{
+  "asset_id": "stool-bar-75",
+  "generation_version": "v1-59089d9dd175",
+  "files": {
+    "3d/model.glb": "cbe965f7163cc1286b76e8422c7e3192ea56708a2b969e4aebaf6d8f8fe4557b",
+    "validation/coordinates.png": "56771e4cfdb619b1a305e76cf29b7ec4e009e53ad9111fa7bfa3edddbbe86e64",
+    "2d/original/top_view_1024.webp": "b900a8902fd4f591f362a4d096d88bb60b04c447c8129902c3745392fd17fb47",
+    "2d/black/top_view_1024.webp": "020fd8f8fc92abe285013e60476f1efe386939a455aecb629ccdd321a9b90844",
+    "2d/chocolate/top_view_1024.webp": "cc673c1d27983347ba695b3a4f4cc59f7658db1e07c3284af4a0977d14a5d0b1",
+    "2d/cream/top_view_1024.webp": "bc7c97d69ca8a060a472480944154f446589aac4e3e8412fed7a0f10e73e258a",
+    "2d/grey/top_view_1024.webp": "05b02a8402aae54164ba0920f944bf88490a14e1728066fdee96f7e7728382f2"
+  }
+}

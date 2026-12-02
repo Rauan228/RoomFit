@@ -1,0 +1,14 @@
+{
+  "asset_id": "kitchen-wall-corner-60-r",
+  "generation_version": "v1-d93f444be9ef",
+  "files": {
+    "3d/model.glb": "769949cbcb24aca621971f6848bf381daeb90b54d13d9197cdc319bdf8da1d7b",
+    "validation/coordinates.png": "f93f7a50c0e949d85bbf86f9e078525155c678063c58139265eaeb75709662db",
+    "2d/original/top_view_1024.webp": "eb9084badb760c844868e6b93cf5011ab39322c809319d506e2b3751eec26216",
+    "2d/graphite/top_view_1024.webp": "2bbe6804660793a204ae8a68c1fc67cdd5b7e96b5bea71d424cd867c1c2d13e9",
+    "2d/oak/top_view_1024.webp": "4570e004134da2c8bfb592706b6b6afadc6d3dda441f8b31232103414699720d",
+    "2d/sage/top_view_1024.webp": "5b84e6b746fa01f8fb301207119b0a07d4ba651ffa30d95cf51452eb1302c358",
+    "2d/navy/top_view_1024.webp": "36b0f9eaa1e915201a57890530cd3ed8452c658ce90d897872ec1a2babb2a095",
+    "2d/cashmere/top_view_1024.webp": "f5bee13fc09dc25cc68ae9a02097b4f1d0bf4fc77763489874a98d239abc992a"
+  }
+}

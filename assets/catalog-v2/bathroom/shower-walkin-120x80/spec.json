@@ -1,0 +1,67 @@
+{
+ "asset_id": "shower-walkin-120x80",
+ "name": "Душ walk-in 120×80 со стеклянной перегородкой",
+ "catalog_category": "Ванная",
+ "type": "bath",
+ "type_proposed": "shower",
+ "dimensions": {
+  "width_mm": 1198,
+  "depth_mm": 799,
+  "height_mm": 1995
+ },
+ "installation": "floor",
+ "elevation_mm": 0,
+ "clearance_mm": 600,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Белый камень",
+   "color": "#efeee9",
+   "roughness": 0.55
+  },
+  {
+   "id": "graphite",
+   "name": "Графит",
+   "color": "#47494c",
+   "roughness": 0.6
+  },
+  {
+   "id": "concrete",
+   "name": "Бетон",
+   "color": "#9d9b96",
+   "roughness": 0.7
+  },
+  {
+   "id": "sand",
+   "name": "Песочный",
+   "color": "#cfc2aa",
+   "roughness": 0.6
+  }
+ ],
+ "tags": [
+  "walk-in",
+  "стеклянная перегородка",
+  "тропический душ",
+  "поддон 120×80"
+ ],
+ "style": "minimal",
+ "description_ru": "Открытая душевая зона walk-in: тонкий поддон из искусственного камня 120×80 см с линейным трапом, фиксированное стекло 80 см со стабилизатором, душевая система с тропической лейкой на задней стене.",
+ "license": "CC0-1.0",
+ "sources": [
+  "procedural"
+ ],
+ "inspiration": "Generic walk-in shower: slim stone-resin tray, fixed glass screen with wall bar, exposed thermostatic shower column.",
+ "tris": 11504,
+ "bytes": 56048,
+ "nodes": [],
+ "materials": [
+  "primary",
+  "chrome",
+  "slot_dark",
+  "glass",
+  "nozzles",
+  "nozzles2"
+ ],
+ "notes": "Walk-in shower 120x80 for a back-left corner: 35 mm stone-resin tray `primary`, linear chrome drain, 80 cm fixed 8 mm glass (`glass`, alpha blend) on the left wall with stabiliser bar, exposed thermostatic column with 300 mm rain head and hand shower on the back wall.",
+ "generator": "asset_factory/catalog_v2/bathroom/build.py"
+}

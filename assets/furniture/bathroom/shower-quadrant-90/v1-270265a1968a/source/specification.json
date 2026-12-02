@@ -1,0 +1,79 @@
+{
+  "asset_id": "shower-quadrant-90",
+  "name": "Душевой уголок 90×90, четверть круга",
+  "category": "bathroom",
+  "catalog_category": "Ванная",
+  "type": "bath",
+  "dimensions": {
+    "width_mm": 898.4,
+    "depth_mm": 898.4,
+    "height_mm": 1997.0
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 600,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Хром",
+      "color": "#f0f0f0",
+      "roughness": 0.06
+    },
+    {
+      "id": "black-matte",
+      "name": "Чёрный матовый",
+      "color": "#232323",
+      "roughness": 0.45
+    },
+    {
+      "id": "brushed-gold",
+      "name": "Брашированное золото",
+      "color": "#c9a56b",
+      "roughness": 0.3
+    },
+    {
+      "id": "brushed-steel",
+      "name": "Сатин (сталь)",
+      "color": "#c4c4c1",
+      "roughness": 0.32
+    },
+    {
+      "id": "gunmetal",
+      "name": "Оружейная сталь",
+      "color": "#5a5c5f",
+      "roughness": 0.3
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-270265a1968a",
+  "tags": [
+    "душевой уголок",
+    "полукруглый",
+    "раздвижные двери",
+    "поддон",
+    "90×90"
+  ],
+  "style": "modern",
+  "description_ru": "Полукруглый душевой уголок 90×90 см (радиус 55 см): низкий акриловый поддон, прозрачное закалённое стекло, две раздвижные дверцы, хромированный профиль. Ставится в угол (стены сзади и слева).",
+  "type_proposed": "shower",
+  "sources": [
+    "procedural"
+  ],
+  "nodes": [
+    "door_left",
+    "door_right"
+  ],
+  "notes": "Quadrant shower enclosure 90x90 (R 550) for a back-left corner (walls at back and -X): low acrylic tray, 6 mm clear glass (`glass`, alpha blend), fixed side panels, two curved sliding doors `door_right` / `door_left` (origin = arc centre: rotate about Y to slide), profiles/rails/handles = `primary` (chrome by default)."
+}

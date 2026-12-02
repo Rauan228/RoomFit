@@ -1,0 +1,14 @@
+{
+  "asset_id": "sideboard-fluted",
+  "generation_version": "v1-37ad4ec609c6",
+  "files": {
+    "3d/model.glb": "3fddd42204ab1ad6231e390f690ecd80dc45f8a45e05c63aa7f80d6fbac7e221",
+    "validation/coordinates.png": "2d07d83745fab63f93a6a5b3c9309c8616df0908d6d609c74a2f0a191e816188",
+    "2d/original/top_view_1024.webp": "2e8a6aa8220806088ac9c62fd2bd3a5c4124d1f9c4f9c8be92727fb2b24e7fd8",
+    "2d/walnut/top_view_1024.webp": "eea481f7f85574cf9ab6591bef6466153d69e42740625107b5f7d301c53e777f",
+    "2d/graphite/top_view_1024.webp": "9c64f56312a9dff3871cc50bc6c0ada7f49f38af81458d65d9ae27e14aa51d80",
+    "2d/white/top_view_1024.webp": "a10019475b356454cf2a76fa994c8114f544b0571940d500dd8f298d890c6308",
+    "2d/sand/top_view_1024.webp": "8e7dfef8386aa85069aa90ea074c7afcf0c4af34081f40c618f021e1db258a84",
+    "2d/sage/top_view_1024.webp": "d4c8739e3b10016d9744f5d729f092c4ef888c828c2d1b247eb4766f2bbf4f1f"
+  }
+}

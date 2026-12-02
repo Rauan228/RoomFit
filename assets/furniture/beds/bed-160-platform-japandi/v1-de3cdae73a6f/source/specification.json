@@ -1,0 +1,81 @@
+{
+  "asset_id": "bed-160-platform-japandi",
+  "name": "Кровать-платформа низкая 160×200, японский стиль",
+  "category": "beds",
+  "catalog_category": "Кровати",
+  "type": "bed",
+  "dimensions": {
+    "width_mm": 2020.1,
+    "depth_mm": 2300.0,
+    "height_mm": 626.5
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 600,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Светлый дуб",
+      "color": "#a48a70",
+      "roughness": 0.6
+    },
+    {
+      "id": "whitewash",
+      "name": "Беленый",
+      "color": "#e6ded2",
+      "roughness": 0.6
+    },
+    {
+      "id": "walnut",
+      "name": "Орех",
+      "color": "#6a4a34",
+      "roughness": 0.55
+    },
+    {
+      "id": "black",
+      "name": "Чёрный",
+      "color": "#2b2826",
+      "roughness": 0.5
+    },
+    {
+      "id": "honey",
+      "name": "Медовый",
+      "color": "#b57f45",
+      "roughness": 0.55
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-de3cdae73a6f",
+  "tags": [
+    "двуспальная",
+    "160×200",
+    "низкая",
+    "платформа",
+    "японский стиль",
+    "дерево"
+  ],
+  "style": "japandi",
+  "description_ru": "Низкая кровать-подиум из светлого дуба в японском стиле: широкая платформа, бортик под матрас и низкое изголовье с полкой.",
+  "sources": [
+    "polyhaven:cotton_jersey",
+    "polyhaven:hessian_380",
+    "polyhaven:rough_linen",
+    "polyhaven:white_oak_veneer",
+    "procedural"
+  ],
+  "nodes": [
+    "bed"
+  ]
+}

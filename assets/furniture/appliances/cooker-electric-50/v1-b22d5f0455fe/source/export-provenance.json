@@ -1,0 +1,16 @@
+{
+  "files": {
+    "2d/technical.svg": "26112e70263193f80319708bdad0a0a1931e703777c030b75090c7690a0f59c8",
+    "2d/original/top_view_512.webp": "09039fb787d4ddb4eef2482b29bceac493e1a8a35235a3cd77d4bca2e3894b64",
+    "2d/original/top_view_256.webp": "614d3bf5a93e35c077d7cbff3f7dbb77b2a77c9784772b72653cc23c8f491cba",
+    "2d/original/top_view_128.webp": "f56ee09a2f0a8fe77b9ce10e9386a5ca1f39a225a3dba5d5230ef717e8a2d5b9",
+    "2d/original/top_view_1024.webp": "b7128ffd6ea6f93547fa773a7d8db8120418fd4046c01049eb17eed6fad292a6",
+    "2d/silver/top_view_512.webp": "c53b3e0faa7128b7b2075800ea8896bb2b62ae9d087ae541a9927132ecf77182",
+    "2d/silver/top_view_256.webp": "f8d4347c501cc295ce1521776c3c31b7f63e746db1962c4e12d3f31151a60d92",
+    "2d/silver/top_view_128.webp": "59a48ff6913830958b99c602885f1265ebf4c3a99c8d6ce78f9ffbf4f74ac769",
+    "2d/silver/top_view_1024.webp": "79d0681bb0e9b6e14f2fcf0190f5be355686e44fa5a0fbf4fa2652277f234331",
+    "3d/model.glb": "573862b38c83cd706359ea9ea3f99a0f19b8ef3a08fc6394b8b5d4a8e2e3ae9c",
+    "previews/isometric.webp": "d88581a7642afcd170877f60fe71e342c7adc7689a84a61fadeaefc402cb0642",
+    "comparison.jpg": "7fb78f9a8a54d3e1bcf4a64bf6352e9d47b7d27371bcfee605fff9cdc199c6c1"
+  }
+}

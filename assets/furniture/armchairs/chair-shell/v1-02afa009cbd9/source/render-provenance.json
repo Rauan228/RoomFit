@@ -1,0 +1,14 @@
+{
+  "asset_id": "chair-shell",
+  "generation_version": "v1-02afa009cbd9",
+  "files": {
+    "3d/model.glb": "7089753deff11f97d8e73297a2874e8efb1a4cf56069ee7099400184a14a28a0",
+    "validation/coordinates.png": "4a7200617b276efe2a6ccdd91da1272c4e97464eaca3d7d7efd9ba72b3d4c1aa",
+    "2d/original/top_view_1024.webp": "4790d8d9e78612b2912e16a02a43709387ab657896d54e77014e12cba5a6a176",
+    "2d/black/top_view_1024.webp": "2882682c0e321ce479e991fc2853bb9b2e56b176cc541b2d69521835872821bc",
+    "2d/sage/top_view_1024.webp": "4eccdbe3f5a5d8d0fa1e3b59dd8a1d726d9a35de09176ae229cb36a51e72e5e6",
+    "2d/clay/top_view_1024.webp": "f81c1f95e795f2e5e238199bcdd0c2bacc69e967a5d8d2bf34d791f460f631f0",
+    "2d/sky/top_view_1024.webp": "c00dfc7f0ad7fc70091a2ded6bd6f9712aa8bc40164a60dfd84cd9b380bc0955",
+    "2d/mustard/top_view_1024.webp": "cc32d2a171f71ea6dc029b03aa73a49e65f0f3565343f7b1aa9fc274a0d63b2c"
+  }
+}

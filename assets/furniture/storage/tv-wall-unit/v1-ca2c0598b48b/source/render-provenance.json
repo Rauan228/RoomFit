@@ -1,0 +1,14 @@
+{
+  "asset_id": "tv-wall-unit",
+  "generation_version": "v1-ca2c0598b48b",
+  "files": {
+    "3d/model.glb": "fdb664ef710a9db36374899d5be09dea7b510e598623815105f3133ed5a47835",
+    "validation/coordinates.png": "961481c50efa5fe8a0c97d2f76999ad0a7c36efacdbfe73e0bbfe6a0d4698d1e",
+    "2d/original/top_view_1024.webp": "7c441c2d609c05a2e7e5595ac0d1cebbcb6aa93d5f911713124cc6e4673c6c82",
+    "2d/white/top_view_1024.webp": "0029e1377324d4afae6e1c3b14adee195a8b2ba4bf00c1defe6f868b350f19ae",
+    "2d/graphite/top_view_1024.webp": "af9ad64eb8eb1bddef3a345ad03c5dd280f9a5f97ae47bf138c65949809dc97e",
+    "2d/sage/top_view_1024.webp": "0fdb2bcbeab3f91c5ac15095e5d7bda25c51369755068617a723d6236a97dce2",
+    "2d/cashmere/top_view_1024.webp": "10cfa4ae22a1acfcd8c1a79443ea8fbcd65b68469c1881a51bf378446c4604d1",
+    "2d/black/top_view_1024.webp": "de448f9bd519074542db7bcebf9f6656bf01169c6748ee7258b3578ee0b87a8a"
+  }
+}

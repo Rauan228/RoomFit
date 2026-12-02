@@ -1,0 +1,12 @@
+{
+  "files": {
+    "2d/technical.svg": "0ee477eac6e7909f737f5cb98d212ac9a0d29138d7f80c4383da56d8f601a567",
+    "2d/original/top_view_512.webp": "35679303388736ca1ba51625d5c0e34e379320b1369590d141453463e1e01e3c",
+    "2d/original/top_view_256.webp": "9ba61ff2621ac283ecf052504dce7cd87cee1f4ded7bf6990db38b22a1b6d480",
+    "2d/original/top_view_128.webp": "0e79a9020c75a49a84b893b72abe1b3f135ee3f9ef2e453299f8012242badad7",
+    "2d/original/top_view_1024.webp": "33c4aecd7b7c58997ce33952b0cfc564ad379f3234bbb0c6c80d47d25fb3376c",
+    "3d/model.glb": "28e3d0e75cedc3fcf4135632059a32494664a6a8e9807d50920de96cd115214d",
+    "previews/isometric.webp": "e45d55080fd122be45c4a75e56734a37681c9650b2f87eed0e2851ccf9cd3ee6",
+    "comparison.jpg": "ce1a902e2927a0019e102537b282fe171462d090a24068646e3a107bc442c6c6"
+  }
+}

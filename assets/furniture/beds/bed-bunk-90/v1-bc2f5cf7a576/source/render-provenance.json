@@ -1,0 +1,14 @@
+{
+  "asset_id": "bed-bunk-90",
+  "generation_version": "v1-bc2f5cf7a576",
+  "files": {
+    "3d/model.glb": "e32ba8924e26b72cd6202b7a360f7a8cda8e74e7da62ce30b4812bca356dfc6d",
+    "validation/coordinates.png": "0aa31af5f26d7c52c0c961fa52306e1132dbe9d01269e8d4d720deeeabae3dea",
+    "2d/original/top_view_1024.webp": "63d0135f35a716100a8edbb73365142045e8204be9078964e47027fb9199e32a",
+    "2d/whitewash/top_view_1024.webp": "df8fc601b0406066aa910901183f95e9231a6e746537d4dee022cf0567fba033",
+    "2d/walnut/top_view_1024.webp": "79574e0f437d01e1894c31b41cce5f59b86b09deafcf157dffc53319d43f5f0a",
+    "2d/black/top_view_1024.webp": "97229af5d55d149788daf7c158c19ef77e27d1da98735ecbbfbc322d31e4021f",
+    "2d/honey/top_view_1024.webp": "aee30a802fe01f78a2416423d497d8439de3d672d1aa94233465e599c35231ee",
+    "2d/white/top_view_1024.webp": "0b6c6f29b2ed01ce8139b9471643483414faaefebb4a5e2dd99568993779a194"
+  }
+}

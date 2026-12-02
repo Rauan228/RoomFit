@@ -1,0 +1,12 @@
+{
+  "asset_id": "shower-walkin-120x80",
+  "generation_version": "v1-3e5f6dcc595d",
+  "files": {
+    "3d/model.glb": "69d9bd1fa8b0f4c7e6d6c4c33c45a78cce41c048498e0b78d12d4df4ba089904",
+    "validation/coordinates.png": "f125ce2dd8ce4fd04099ab8666ac54a35dc98779d511533a74637b232d12c12f",
+    "2d/original/top_view_1024.webp": "6ca930d08bde126679440acd6d5c50310a24783f63894da29c5bcea462b9ce82",
+    "2d/graphite/top_view_1024.webp": "1db2fc11c10cfa12680923d97e55d46a5cbd96bf30885ba0aa21b6cf744d5164",
+    "2d/concrete/top_view_1024.webp": "b73bf57606ff391c28a6f7ccde9dee7691bc656177b286c882ca07b3e63a0895",
+    "2d/sand/top_view_1024.webp": "0c352d8665ddfb4884b5a302ac28bf3301011ebd42a951a532918f34951c5009"
+  }
+}

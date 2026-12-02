@@ -1,0 +1,24 @@
+{
+  "files": {
+    "2d/technical.svg": "3867acf882457d828bebb008fac7b901e59dbac474f900a1094e2b97a0112ac5",
+    "2d/original/top_view_512.webp": "11d1d6bd5a8e894c2ba2fe4dd3924bde558ea4afe05f4c09a0254767f43220bc",
+    "2d/original/top_view_256.webp": "b782730eadca6fc7fd90a8754e81c3a86a154501615e829a4de87b2d30be5728",
+    "2d/original/top_view_128.webp": "a40b2862c422ed687782e9cb99b7762479e4f696b645bf0c8a3e70ed70cc67c5",
+    "2d/original/top_view_1024.webp": "29dcee89bdeaed56872ee1dc0945d8aaf306b418bb513f1a82c4ccd9bd924ca5",
+    "2d/black/top_view_512.webp": "239d4d57a19e2121133d0ecf659e75240dcf1a112bb7f01d297adbd46a06cc8b",
+    "2d/black/top_view_256.webp": "55b22a9e6d44f32431d5707694cf60f2315c4f09dd7458715984b779b76ef636",
+    "2d/black/top_view_128.webp": "e471b1de1d5950662d5408515bf8fd226f74e096259c717103935351eec077c4",
+    "2d/black/top_view_1024.webp": "b7f5ebd14db0d969b2ca01781ea2a57e0569158277957697c8383fd47e43a724",
+    "2d/white/top_view_512.webp": "e85a1dcb3eb4f7315fbba189ac26cae939cec72d027f7300c1afbb28961b5fbe",
+    "2d/white/top_view_256.webp": "4f51127f86fe68e7a8b15a816b77caf3d9fd48608701c27c0597d1274d9e95fc",
+    "2d/white/top_view_128.webp": "8017336b0d3b176d507fac73683730fc844dcfa932e14f8c17d7192a2dd5b994",
+    "2d/white/top_view_1024.webp": "2add5ed93dc4c8725d51a934637c0d25aeecee730c60631f33106f84a6135c8b",
+    "2d/walnut/top_view_512.webp": "6ffb3f37f06cc0040e294fdfde3800bc49fc31afd091cab0d59c6e9b3c30d8f1",
+    "2d/walnut/top_view_256.webp": "876d0f84af28fe4b77760847e89904392d76959fdaba9891db2ad1a4dab526d9",
+    "2d/walnut/top_view_128.webp": "84bacd32497ae0d60dd8b417bddad36cbb9bc7c109996e3770ad3331516f18b9",
+    "2d/walnut/top_view_1024.webp": "8deaafa67291d1d75b7dbfdb5df5a8b4abce96dc2fe4be5ef3276dcd1bd3daea",
+    "3d/model.glb": "f56b0bb6cf16d851a2e92eb3acfa340c4aba7def65858339556c13a3e2ceb4de",
+    "previews/isometric.webp": "d49a825971fb78edd68e1a81ba776ef7f490d1be20aa4505823a79f7eea76db2",
+    "comparison.jpg": "c3c6c70f6a6bd28ff59d9ea6fc82978184f8c4cf78e84785f387ce6b73f7c716"
+  }
+}

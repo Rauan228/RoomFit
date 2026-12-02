@@ -1,0 +1,85 @@
+{
+  "asset_id": "sofa-daybed",
+  "name": "Кушетка (дейбед)",
+  "category": "sofas",
+  "catalog_category": "Диваны",
+  "type": "sofa",
+  "dimensions": {
+    "width_mm": 2010.1,
+    "depth_mm": 802.6,
+    "height_mm": 848.1
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 600,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Шалфейный бархат",
+      "color": "#7c8c74",
+      "roughness": 0.85
+    },
+    {
+      "id": "dusty_pink",
+      "name": "Пыльная роза",
+      "color": "#b88a86",
+      "roughness": 0.85
+    },
+    {
+      "id": "ink",
+      "name": "Чернильный",
+      "color": "#2c3550",
+      "roughness": 0.82
+    },
+    {
+      "id": "champagne",
+      "name": "Шампань",
+      "color": "#cdb994",
+      "roughness": 0.85
+    },
+    {
+      "id": "bordeaux",
+      "name": "Бордо",
+      "color": "#5e2430",
+      "roughness": 0.82
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-1064a860b6f9",
+  "tags": [
+    "кушетка",
+    "софа",
+    "оттоманка",
+    "бархат",
+    "на ножках"
+  ],
+  "style": "neoclassic",
+  "description_ru": "Кушетка с наклонным изголовьем, низкой полуспинкой и валиком. Бархатная обивка, деревянная царга и наклонные ножки.",
+  "type_proposed": "daybed",
+  "sources": [
+    "polyhaven:curly_teddy_natural",
+    "polyhaven:oak_veneer_01",
+    "polyhaven:rough_linen",
+    "polyhaven:velour_velvet",
+    "procedural"
+  ],
+  "nodes": [
+    "bolster",
+    "cushion_seat_1",
+    "frame",
+    "legs",
+    "pillow_1"
+  ]
+}

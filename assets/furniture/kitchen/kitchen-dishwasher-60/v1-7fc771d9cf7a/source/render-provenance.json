@@ -1,0 +1,14 @@
+{
+  "asset_id": "kitchen-dishwasher-60",
+  "generation_version": "v1-7fc771d9cf7a",
+  "files": {
+    "3d/model.glb": "5c0680fcd07bb964484c4b4fd1c8a9b221cf4afb356d394653775f91d840f650",
+    "validation/coordinates.png": "d57e94448ad778a98aa2e3ac52b98fa4aa87c53a5b69458fb7479717d9340cb3",
+    "2d/original/top_view_1024.webp": "54e16744fd05f94a6bc117eb6a1f4ec0d21734702690c7db3600e9e80fb61d34",
+    "2d/graphite/top_view_1024.webp": "7680847f2c6db17a1c40624d020ab36ee02365bf378d5c196f60b8a490577a5b",
+    "2d/oak/top_view_1024.webp": "e4e87b6ebdb8c309a23742fd24b153424c56b688ccc30d7633c291f9aff1ff11",
+    "2d/sage/top_view_1024.webp": "b3ce1925b13099a0f1a257b07cd63840e249153c6ff0e464b966123910c1eb8b",
+    "2d/navy/top_view_1024.webp": "02c2e84dac6305c1633559f24b25d9bf4b941cd419c5550e59a308313488d808",
+    "2d/cashmere/top_view_1024.webp": "b1547252727edfc37a059403c57051612672a21929bbbe41b4a585f6daea4de4"
+  }
+}

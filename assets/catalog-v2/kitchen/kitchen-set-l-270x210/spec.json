@@ -1,0 +1,90 @@
+{
+ "asset_id": "kitchen-set-l-270x210",
+ "name": "Кухня угловая 270×210 см (гарнитур)",
+ "catalog_category": "Кухня",
+ "type": "kitchen",
+ "type_proposed": "kitchen-set",
+ "dimensions": {
+  "width_mm": 2700,
+  "depth_mm": 2100,
+  "height_mm": 2400
+ },
+ "installation": "floor",
+ "elevation_mm": 0,
+ "clearance_mm": 1000,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Графит",
+   "color": "#45484c",
+   "roughness": 0.58
+  },
+  {
+   "id": "white",
+   "name": "Белый матовый",
+   "color": "#ebe9e3",
+   "roughness": 0.62
+  },
+  {
+   "id": "oak",
+   "name": "Дуб натуральный",
+   "color": "#b48a5e",
+   "roughness": 0.66
+  },
+  {
+   "id": "sage",
+   "name": "Шалфей",
+   "color": "#9aa58c",
+   "roughness": 0.6
+  },
+  {
+   "id": "navy",
+   "name": "Тёмно-синий",
+   "color": "#2f3c52",
+   "roughness": 0.55
+  },
+  {
+   "id": "cashmere",
+   "name": "Кашемир",
+   "color": "#cfc3b1",
+   "roughness": 0.6
+  }
+ ],
+ "tags": [
+  "гарнитур",
+  "угловая",
+  "Г-образная",
+  "без ручек"
+ ],
+ "style": "modern",
+ "description_ru": "Г-образный гарнитур 2,7×2,1 м без ручек (профиль Gola): угловой модуль, мойка 80, посудомойка, плита, ящики; узел `wall_cabinets` можно скрыть.",
+ "license": "CC0-1.0",
+ "sources": [
+  "polyhaven:ash_veneer",
+  "polyhaven:oak_veneer_01",
+  "procedural"
+ ],
+ "inspiration": "generic handleless L-shaped kitchen",
+ "tris": 21118,
+ "bytes": 558400,
+ "nodes": [
+  "door_b0_0",
+  "door_b0_1",
+  "door_b1_0",
+  "door_b2_0",
+  "door_c_0",
+  "door_c_1",
+  "door_w0_0",
+  "door_w1_0",
+  "door_w1_1",
+  "door_w2_0",
+  "door_wc_0",
+  "door_wc_1",
+  "door_wl_0",
+  "drawer_l0_0",
+  "drawer_l1_0",
+  "drawer_l1_1",
+  "drawer_l1_2",
+  "wall_cabinets"
+ ]
+}

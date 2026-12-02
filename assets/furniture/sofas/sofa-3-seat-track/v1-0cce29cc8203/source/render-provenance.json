@@ -1,0 +1,14 @@
+{
+  "asset_id": "sofa-3-seat-track",
+  "generation_version": "v1-0cce29cc8203",
+  "files": {
+    "3d/model.glb": "16b154fb4355c2fdbb1526347232dda733ffb5f622f2a938f0275f432ed7aed9",
+    "validation/coordinates.png": "e07d6fc6e55c68a8f6eab76a8877fbf0de8bee324a95f362d8c91693e364949a",
+    "2d/original/top_view_1024.webp": "46da3a285f901fdd256f805fe6a3842b2185dfee6404c526a5e203472e216b78",
+    "2d/greige/top_view_1024.webp": "68727c365ccde96cfe8883c7d4e24b4438df09fdfe04cccecb78b0cc206cee44",
+    "2d/olive/top_view_1024.webp": "a31df0c8fdd94bf39a5cece76004e0bcde3a284e81d2690204470fe0149b14df",
+    "2d/graphite/top_view_1024.webp": "ed7fc58a4ae1578df89485c346b0e24b69f3e5adbef1dd14a7a1d63595954d62",
+    "2d/cream/top_view_1024.webp": "7c25e2c03c33ce34bb3cbb4fb8c9b43299abc5a3bd6afa942f555702b4c84d22",
+    "2d/cognac/top_view_1024.webp": "8552c3064edf450ea0b730e220e462ca3f5257e9e24f382885fb2cd49b89833f"
+  }
+}

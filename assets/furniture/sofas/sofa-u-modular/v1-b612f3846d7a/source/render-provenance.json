@@ -1,0 +1,14 @@
+{
+  "asset_id": "sofa-u-modular",
+  "generation_version": "v1-b612f3846d7a",
+  "files": {
+    "3d/model.glb": "1e61933c03b0a89ed9df9ced80265bbfe60ada17eb6fbcdb6d611600baa385fd",
+    "validation/coordinates.png": "f10a9fa0528e835d543846cc48a8ce15a9bb1998e292212f009903d7646bb94a",
+    "2d/original/top_view_1024.webp": "cdc9a76492266cb1e8979eade1e68b7c0993f66b6a00df07d1e00f0acd274c6c",
+    "2d/ivory/top_view_1024.webp": "3178e4b79d0f5e20fcf4af34876fc60a878d2119ac6ef5f2e9071eca3bf4f967",
+    "2d/taupe/top_view_1024.webp": "8bf02f55a7cc3d5de148a922d54aeec15309a0ad15c2defd2ca564e14a99dc1c",
+    "2d/charcoal/top_view_1024.webp": "b7ea67103c8b9161e80887f79e8aff356bb694c03198783aaa477b7ae8e47c1b",
+    "2d/clay/top_view_1024.webp": "51e2520df2f28acd98c1698a828c7405422d47b9b065e1e1bad2c3a4c7e17136",
+    "2d/sage/top_view_1024.webp": "fc2307640d5c57d5fd26aaf54f23573412f24f4503f88847bfad45567c020f63"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "asset_id": "lamp-table-ceramic",
+  "generation_version": "v1-f0b2efaa363b",
+  "files": {
+    "3d/model.glb": "87a8444986d80f2193a83698cc6e6a6eb522b45190ad62833f22dba2cd674796",
+    "validation/coordinates.png": "956f3e2aa4241533d04c605eb93620c91167840d4d12e46f2356957fab0c7c4d",
+    "2d/original/top_view_1024.webp": "61c478bbad13619735dfd110ea75820ee51d5543fe9cf26fe97e76f5dcde6f33",
+    "2d/sage/top_view_1024.webp": "5ccab8736a159970dc1f06209c9c10ab53f74289bdfa957b4867eef7c117ab11",
+    "2d/terracotta/top_view_1024.webp": "97f83a3ad8ef00ebbd70d66ba4337ce5bef04991b9880d6b33e4e8a0fa6d70b6",
+    "2d/black/top_view_1024.webp": "f4133d559a7b8d0366368d34c5c04397fd84ae122ab72d08f292548e9b779ceb",
+    "2d/blue/top_view_1024.webp": "53aa46d56474a38c0c7642be223341561af3cab58e0f59bc2ecc96a185aca0ae"
+  }
+}

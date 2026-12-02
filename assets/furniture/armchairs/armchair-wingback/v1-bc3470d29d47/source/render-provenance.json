@@ -1,0 +1,14 @@
+{
+  "asset_id": "armchair-wingback",
+  "generation_version": "v1-bc3470d29d47",
+  "files": {
+    "3d/model.glb": "cc801fa45def4d7f1a13416e2fbf93e7f71839744b8a09d95b6e76e179f742d8",
+    "validation/coordinates.png": "78aa4f67052f9e44a597cfd794d35a9dfe4e65b2de90a296abb8933fbcfd9d23",
+    "2d/original/top_view_1024.webp": "d11c8c94a3903e16170b585b1cb8c69918c0ef97f77db6493b3466ef5aae2735",
+    "2d/mustard/top_view_1024.webp": "f5252ea2145b5d66cf99fb3944d3a1fdfd98c1d3718f08cdfaf4368027cae3da",
+    "2d/dusty_rose/top_view_1024.webp": "6c6ba028e5c5e4e67cbd28a244bc7829b7b81efffc3bcfbaf954e4317107b5b9",
+    "2d/navy/top_view_1024.webp": "84678f516c054e4ba8b72624af3f5347580715f150bd5c44eca9671bb099619a",
+    "2d/grey/top_view_1024.webp": "2b1d4817965bf6a9b05558d808b1dbbdbb75df6994802b8dfdb6f59b11f2030c",
+    "2d/rust/top_view_1024.webp": "808751ec23403c73ca2996b0970046fd41545391f541f0350f6c9381d2c70a19"
+  }
+}

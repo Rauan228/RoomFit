@@ -1,0 +1,14 @@
+{
+  "asset_id": "bed-kids-house-80",
+  "generation_version": "v1-54f5aa387637",
+  "files": {
+    "3d/model.glb": "c0e90474431cbcd1191411c6bdea2ee422d458053fd9a498857e3a0fd597fc83",
+    "validation/coordinates.png": "98710340c322b62aeca3cf7c7d85b877f9dfda03601fc895fcaa958fc6f76ffe",
+    "2d/original/top_view_1024.webp": "7006580ff71558fc3284631f3f9409a49dfd139bf3224996afe8b2758ed04333",
+    "2d/natural/top_view_1024.webp": "b7a6fc77117028c0bbea7ba1cd26b8b0e483082912231443583a2d69c8212a4b",
+    "2d/grey/top_view_1024.webp": "07e7bc37c261d946e2e65f86cb4ffcd25b8c15520a2c2a9dac18027f8432d7bf",
+    "2d/sage/top_view_1024.webp": "7b698cbd4c20ff294533b36794d57cb3391305b04b9cc0e57129300d8eff2d0d",
+    "2d/pink/top_view_1024.webp": "4f74f78b77aa965fd7d75d1fd1df944e23a50644c598d7ce06153664ba25e0da",
+    "2d/walnut/top_view_1024.webp": "9ad0b6093eaf08a3fd1acc9e1fc1a2b388feae1b4e2e70483e9f4ec98ff9c661"
+  }
+}

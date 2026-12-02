@@ -1,0 +1,86 @@
+{
+  "asset_id": "curtains-linen-pair",
+  "name": "Шторы льняные на карнизе (пара)",
+  "category": "decor",
+  "catalog_category": "Декор",
+  "type": "wall-shelf",
+  "dimensions": {
+    "width_mm": 3000,
+    "depth_mm": 165.6,
+    "height_mm": 2652.0
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "wall",
+  "elevation_mm": 0,
+  "clearance_mm": 0,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Натуральный лён",
+      "color": "#e2d8c6",
+      "roughness": 0.95
+    },
+    {
+      "id": "white",
+      "name": "Белый",
+      "color": "#f1eee8",
+      "roughness": 0.95
+    },
+    {
+      "id": "grey",
+      "name": "Серый",
+      "color": "#a7a59f",
+      "roughness": 0.95
+    },
+    {
+      "id": "sage",
+      "name": "Шалфей",
+      "color": "#a2ab94",
+      "roughness": 0.95
+    },
+    {
+      "id": "terracotta",
+      "name": "Терракота",
+      "color": "#bc8a6c",
+      "roughness": 0.95
+    },
+    {
+      "id": "navy",
+      "name": "Тёмно-синий",
+      "color": "#3e4a5e",
+      "roughness": 0.95
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-f94375695b01",
+  "tags": [
+    "шторы",
+    "лён",
+    "карниз",
+    "пара",
+    "на кольцах"
+  ],
+  "style": "scandinavian",
+  "description_ru": "Пара льняных штор 270 см на кольцах и металлическом карнизе 3 м; полотна раздвинуты, мягкие волны складок, низ в 1 см от пола.",
+  "type_proposed": "curtains",
+  "sources": [
+    "polyhaven:rough_linen",
+    "procedural"
+  ],
+  "nodes": [
+    "curtain_left",
+    "curtain_right",
+    "rod"
+  ]
+}

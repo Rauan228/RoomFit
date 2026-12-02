@@ -1,0 +1,81 @@
+{
+  "asset_id": "table-tv-stand-160",
+  "name": "Тумба под ТВ 160×40, 4 ящика",
+  "category": "tables",
+  "catalog_category": "Столы",
+  "type": "table",
+  "dimensions": {
+    "width_mm": 1600.0,
+    "depth_mm": 426.5,
+    "height_mm": 501.5
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 1000,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Дуб натуральный",
+      "color": "#b3825a",
+      "roughness": 0.55
+    },
+    {
+      "id": "walnut",
+      "name": "Орех",
+      "color": "#6b4a33",
+      "roughness": 0.5
+    },
+    {
+      "id": "white",
+      "name": "Белый матовый",
+      "color": "#ebe8e2",
+      "roughness": 0.45
+    },
+    {
+      "id": "black",
+      "name": "Чёрный",
+      "color": "#2a2826",
+      "roughness": 0.45
+    },
+    {
+      "id": "bleached",
+      "name": "Беленый дуб",
+      "color": "#d9c9ae",
+      "roughness": 0.55
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-6cb68ea4c4a0",
+  "tags": [
+    "ТВ-тумба",
+    "низкая",
+    "4 ящика",
+    "открытая ниша"
+  ],
+  "style": "mid-century",
+  "description_ru": "Низкая медиа-консоль 160 см: по два ящика слева и справа, открытая ниша с полкой под технику, ножки-конусы.",
+  "type_proposed": "tv-stand",
+  "sources": [
+    "polyhaven:oak_veneer_05",
+    "procedural"
+  ],
+  "nodes": [
+    "body",
+    "drawer_left_0",
+    "drawer_left_1",
+    "drawer_right_0",
+    "drawer_right_1"
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "asset_id": "tv-55-feet",
+  "name": "Телевизор 55\" 4K, на ножках-полумесяцах",
+  "category": "appliances",
+  "catalog_category": "Техника",
+  "type": "shelf",
+  "dimensions": {
+    "width_mm": 1235.0,
+    "depth_mm": 231.0,
+    "height_mm": 776.0
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 0,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Тёмно-синий графит",
+      "color": "#24272d",
+      "roughness": 0.38
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-80bbf064a0f2",
+  "tags": [
+    "телевизор",
+    "55 дюймов",
+    "4K UHD",
+    "Smart TV",
+    "LG"
+  ],
+  "style": "modern",
+  "description_ru": "Телевизор 55\" 4K: 123,5×77,6×23,1 см на подставке (экран 123,5×71,5×5,8 см), узкая рамка, две ножки-полумесяца у краёв. Ставится на тумбу.",
+  "type_proposed": "tv",
+  "sources": [
+    "procedural"
+  ],
+  "nodes": [
+    "screen"
+  ],
+  "reference": {
+    "brand": "LG",
+    "model": "55UT80006LA",
+    "url": "https://www.lg.com/uk/tvs-soundbars/4k-uhd-tvs/55ut80006la/"
+  },
+  "notes": "",
+  "mounting": "freestanding"
+}

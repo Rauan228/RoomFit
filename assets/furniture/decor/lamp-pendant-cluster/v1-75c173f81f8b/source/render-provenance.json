@@ -1,0 +1,12 @@
+{
+  "asset_id": "lamp-pendant-cluster",
+  "generation_version": "v1-75c173f81f8b",
+  "files": {
+    "3d/model.glb": "037ec5e3ad2b0d25f5f1c727275afcd174702da818a5c9e474a2185c9c11daab",
+    "validation/coordinates.png": "f2be4ee9a97fec05c0255c29ba72049b4e0aeaa6cd910c5f7a9e72a201c3308e",
+    "2d/original/top_view_1024.webp": "f330262b617f0c36573db4e4c8e6a4aba16a6d3e588001cc1aee1f1a8588c234",
+    "2d/black/top_view_1024.webp": "860aeb4cae6042aa2205f75b70ea70a964fbce3262bb6ddb27730ecbce80bf20",
+    "2d/chrome/top_view_1024.webp": "90bdec0dd9083e8208d588e45904e4fc631a2ec2868fc90a5a456b4d199d17eb",
+    "2d/white/top_view_1024.webp": "c12686b2d051e7a96a990f0ba7d9b8ea48118a0b075bce3c11798968108ad301"
+  }
+}

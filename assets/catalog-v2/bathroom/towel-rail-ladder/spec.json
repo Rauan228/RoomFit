@@ -1,0 +1,70 @@
+{
+ "asset_id": "towel-rail-ladder",
+ "name": "Полотенцесушитель-лесенка 50×80",
+ "catalog_category": "Ванная",
+ "type": "wall-shelf",
+ "type_proposed": "towel-rail",
+ "dimensions": {
+  "width_mm": 552,
+  "depth_mm": 122,
+  "height_mm": 800
+ },
+ "installation": "wall",
+ "elevation_mm": 900,
+ "clearance_mm": 300,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Хром",
+   "color": "#f0f0f0",
+   "roughness": 0.06
+  },
+  {
+   "id": "black-matte",
+   "name": "Чёрный матовый",
+   "color": "#232323",
+   "roughness": 0.45
+  },
+  {
+   "id": "brushed-gold",
+   "name": "Брашированное золото",
+   "color": "#c9a56b",
+   "roughness": 0.3
+  },
+  {
+   "id": "brushed-steel",
+   "name": "Сатин (сталь)",
+   "color": "#c4c4c1",
+   "roughness": 0.32
+  },
+  {
+   "id": "gunmetal",
+   "name": "Оружейная сталь",
+   "color": "#5a5c5f",
+   "roughness": 0.3
+  }
+ ],
+ "tags": [
+  "полотенцесушитель",
+  "лесенка",
+  "50×80",
+  "настенный"
+ ],
+ "style": "modern",
+ "description_ru": "Настенный полотенцесушитель-лесенка 50×80 см (межосевое 500 мм) с шестью перекладинами и вафельным полотенцем.",
+ "license": "CC0-1.0",
+ "sources": [
+  "polyhaven:waffle_pique_cotton",
+  "procedural"
+ ],
+ "inspiration": "Generic ladder towel warmer, round tubes, concealed wall brackets.",
+ "tris": 26744,
+ "bytes": 271688,
+ "nodes": [],
+ "materials": [
+  "primary",
+  "towel"
+ ],
+ "notes": "Ladder towel warmer 50x80 (centres 500 mm): round tubes, six rungs, four wall brackets with roses (`primary`, chrome by default), waffle towel `towel` folded over a rung. Pivot = bottom centre of the back face (wall); recommended bottom at 900 mm.",
+ "generator": "asset_factory/catalog_v2/bathroom/build.py"
+}

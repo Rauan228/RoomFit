@@ -1,0 +1,63 @@
+{
+  "asset_id": "robot-vacuum",
+  "name": "Робот-пылесос с лидаром",
+  "category": "appliances",
+  "catalog_category": "Техника",
+  "type": "lamp",
+  "dimensions": {
+    "width_mm": 350.6,
+    "depth_mm": 352.0,
+    "height_mm": 94.5
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 0,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Белый",
+      "color": "#f3f3f1",
+      "roughness": 0.2
+    },
+    {
+      "id": "black",
+      "name": "Чёрный",
+      "color": "#1d1e20",
+      "roughness": 0.22
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-c6c4c45c6274",
+  "tags": [
+    "робот-пылесос",
+    "лидар",
+    "влажная уборка",
+    "Xiaomi"
+  ],
+  "style": "minimal",
+  "description_ru": "Робот-пылесос Ø35×9,45 см: глянцевая крышка, лидарная башенка, передний бампер, две кнопки, боковая щётка.",
+  "type_proposed": "robot-vacuum",
+  "sources": [
+    "procedural"
+  ],
+  "nodes": [],
+  "reference": {
+    "brand": "Xiaomi",
+    "model": "Robot Vacuum S10 (B106GL)",
+    "url": "https://www.mi.com/my/product/xiaomi-robot-vacuum-s10/specs"
+  },
+  "notes": "",
+  "mounting": "freestanding"
+}

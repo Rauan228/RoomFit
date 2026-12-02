@@ -1,0 +1,73 @@
+{
+ "asset_id": "kitchen-base-60",
+ "name": "Нижний шкаф 60 см, ящик + дверца",
+ "catalog_category": "Кухня",
+ "type": "kitchen",
+ "type_proposed": "kitchen-base-cabinet",
+ "dimensions": {
+  "width_mm": 600,
+  "depth_mm": 600,
+  "height_mm": 870
+ },
+ "installation": "floor",
+ "elevation_mm": 0,
+ "clearance_mm": 1000,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Белый матовый",
+   "color": "#ebe9e3",
+   "roughness": 0.62
+  },
+  {
+   "id": "graphite",
+   "name": "Графит",
+   "color": "#45484c",
+   "roughness": 0.58
+  },
+  {
+   "id": "oak",
+   "name": "Дуб натуральный",
+   "color": "#b48a5e",
+   "roughness": 0.66
+  },
+  {
+   "id": "sage",
+   "name": "Шалфей",
+   "color": "#9aa58c",
+   "roughness": 0.6
+  },
+  {
+   "id": "navy",
+   "name": "Тёмно-синий",
+   "color": "#2f3c52",
+   "roughness": 0.55
+  },
+  {
+   "id": "cashmere",
+   "name": "Кашемир",
+   "color": "#cfc3b1",
+   "roughness": 0.6
+  }
+ ],
+ "tags": [
+  "нижний модуль",
+  "60 см",
+  "ящик",
+  "дверца"
+ ],
+ "style": "modern",
+ "description_ru": "Самый ходовой модуль 60 см: выдвижной ящик сверху и распашная дверца, столешница 38 мм.",
+ "license": "CC0-1.0",
+ "sources": [
+  "polyhaven:ash_veneer",
+  "procedural"
+ ],
+ "inspiration": "generic modular base cabinet with top drawer",
+ "tris": 1116,
+ "bytes": 237824,
+ "nodes": [
+  "door_0",
+  "drawer_0"
+ ]
+}

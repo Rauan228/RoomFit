@@ -1,0 +1,12 @@
+{
+  "asset_id": "mirror-floor-arch",
+  "generation_version": "v1-f13be3431307",
+  "files": {
+    "3d/model.glb": "70367533398bd18bfb8001b8e2eaee8db3a57b83b85bfdc824cd040bf3de351a",
+    "validation/coordinates.png": "a0f3342841c69794b7b14df09e9be08a75a5a4ba73490d1c6f9874e5ba0d2d35",
+    "2d/original/top_view_1024.webp": "21bd8aabe7678ca4167f6472d374ab0b85888ad17b0b5e2377009b1326c2e060",
+    "2d/black/top_view_1024.webp": "5cb6f6cd8585f69e671732ab735af37d48bda2e77401e04c30ab90611c597d25",
+    "2d/white/top_view_1024.webp": "02dd3857242f61550a031efe2c4183d6aa9305b2be724c3d69d484da626942d9",
+    "2d/walnut/top_view_1024.webp": "e17cdf8f56bfac6d216309b888b70fc974b60becbe6f7efc5fb132cfb2fcdad5"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "asset_id": "chair-dining-upholstered",
+  "generation_version": "v1-df6ff0f6c55e",
+  "files": {
+    "3d/model.glb": "f68e39887ce0ae810d810d8d5c99fcf9c23da4a2f8bd13dba1950e26e973362a",
+    "validation/coordinates.png": "1373fbe1c84f7251cd5d2418a152e65e3f44a6c50c3c571db2fcde51d7c3b9a2",
+    "2d/navy/top_view_1024.webp": "01ba826253b1a34eeec9b5b9cff4d01f8531be2fa6806c9e1d681bc7af6e042d",
+    "2d/grey/top_view_1024.webp": "76f2073e78f245dd811b2f180eb292dc5cfeadaa4de5296541f1930853c85c08",
+    "2d/mustard/top_view_1024.webp": "0eed90ebe3bc64e76399d5eb3f010d63d27b8097e863cb9130442b7a6631af62",
+    "2d/dusty_rose/top_view_1024.webp": "110628c4ca56fd00813e699fffd5463dd3560af9ff339eb2c0dae59261d344b0",
+    "2d/original/top_view_1024.webp": "5b0986c30fa7d1759a10f3524e13584b2546377c2a770d370e5b6ee9f3148975"
+  }
+}

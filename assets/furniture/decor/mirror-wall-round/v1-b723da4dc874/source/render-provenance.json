@@ -1,0 +1,12 @@
+{
+  "asset_id": "mirror-wall-round",
+  "generation_version": "v1-b723da4dc874",
+  "files": {
+    "3d/model.glb": "65c5df7f7710f41d74abd293599eb0f40df35ebd8e39f256345ab086fc3cd079",
+    "validation/coordinates.png": "6e9391abc40aca2e6ab0290f466eab678286d89c0ce1507fa04429d5855e2b6e",
+    "2d/original/top_view_1024.webp": "d72478bd18388b0acb884dac55c14e26b81f8536b393f218204312fc1135fd0d",
+    "2d/black/top_view_1024.webp": "17231fa1ff95c2969ca56ac13465ad0b0e7cad8eafa968af684ee9b4fc2fbe62",
+    "2d/chrome/top_view_1024.webp": "2c56ce5023ad62e529f79a00a7ebc9400fc518dffe3ec510ff1ffde3f7a13425",
+    "2d/white/top_view_1024.webp": "a6d2e1253d2fffea311bdd61465b182909173de618057e77a0c94613aa8bff27"
+  }
+}

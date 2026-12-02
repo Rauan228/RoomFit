@@ -1,0 +1,13 @@
+{
+  "asset_id": "bed-160-platform-japandi",
+  "generation_version": "v1-de3cdae73a6f",
+  "files": {
+    "3d/model.glb": "537d2ba85d85ae9a6d5b8b8afa425d7a7863e8ee6b9e8c06545acec8ab0e29b1",
+    "validation/coordinates.png": "c6bb09e0bcfd474eecdfafd85eb0d08c32638396da5e19356644a9e54f8af695",
+    "2d/original/top_view_1024.webp": "857879dad5edeaf6ae8e3f9e09fe2286d44362c290687ed818d3ebaff4276ceb",
+    "2d/whitewash/top_view_1024.webp": "4e2d414b8b3da48a65fda0e38a8a452cc704a318becd316936a29e65854fd14b",
+    "2d/walnut/top_view_1024.webp": "47cec5fee814fefbe1ec32c8fcf87ff80aa8fd6fe98d3000e8c9cfc814dcca59",
+    "2d/black/top_view_1024.webp": "c10fbf9bdead6640c6fe1a73c622cb8f2bb41a7c5d10198889f4d04a4779d46c",
+    "2d/honey/top_view_1024.webp": "0afb07c18ff9f578ec8eb5aad4ee710ea06c3b595defcdfaa9548a010e91a68d"
+  }
+}

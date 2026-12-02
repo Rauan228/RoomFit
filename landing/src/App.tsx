@@ -28,6 +28,7 @@ import {
   Table2,
   Leaf,
   CookingPot,
+  Refrigerator,
   DoorClosed,
   X,
 } from "lucide-react";
@@ -209,7 +210,7 @@ function Hero() {
               Нарисуй план, расставь мебель — увидь комнату <span className="gold">в&nbsp;3D</span>
             </h1>
             <p>
-              Точный чертёж в 2D, 26 студийных 3D-моделей мебели и проверка, что всё поместится — ещё до покупки.
+              Точный чертёж в 2D, 170+ студийных 3D-моделей мебели и техники и проверка, что всё поместится — ещё до покупки.
             </p>
             <div className="lp-actions">
               <StartLink className="button-lg" />
@@ -416,7 +417,7 @@ const WHY_PLAN: PlanRoom = { ...planFromTemplate(ROOMS.living), dimensions: fals
 
 const HOW_STEPS = [
   ["Нарисуй комнату", "Задай размеры стен — прямоугольная, Г-образная или своя форма."],
-  ["Добавь двери, окна и мебель", "Выбери из 26 студийных моделей и задай материалы."],
+  ["Добавь двери, окна и мебель", "Выбери из 170+ студийных моделей и задай материалы."],
   ["Переключись в 3D", "Та же комната — объёмно и в реальном масштабе."],
   ["Проверь и сохрани", "Проверка столкновений и проходов, экспорт PNG/PDF и ссылка."],
 ];
@@ -496,6 +497,7 @@ const LIBRARY = [
   ["wardrobe", "Шкафы", DoorClosed],
   ["kitchen", "Кухня", CookingPot],
   ["bath", "Ванная", Bath],
+  ["fridge", "Техника", Refrigerator],
   ["plant", "Декор", Leaf],
 ] as const;
 
@@ -540,8 +542,8 @@ function Library() {
       <div className="container">
         <div className="lp-library-grid">
           <div className="lp-library-copy">
-            <Heading title="3D-библиотека:" accent="26 студийных моделей">
-              Мебель с реальными размерами, четырьмя материалами и согласованным видом сверху для плана.
+            <Heading title="3D-библиотека:" accent="170+ студийных моделей">
+              Мебель и техника с реальными размерами, вариантами отделки и согласованным видом сверху для плана.
             </Heading>
             <div className="lp-cats" role="tablist" aria-label="Категории мебели">
               {LIBRARY.map(([id, name, Icon]) => (

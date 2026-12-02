@@ -1,0 +1,85 @@
+{
+  "asset_id": "lamp-floor-arc",
+  "name": "Торшер дуговой",
+  "category": "decor",
+  "catalog_category": "Декор",
+  "type": "lamp",
+  "dimensions": {
+    "width_mm": 426.0,
+    "depth_mm": 1828.0,
+    "height_mm": 1962.0
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 0,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Чёрный",
+      "color": "#2b2b2d",
+      "roughness": 0.45
+    },
+    {
+      "id": "brass",
+      "name": "Латунь",
+      "color": "#c4a06b",
+      "roughness": 0.3
+    },
+    {
+      "id": "white",
+      "name": "Белый",
+      "color": "#eeece8",
+      "roughness": 0.4
+    },
+    {
+      "id": "chrome",
+      "name": "Хром",
+      "color": "#d5d6d8",
+      "roughness": 0.12
+    },
+    {
+      "id": "green",
+      "name": "Тёмно-зелёный",
+      "color": "#2f4a3c",
+      "roughness": 0.45
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-277c19b0ac6b",
+  "tags": [
+    "торшер",
+    "дуговой",
+    "мрамор",
+    "напольный"
+  ],
+  "style": "modern",
+  "description_ru": "Дуговой торшер высотой ~2 м с вылетом 1,5 м: мраморное основание, стальная дуга, металлический купол Ø42 см.",
+  "sources": [
+    "polyhaven:marble_01",
+    "procedural"
+  ],
+  "nodes": [
+    "arc",
+    "base",
+    "bulb",
+    "shade",
+    "shade_in"
+  ],
+  "light_mm": [
+    0,
+    1651.0,
+    701.0
+  ]
+}

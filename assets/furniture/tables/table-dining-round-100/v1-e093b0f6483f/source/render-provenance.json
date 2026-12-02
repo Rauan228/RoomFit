@@ -1,0 +1,13 @@
+{
+  "asset_id": "table-dining-round-100",
+  "generation_version": "v1-e093b0f6483f",
+  "files": {
+    "3d/model.glb": "6441060dd566341d1a7e28e941a70c179097e5137257533400c6a24fdd5ebf0b",
+    "validation/coordinates.png": "df0cbc8713c9a956c96a920665b83f8753599185a43de9aea6945fb902915aa4",
+    "2d/original/top_view_1024.webp": "6ad2630c4410197c2a1d7202f406cb09fbea39f5a44c9e6e100f00796bd78ee8",
+    "2d/walnut/top_view_1024.webp": "34d4aab4f5d3d8e18b34a06add7aa0fdc95e14905810e70f14d1be7c889f57e6",
+    "2d/white/top_view_1024.webp": "9cdd93eb118672a97bbef2b9ae7a8c50a6e636d26bae1aaadf658448793bfa00",
+    "2d/black/top_view_1024.webp": "b1bf27690e6cb2e158cd5596be0187cb25d3d49e569ec69254dc2d055ac18b55",
+    "2d/bleached/top_view_1024.webp": "5f0cf992392cdfd50a8ffec9f2f57753611858038db91f77ce4edc8e78e795f4"
+  }
+}

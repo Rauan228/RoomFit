@@ -1,0 +1,13 @@
+{
+  "asset_id": "armchair-recliner",
+  "generation_version": "v1-a30985959500",
+  "files": {
+    "3d/model.glb": "ad93ea5920bfab8392af11614ec07d1e3e948d7cb64a3ace413695d58fe1a595",
+    "validation/coordinates.png": "9b87380978fc131bdbb3deded111c0dc7e6b02b3bfb458d18b1a95271cc7e414",
+    "2d/original/top_view_1024.webp": "4b6c5cd587e053dca8c977cff7a1be250ae22ee15871fcf42573d8feb99ff774",
+    "2d/black/top_view_1024.webp": "63b74871365ffe040914b05ac47bb3db8170ff76006b86944bc56e530076a700",
+    "2d/chocolate/top_view_1024.webp": "998c12c883be6b5b9d791ee9cd413d42e64f30e1c277ba95065a5452f5b3ac80",
+    "2d/cream/top_view_1024.webp": "5c365ac5bd1a723738aac766409bb8dff565d0eb5588da35d33ca3f2135121a2",
+    "2d/grey/top_view_1024.webp": "f94991b9fcc02bff26d76a6e225beff5332face35942404488e49a2d115aae61"
+  }
+}

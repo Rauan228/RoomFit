@@ -1,0 +1,67 @@
+{
+  "asset_id": "fridge-side-by-side-91",
+  "name": "Холодильник Side-by-Side 91 см с диспенсером, чёрный матовый",
+  "category": "appliances",
+  "catalog_category": "Техника",
+  "type": "fridge",
+  "dimensions": {
+    "width_mm": 912.0,
+    "depth_mm": 716.0,
+    "height_mm": 1780.0
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 1000,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Чёрный матовый",
+      "color": "#26272a",
+      "roughness": 0.5
+    },
+    {
+      "id": "inox",
+      "name": "Нержавеющая сталь",
+      "color": "#b8bbbd",
+      "roughness": 0.34
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-e285f907cc56",
+  "tags": [
+    "холодильник",
+    "side-by-side",
+    "диспенсер",
+    "No Frost",
+    "91 см",
+    "Samsung"
+  ],
+  "style": "modern",
+  "description_ru": "Двухдверный холодильник Side-by-Side 91,2×71,6×178 см: морозильная камера слева с диспенсером льда и воды, холодильная справа, вертикальные ручки-планки.",
+  "sources": [
+    "procedural"
+  ],
+  "nodes": [
+    "door_freezer",
+    "door_fridge"
+  ],
+  "reference": {
+    "brand": "Samsung",
+    "model": "RS64R5331B4",
+    "url": "https://www.samsung.com/kz_ru/refrigerators/side-by-side/"
+  },
+  "notes": "",
+  "mounting": "freestanding"
+}

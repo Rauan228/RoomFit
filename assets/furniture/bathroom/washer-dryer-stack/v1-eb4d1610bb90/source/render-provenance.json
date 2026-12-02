@@ -1,0 +1,12 @@
+{
+  "asset_id": "washer-dryer-stack",
+  "generation_version": "v1-eb4d1610bb90",
+  "files": {
+    "3d/model.glb": "536cd51eef893eaf6713c5747245347e5206c7304b3c50568cd60b754f725736",
+    "validation/coordinates.png": "f6f8c55d35d7373c0c116b7623c6718a66a056b3be871fa9f910654ba0cfccc7",
+    "2d/original/top_view_1024.webp": "0f812e4d0a1b7de3437aa5a4d9f2a48299e7e32d59c11dfcffd3c17dbabc7b8a",
+    "2d/silver/top_view_1024.webp": "2e7f684cbe4a31a8beb628ba284a8bcd150cecb8ee43b4debab30daa38ac40fd",
+    "2d/graphite/top_view_1024.webp": "a5963cddafb0acf76859f94b598680e2541b836bf87b4c14d27ce698290b5ae4",
+    "2d/black/top_view_1024.webp": "c9f45e8b451c411836001bac800574627469846f60cb4bd2157f2eb5c42a7765"
+  }
+}

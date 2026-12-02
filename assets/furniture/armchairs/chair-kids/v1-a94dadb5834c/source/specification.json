@@ -1,0 +1,79 @@
+{
+  "asset_id": "chair-kids",
+  "name": "Стульчик детский",
+  "category": "armchairs",
+  "catalog_category": "Кресла",
+  "type": "chair",
+  "dimensions": {
+    "width_mm": 300.0,
+    "depth_mm": 330.0,
+    "height_mm": 561.6
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 400,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Мятный",
+      "color": "#a7cbb7",
+      "roughness": 0.55
+    },
+    {
+      "id": "pink",
+      "name": "Розовый",
+      "color": "#e5b3ae",
+      "roughness": 0.55
+    },
+    {
+      "id": "yellow",
+      "name": "Жёлтый",
+      "color": "#e8c66a",
+      "roughness": 0.55
+    },
+    {
+      "id": "sky",
+      "name": "Голубой",
+      "color": "#a6c3dc",
+      "roughness": 0.55
+    },
+    {
+      "id": "natural",
+      "name": "Натуральная берёза",
+      "color": "#e0c9a2",
+      "roughness": 0.6
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-a94dadb5834c",
+  "tags": [
+    "детский",
+    "3–6 лет",
+    "фанера",
+    "лёгкий"
+  ],
+  "style": "scandinavian",
+  "description_ru": "Детский стульчик для 3–6 лет: сиденье 30 см, скруглённые формы, спинка с вырезом-ручкой.",
+  "type_proposed": "kids-chair",
+  "sources": [
+    "polyhaven:plywood",
+    "polyhaven:white_oak_veneer",
+    "procedural"
+  ],
+  "nodes": [
+    "legs",
+    "seat"
+  ]
+}

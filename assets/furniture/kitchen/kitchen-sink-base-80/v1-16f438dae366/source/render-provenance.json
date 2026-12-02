@@ -1,0 +1,14 @@
+{
+  "asset_id": "kitchen-sink-base-80",
+  "generation_version": "v1-16f438dae366",
+  "files": {
+    "3d/model.glb": "973bbaddbd3aecfb89464bc2094142ac046fcdb67ea30cacb5e7aedc688bb5ed",
+    "validation/coordinates.png": "fa1c4ba34c792d4b324134fc34351936153ff95833bbc9c2ae19bfa5db1be90b",
+    "2d/original/top_view_1024.webp": "d913588ea469e60bb1736de258e8d9bf7a5e3a065ae513f9f3c97f4628cfd770",
+    "2d/graphite/top_view_1024.webp": "39138f743bde046b842c37fa891e336b9785d0cb01e69f212e6424876cd40fc4",
+    "2d/oak/top_view_1024.webp": "a84e18a6c0467d2b259b816869230774e451d66820fe1efacf7669ae598a6be7",
+    "2d/sage/top_view_1024.webp": "d00dee5fcf6477ca607d9df2c705029e5ce355914d4c47f2190867e0f9a39940",
+    "2d/navy/top_view_1024.webp": "364618be3dfee97efcdf99fec4bdbb30e89e00839ae09e3be72757adf16349c1",
+    "2d/cashmere/top_view_1024.webp": "d1d4773327ffc3b0117f9546bf510afc44de077ec61265a90bc990e34df3ba50"
+  }
+}

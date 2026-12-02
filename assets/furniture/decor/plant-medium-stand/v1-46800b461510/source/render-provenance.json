@@ -1,0 +1,13 @@
+{
+  "asset_id": "plant-medium-stand",
+  "generation_version": "v1-46800b461510",
+  "files": {
+    "3d/model.glb": "d1fdcc0f61e40fc1bb5e7c5d862cc08fe5c456f94fff3b1446615c0d51dbb1ce",
+    "validation/coordinates.png": "5b1ca72fd80d6153ed878ded47b3faf770b23ba34df5ebe4e05435b5579a97b4",
+    "2d/original/top_view_1024.webp": "dcecbc3389348a9d3df97c09ca5690122d360e379f804d2c4dbf4d4358bb5abe",
+    "2d/black/top_view_1024.webp": "1cb49b18577d52b6ca1162a82f97af1961dceed9b0311368b5d0e02904b56cb2",
+    "2d/terracotta/top_view_1024.webp": "d9ac503ca4a658d23827d3cf6102fdc3480824a78a139903bae2a522fbf1682b",
+    "2d/blue/top_view_1024.webp": "4848737b5506fed344462abd7dbc6eedc4c5ec3b911f55b01123ce1428ca8d0b",
+    "2d/olive/top_view_1024.webp": "baee1729bc2d3a55b5c328b6a675fa6f9ff595fe93ff6b88e40f46dcf2b91c18"
+  }
+}

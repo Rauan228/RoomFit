@@ -1,0 +1,66 @@
+{
+  "asset_id": "dishwasher-45",
+  "name": "Посудомоечная машина отдельностоящая 45 см",
+  "category": "appliances",
+  "catalog_category": "Техника",
+  "type": "washer",
+  "dimensions": {
+    "width_mm": 450.0,
+    "depth_mm": 602.9,
+    "height_mm": 845.0
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 700,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Белый",
+      "color": "#f3f3f1",
+      "roughness": 0.25
+    },
+    {
+      "id": "silver",
+      "name": "Серебристый",
+      "color": "#c0c2c4",
+      "roughness": 0.3
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-2e077338816b",
+  "tags": [
+    "посудомоечная машина",
+    "узкая",
+    "45 см",
+    "отдельностоящая",
+    "Bosch"
+  ],
+  "style": "modern",
+  "description_ru": "Узкая отдельностоящая посудомоечная машина 45×60×84,5 см на 10 комплектов: столешница, дверца с панелью управления и дисплеем по верхнему краю, ручка-выемка, цоколь.",
+  "type_proposed": "dishwasher",
+  "sources": [
+    "procedural"
+  ],
+  "nodes": [
+    "door"
+  ],
+  "reference": {
+    "brand": "Bosch",
+    "model": "SPS2HKW1DR",
+    "url": "https://formulatv.ru/"
+  },
+  "notes": "",
+  "mounting": "freestanding"
+}

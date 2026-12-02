@@ -1,0 +1,82 @@
+{
+  "asset_id": "pouf-knit-round",
+  "name": "Пуф вязаный",
+  "category": "decor",
+  "catalog_category": "Декор",
+  "type": "chair",
+  "dimensions": {
+    "width_mm": 506.9,
+    "depth_mm": 506.9,
+    "height_mm": 413.5
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 300,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Молочный",
+      "color": "#d9d0c1",
+      "roughness": 0.95
+    },
+    {
+      "id": "grey",
+      "name": "Серый",
+      "color": "#a7a6a2",
+      "roughness": 0.95
+    },
+    {
+      "id": "mustard",
+      "name": "Горчичный",
+      "color": "#c49a4a",
+      "roughness": 0.95
+    },
+    {
+      "id": "sage",
+      "name": "Шалфей",
+      "color": "#9ea791",
+      "roughness": 0.95
+    },
+    {
+      "id": "blush",
+      "name": "Пудровый",
+      "color": "#d6b3a8",
+      "roughness": 0.95
+    },
+    {
+      "id": "graphite",
+      "name": "Графит",
+      "color": "#4c4e52",
+      "roughness": 0.95
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-3a275e2a9c41",
+  "tags": [
+    "пуф",
+    "вязаный",
+    "крупная вязка",
+    "круглый"
+  ],
+  "style": "scandinavian",
+  "description_ru": "Круглый пуф Ø50 см, высота 40 см, в чехле крупной вязки «косами».",
+  "type_proposed": "pouf",
+  "sources": [
+    "procedural"
+  ],
+  "nodes": [
+    "pouf"
+  ]
+}

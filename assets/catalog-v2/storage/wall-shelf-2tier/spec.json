@@ -1,0 +1,83 @@
+{
+ "asset_id": "wall-shelf-2tier",
+ "name": "Полка настенная двухъярусная, 100 см",
+ "catalog_category": "Шкафы",
+ "type": "wall-shelf",
+ "type_proposed": null,
+ "dimensions": {
+  "width_mm": 1000,
+  "depth_mm": 255,
+  "height_mm": 570
+ },
+ "installation": "wall",
+ "elevation_mm": 1200,
+ "clearance_mm": 300,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Оригинальный",
+   "color": "#d2b48c",
+   "roughness": 0.55
+  },
+  {
+   "id": "white",
+   "name": "Белый матовый",
+   "color": "#ebe8e1",
+   "roughness": 0.6
+  },
+  {
+   "id": "walnut",
+   "name": "Тёплый орех",
+   "color": "#7b5639",
+   "roughness": 0.5
+  },
+  {
+   "id": "black",
+   "name": "Чёрный",
+   "color": "#2b2a29",
+   "roughness": 0.5
+  },
+  {
+   "id": "sonoma",
+   "name": "Дуб сонома",
+   "color": "#c7a073",
+   "roughness": 0.55
+  }
+ ],
+ "tags": [
+  "полка",
+  "настенная",
+  "2 яруса",
+  "металл"
+ ],
+ "style": "industrial",
+ "description_ru": "Двухъярусная настенная полка 100 см: дубовые полки на чёрных стальных рамах.",
+ "license": "CC0-1.0",
+ "sources": [
+  "polyhaven:oak_veneer_01",
+  "procedural"
+ ],
+ "inspiration": "generic two-tier wall shelf with flat-bar steel brackets",
+ "tris": 4740,
+ "bytes": 308408,
+ "nodes": [],
+ "materials": [
+  "primary",
+  "steel_black",
+  "book_0",
+  "book_2",
+  "book_1",
+  "book_3",
+  "ceramic_clay",
+  "book_0.001",
+  "book_1.001",
+  "book_2.001",
+  "ceramic",
+  "book_1.002",
+  "book_2.002",
+  "book_3.002",
+  "book_0.002",
+  "book_5.001"
+ ],
+ "generator": "asset_factory/catalog_v2/storage/build.py"
+}

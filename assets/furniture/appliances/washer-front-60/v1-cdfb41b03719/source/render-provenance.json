@@ -1,0 +1,10 @@
+{
+  "asset_id": "washer-front-60",
+  "generation_version": "v1-cdfb41b03719",
+  "files": {
+    "3d/model.glb": "4e73929046f77da82296afac9890f095ffc64bd7fb07aa54f5400979dc4148f4",
+    "validation/coordinates.png": "a4a1fcf8f45844ad18319c201d4add85b54ded57ad844b720b7fe466d116b664",
+    "2d/original/top_view_1024.webp": "ab712768f1e4a49eee2d4ec4e5e3ac731762c04d2c6ee067e32d52eaeb985840",
+    "2d/inox/top_view_1024.webp": "3c1917daa0794f60222f556e508f4470cae0d58f66470b9b7445f595149a6526"
+  }
+}

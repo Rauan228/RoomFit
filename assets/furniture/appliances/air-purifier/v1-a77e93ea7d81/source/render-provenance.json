@@ -1,0 +1,9 @@
+{
+  "asset_id": "air-purifier",
+  "generation_version": "v1-a77e93ea7d81",
+  "files": {
+    "3d/model.glb": "b6510354678f67219ce160a67956908bc4504f33fb43e5cc31bcf4d6a445983d",
+    "validation/coordinates.png": "643b69ff36012dada82f8913f27583cb9071a5091e2d1a2f71ca23990f1afb3e",
+    "2d/original/top_view_1024.webp": "bb75bce9f74b3a30ca258f5806f50534ce91896f8f8e5b70f18c2579a89a5d02"
+  }
+}

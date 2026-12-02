@@ -1,0 +1,481 @@
+{
+  "asset_id": "art-set-gallery",
+  "name": "Набор постеров в рамах (3 шт.)",
+  "category": "decor",
+  "catalog_category": "Декор",
+  "type": "wall-shelf",
+  "dimensions": {
+    "width_mm": 1560.0,
+    "depth_mm": 24.9,
+    "height_mm": 800.1
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "wall",
+  "elevation_mm": 1200,
+  "clearance_mm": 0,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Дуб",
+      "color": "#b58e64",
+      "roughness": 0.6,
+      "top_2d": "2d/original/top_view_512.webp",
+      "top_128": "2d/original/top_view_128.webp",
+      "top_256": "2d/original/top_view_256.webp",
+      "top_1024": "2d/original/top_view_1024.webp"
+    },
+    {
+      "id": "black",
+      "name": "Чёрный",
+      "color": "#262628",
+      "roughness": 0.5,
+      "top_2d": "2d/black/top_view_512.webp",
+      "top_128": "2d/black/top_view_128.webp",
+      "top_256": "2d/black/top_view_256.webp",
+      "top_1024": "2d/black/top_view_1024.webp"
+    },
+    {
+      "id": "white",
+      "name": "Белый",
+      "color": "#eceae5",
+      "roughness": 0.5,
+      "top_2d": "2d/white/top_view_512.webp",
+      "top_128": "2d/white/top_view_128.webp",
+      "top_256": "2d/white/top_view_256.webp",
+      "top_1024": "2d/white/top_view_1024.webp"
+    },
+    {
+      "id": "walnut",
+      "name": "Орех",
+      "color": "#6b4a33",
+      "roughness": 0.55,
+      "top_2d": "2d/walnut/top_view_512.webp",
+      "top_128": "2d/walnut/top_view_128.webp",
+      "top_256": "2d/walnut/top_view_256.webp",
+      "top_1024": "2d/walnut/top_view_1024.webp"
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-b11e8ab2516d",
+  "tags": [
+    "картины",
+    "постеры",
+    "галерея",
+    "рамы",
+    "набор"
+  ],
+  "style": "scandinavian",
+  "description_ru": "Галерея из трёх оригинальных абстрактных постеров в деревянных рамах с паспарту: 60×80 и 2×40×50 см.",
+  "type_proposed": "art",
+  "sources": [
+    "polyhaven:oak_veneer_01",
+    "procedural"
+  ],
+  "nodes": [
+    "art_a_back",
+    "art_a_frame",
+    "art_a_mat",
+    "art_a_print",
+    "art_b_back",
+    "art_b_mat",
+    "art_b_print",
+    "art_c_back",
+    "art_c_mat",
+    "art_c_print"
+  ],
+  "assets": {
+    "model_3d": "3d/model.glb",
+    "top_2d": "2d/original/top_view_512.webp",
+    "technical_2d": "2d/technical.svg",
+    "preview": "previews/isometric.webp",
+    "comparison": "comparison.jpg"
+  },
+  "top_frame_mm": {
+    "frame_width_mm": 1572.5014209747314,
+    "frame_depth_mm": 24.57033470273018
+  },
+  "footprints": {
+    "visual": [
+      {
+        "outer": [
+          {
+            "x": 0.30808,
+            "y": 0.022
+          },
+          {
+            "x": 0.309,
+            "y": 1
+          },
+          {
+            "x": 0.69228,
+            "y": 0.92064
+          },
+          {
+            "x": 0.691,
+            "y": 0
+          }
+        ],
+        "holes": []
+      },
+      {
+        "outer": [
+          {
+            "x": 0.00128,
+            "y": 0
+          },
+          {
+            "x": 0.00128,
+            "y": 1
+          },
+          {
+            "x": 0.25645,
+            "y": 0.92064
+          },
+          {
+            "x": 0.25517,
+            "y": 0
+          }
+        ],
+        "holes": []
+      },
+      {
+        "outer": [
+          {
+            "x": 0.99872,
+            "y": 0
+          },
+          {
+            "x": 0.74398,
+            "y": 0.022
+          },
+          {
+            "x": 0.74398,
+            "y": 0.978
+          },
+          {
+            "x": 0.99872,
+            "y": 1
+          }
+        ],
+        "holes": []
+      }
+    ],
+    "collision": [
+      {
+        "outer": [
+          {
+            "x": 0.00128,
+            "y": 0
+          },
+          {
+            "x": 0.00128,
+            "y": 1
+          },
+          {
+            "x": 0.99872,
+            "y": 1
+          },
+          {
+            "x": 0.99872,
+            "y": 0
+          }
+        ],
+        "holes": []
+      }
+    ],
+    "volumes": [
+      {
+        "min_height_mm": 150.057,
+        "max_height_mm": 650.057,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0,
+                "y": 0.05823
+              },
+              {
+                "x": 0.25642,
+                "y": 0.01807
+              },
+              {
+                "x": 0,
+                "y": 0.03815
+              }
+            ],
+            "holes": []
+          }
+        ]
+      },
+      {
+        "min_height_mm": -0.0,
+        "max_height_mm": 800.115,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.30808,
+                "y": 0.022
+              },
+              {
+                "x": 0.309,
+                "y": 1
+              },
+              {
+                "x": 0.69228,
+                "y": 0.92064
+              },
+              {
+                "x": 0.691,
+                "y": 0
+              }
+            ],
+            "holes": []
+          },
+          {
+            "outer": [
+              {
+                "x": 0.00128,
+                "y": 0
+              },
+              {
+                "x": 0.00128,
+                "y": 1
+              },
+              {
+                "x": 0.25645,
+                "y": 0.92064
+              },
+              {
+                "x": 0.25517,
+                "y": 0
+              }
+            ],
+            "holes": []
+          },
+          {
+            "outer": [
+              {
+                "x": 0.99872,
+                "y": 0
+              },
+              {
+                "x": 0.74398,
+                "y": 0.022
+              },
+              {
+                "x": 0.74398,
+                "y": 0.978
+              },
+              {
+                "x": 0.99872,
+                "y": 1
+              }
+            ],
+            "holes": []
+          }
+        ]
+      },
+      {
+        "min_height_mm": 170.057,
+        "max_height_mm": 630.057,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.01282,
+                "y": 0.66064
+              },
+              {
+                "x": 0.24359,
+                "y": 0.62048
+              },
+              {
+                "x": 0.0125,
+                "y": 0.64056
+              }
+            ],
+            "holes": []
+          }
+        ]
+      },
+      {
+        "min_height_mm": 220.057,
+        "max_height_mm": 580.057,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.04487,
+                "y": 0.72088
+              },
+              {
+                "x": 0.21154,
+                "y": 0.68072
+              },
+              {
+                "x": 0.04455,
+                "y": 0.7008
+              }
+            ],
+            "holes": []
+          }
+        ]
+      },
+      {
+        "min_height_mm": 0.057,
+        "max_height_mm": 800.057,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.3077,
+                "y": 0.05823
+              },
+              {
+                "x": 0.6923,
+                "y": 0.01807
+              },
+              {
+                "x": 0.30738,
+                "y": 0.03815
+              }
+            ],
+            "holes": []
+          }
+        ]
+      },
+      {
+        "min_height_mm": 20.057,
+        "max_height_mm": 780.057,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.32053,
+                "y": 0.66064
+              },
+              {
+                "x": 0.67947,
+                "y": 0.62048
+              },
+              {
+                "x": 0.32021,
+                "y": 0.64056
+              }
+            ],
+            "holes": []
+          }
+        ]
+      },
+      {
+        "min_height_mm": 70.057,
+        "max_height_mm": 730.057,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.35256,
+                "y": 0.72088
+              },
+              {
+                "x": 0.64744,
+                "y": 0.68072
+              },
+              {
+                "x": 0.35224,
+                "y": 0.7008
+              }
+            ],
+            "holes": []
+          }
+        ]
+      },
+      {
+        "min_height_mm": 150.057,
+        "max_height_mm": 650.057,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.74358,
+                "y": 0.05823
+              },
+              {
+                "x": 1,
+                "y": 0.01807
+              },
+              {
+                "x": 0.74326,
+                "y": 0.03815
+              }
+            ],
+            "holes": []
+          }
+        ]
+      },
+      {
+        "min_height_mm": 170.057,
+        "max_height_mm": 630.057,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.75641,
+                "y": 0.66064
+              },
+              {
+                "x": 0.98718,
+                "y": 0.62048
+              },
+              {
+                "x": 0.75609,
+                "y": 0.64056
+              }
+            ],
+            "holes": []
+          }
+        ]
+      },
+      {
+        "min_height_mm": 220.057,
+        "max_height_mm": 580.057,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.78846,
+                "y": 0.72088
+              },
+              {
+                "x": 0.95513,
+                "y": 0.68072
+              },
+              {
+                "x": 0.78814,
+                "y": 0.7008
+              }
+            ],
+            "holes": []
+          }
+        ]
+      }
+    ],
+    "technical_features": [],
+    "clearance_zones": []
+  },
+  "validation_status": "approved",
+  "triangles": 324,
+  "glb_bytes": 125336
+}

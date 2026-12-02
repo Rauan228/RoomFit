@@ -1,0 +1,13 @@
+{
+  "asset_id": "chair-dining-wood",
+  "generation_version": "v1-258cbfae9a28",
+  "files": {
+    "3d/model.glb": "22b518f1aa64b9873aee2858fc76bace36a988019016078f7ffb6acf68855239",
+    "validation/coordinates.png": "ee8e3aff2fcb996f1c1ca3f166c91f62ef15366970deb48ae51af5b319b1dd00",
+    "2d/original/top_view_1024.webp": "02765d14e6b7a861a99a5042ab9a2e49a7cd8c5defcea6dea4c346689246c10d",
+    "2d/walnut/top_view_1024.webp": "3dd3e3376644d460c9ad83827eca004bf42b47fd2b1a1b20a5d3445f977fdd7c",
+    "2d/black/top_view_1024.webp": "b39b40446ac061af4811f288c27a2028f10ee8909d842809180fb5d35db026ef",
+    "2d/white/top_view_1024.webp": "be7bcef45450c2e2edc7c22d3175dd1f6741672f7dce3f221435634048c2e33f",
+    "2d/ash/top_view_1024.webp": "5ea2091749dc664168418bacaca6566331a0b8430edc7bdb6b421438deec5748"
+  }
+}

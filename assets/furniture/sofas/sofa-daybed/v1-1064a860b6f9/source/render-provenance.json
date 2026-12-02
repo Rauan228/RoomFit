@@ -1,0 +1,13 @@
+{
+  "asset_id": "sofa-daybed",
+  "generation_version": "v1-1064a860b6f9",
+  "files": {
+    "3d/model.glb": "28b98c1b5574d2947126fb59d6bf1bbd54dbc1576f31e48f48de35104fe88f78",
+    "validation/coordinates.png": "22e819d06c740d2bfc64bb3eac6d3aae3693b83adf990316b0077d9b9bf02ddf",
+    "2d/original/top_view_1024.webp": "66cd3078159a957a5da21b99f06f2d743e21be44382af8c8b040937804e6b052",
+    "2d/dusty_pink/top_view_1024.webp": "ab3e95a6f965949e226c4faee13f01e3c7067d0d146609609f614a58b4be6689",
+    "2d/ink/top_view_1024.webp": "33f16dcf7b9ac782a88364f54dee33f30b3504e95c3202dc00e5d7ec53a4cff3",
+    "2d/champagne/top_view_1024.webp": "37b1fe35e062e2ae8ed3b90e518cc80cc921b9bf587f1436719867817ce3c2fc",
+    "2d/bordeaux/top_view_1024.webp": "17bb573d1223a6dfd913368304adc0e8b9f9b5602380619ec97c940869c49695"
+  }
+}

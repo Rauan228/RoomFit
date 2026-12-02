@@ -1,0 +1,14 @@
+{
+  "asset_id": "kitchen-wall-60-shaker",
+  "generation_version": "v1-467e92d8086e",
+  "files": {
+    "3d/model.glb": "8ab2ec31327bf4425693d9d8ed8c6833e26c633ef4f86a71f4c66e6cdd6c8ea8",
+    "validation/coordinates.png": "0221508811942374a9deb5c9773083970cf21d32361f8974a5beef80dc88a1e9",
+    "2d/original/top_view_1024.webp": "53fb20de0660dd4e7ff2514a05382deddc3b868ef35007c1814883d2cd5d718c",
+    "2d/white/top_view_1024.webp": "71581ac387320cfd8eaef121b7398255bd7618acda2846076dbcaaffc263ae84",
+    "2d/graphite/top_view_1024.webp": "444ebf7658deb19e9e6af4ee15af9aca9509885101a943ddeaedf1daf849f33a",
+    "2d/oak/top_view_1024.webp": "5a498b2aa4e6222217b91a741f92de51ce629eb03a83204d28b7b67994cd6548",
+    "2d/navy/top_view_1024.webp": "ade5ef402b3d743819581ab5b10bdac70914bbb08f35aa49a96cff63cf7198d2",
+    "2d/cashmere/top_view_1024.webp": "4cdc8ab101c5b84801b7feb284ef3a6fb6a2e6b7211f48de95433b5623b02063"
+  }
+}

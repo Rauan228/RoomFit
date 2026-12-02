@@ -1,0 +1,13 @@
+{
+  "asset_id": "mirror-cabinet-60",
+  "generation_version": "v1-b6708ca5652e",
+  "files": {
+    "3d/model.glb": "132f29ba44b2fe17518ef619b1eb924fd1d35aebb554e5a74155e212c68c2ab6",
+    "validation/coordinates.png": "1fe18b02e7117a3c83e252c907b196e9d95cccb018ec6f228d785ef02d432747",
+    "2d/original/top_view_1024.webp": "260a651eb4c8522834360992eb1118a10dee220837ef6637d1376aa59a8c6a57",
+    "2d/light-grey/top_view_1024.webp": "c891fdce4c3226b7e065ae81540cd193c4de4f1825235a36f0d41841f009c692",
+    "2d/graphite/top_view_1024.webp": "ad2c19860c40b734cc7a3400257221653d26cd23a447f763e217b60257d34b3b",
+    "2d/sand/top_view_1024.webp": "482d991826a4c45c0ffe0519981d084250f2e42385b534fa07ce40e18af226d0",
+    "2d/oak/top_view_1024.webp": "9b294ca6bd404a30900957e05b608fb4b95fb5ddff5dcc9b67e95d0ff224c8c6"
+  }
+}

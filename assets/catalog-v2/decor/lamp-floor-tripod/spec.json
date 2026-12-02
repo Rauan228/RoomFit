@@ -1,0 +1,96 @@
+{
+ "asset_id": "lamp-floor-tripod",
+ "name": "Торшер-тренога",
+ "catalog_category": "Декор",
+ "type": "lamp",
+ "type_proposed": null,
+ "dimensions": {
+  "width_mm": 591,
+  "depth_mm": 573,
+  "height_mm": 1565
+ },
+ "installation": "floor",
+ "elevation_mm": 0,
+ "clearance_mm": 0,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Лён натуральный",
+   "color": "#e6dccb",
+   "roughness": 0.95
+  },
+  {
+   "id": "white",
+   "name": "Белый",
+   "color": "#f1eee8",
+   "roughness": 0.95
+  },
+  {
+   "id": "grey",
+   "name": "Серый",
+   "color": "#a3a19c",
+   "roughness": 0.95
+  },
+  {
+   "id": "terracotta",
+   "name": "Терракота",
+   "color": "#b9785a",
+   "roughness": 0.95
+  },
+  {
+   "id": "black",
+   "name": "Чёрный",
+   "color": "#2d2d2f",
+   "roughness": 0.95
+  }
+ ],
+ "tags": [
+  "торшер",
+  "тренога",
+  "дуб",
+  "абажур"
+ ],
+ "style": "scandinavian",
+ "description_ru": "Торшер на трёх дубовых ножках с льняным абажуром-цилиндром Ø46 см, высота 156 см.",
+ "license": "CC0-1.0",
+ "sources": [
+  "polyhaven:oak_veneer_01",
+  "polyhaven:rough_linen",
+  "procedural"
+ ],
+ "inspiration": "Tripod floor lamp with solid wood legs, brass hub and a linen drum shade",
+ "tris": 3388,
+ "bytes": 140160,
+ "nodes": [
+  "bulb",
+  "hub",
+  "leg_0",
+  "shade",
+  "trim_1.26"
+ ],
+ "pivot": "bottom_center",
+ "bounds_mm": {
+  "min": [
+   -295,
+   0,
+   -286
+  ],
+  "max": [
+   295,
+   1565,
+   286
+  ]
+ },
+ "materials": [
+  "bulb_warm",
+  "brass",
+  "oak",
+  "primary",
+  "trim"
+ ],
+ "light_mm": [
+  0,
+  1397,
+  53
+ ]
+}

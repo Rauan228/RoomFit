@@ -1,0 +1,13 @@
+{
+  "asset_id": "chair-kids",
+  "generation_version": "v1-a94dadb5834c",
+  "files": {
+    "3d/model.glb": "21a9ec999d11822820afa23548cc5bf55b192385667b8914ce5e86b1f20393a1",
+    "validation/coordinates.png": "3992d16258fddfc933007ba760a6c621ef98f695e8d494dce4649f0f4b957bef",
+    "2d/original/top_view_1024.webp": "fa73cf0ca215b8659782a7698ba14eabfbb08209f817e9788a0f206e8a972983",
+    "2d/pink/top_view_1024.webp": "ed94c97d4ca7c409da8feb746d7a9723c4cd020284ad4ad35d4b35fee8c55b88",
+    "2d/yellow/top_view_1024.webp": "35c6109637573970c19790bc62fc198d854d4cfadc3bc61ead57cdf76f8cfc4c",
+    "2d/sky/top_view_1024.webp": "a461ae798d27a1d720db01821ca21cb7c65e697a13a0d59e7bbbe4052f1252c3",
+    "2d/natural/top_view_1024.webp": "70f1174ea2133288513dc2e4b084a404e2c3f0c81094d41f7ef95c7e03d62bd4"
+  }
+}

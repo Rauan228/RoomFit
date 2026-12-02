@@ -8,7 +8,7 @@ printf '%s  %s\n' "$expected_sha" "$archive" | sha256sum -c -
 python3 - "$archive" <<'PY'
 import sys,tarfile
 from pathlib import PurePosixPath
-allowed={'validation.py','seed.py','project.schema.json','catalog.json','templates.json','asset-manifest.json','asset-versions.json'}
+allowed={'validation.py','seed.py','project.schema.json','catalog.json','catalog-retired.json','templates.json','asset-manifest.json','asset-versions.json'}
 with tarfile.open(sys.argv[1]) as tar:
     for entry in tar.getmembers():
         path=PurePosixPath(entry.name)
@@ -22,7 +22,7 @@ backup=/opt/roomfit/api-update-backups/$(date -u +%Y%m%dT%H%M%S)-${expected_sha:
 mkdir -p "$backup"
 /usr/local/sbin/roomfit-backup
 tar -xzf "$archive" -C "$stage" --no-same-owner
-for name in validation.py seed.py project.schema.json catalog.json templates.json asset-manifest.json asset-versions.json; do
+for name in validation.py seed.py project.schema.json catalog.json catalog-retired.json templates.json asset-manifest.json asset-versions.json; do
     if [[ -f /opt/roomfit/api/roomfit/$name ]]; then cp -p "/opt/roomfit/api/roomfit/$name" "$backup/$name"; fi
 done
 # Public catalog snapshot, separate from private furniture and project tables.
@@ -37,7 +37,7 @@ PY
 chmod 600 "$backup/catalog-rows.json"
 rollback() {
     trap - ERR
-    for name in validation.py seed.py project.schema.json catalog.json templates.json asset-manifest.json asset-versions.json; do
+    for name in validation.py seed.py project.schema.json catalog.json catalog-retired.json templates.json asset-manifest.json asset-versions.json; do
         if [[ -f $backup/$name ]]; then
             install -m 644 "$backup/$name" "/opt/roomfit/api/roomfit/$name"
         elif [[ $name == asset-manifest.json || $name == asset-versions.json ]]; then
@@ -49,6 +49,8 @@ import json,sys
 from roomfit.database import SessionLocal,Catalog
 previous={row['id']:row['data'] for row in json.load(open(sys.argv[1]))}
 managed={row['id'] for row in json.load(open(sys.argv[2]))}
+retired=sys.argv[2].replace('catalog.json','catalog-retired.json')
+managed|=set(json.load(open(retired))) if __import__('os').path.exists(retired) else set()
 with SessionLocal() as session:
     for id in managed:
         row=session.get(Catalog,id)
@@ -65,7 +67,7 @@ PY
     exit 1
 }
 trap rollback ERR
-for name in validation.py seed.py project.schema.json catalog.json templates.json asset-manifest.json asset-versions.json; do
+for name in validation.py seed.py project.schema.json catalog.json catalog-retired.json templates.json asset-manifest.json asset-versions.json; do
     install -m 644 "$stage/api/roomfit/$name" "/opt/roomfit/api/roomfit/$name"
 done
 /opt/roomfit/api/.venv/bin/python -m py_compile /opt/roomfit/api/roomfit/validation.py /opt/roomfit/api/roomfit/seed.py

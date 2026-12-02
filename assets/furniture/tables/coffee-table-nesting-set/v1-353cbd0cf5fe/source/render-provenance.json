@@ -1,0 +1,13 @@
+{
+  "asset_id": "coffee-table-nesting-set",
+  "generation_version": "v1-353cbd0cf5fe",
+  "files": {
+    "3d/model.glb": "e5c574f3e04bf6991fa7263dcd3e2129423dc809edb6053a925e3c7aec16c889",
+    "validation/coordinates.png": "556cff2859e90f75577833bfbac44b7a01cef2395e6ae2ba47c7c04f0238586c",
+    "2d/original/top_view_1024.webp": "19c1383414c47257ef07f272e104167784427f410e0eb0e9f28844c6ce550130",
+    "2d/oak/top_view_1024.webp": "a57313bc9a6125076d5de5bea662ab4c4376f1a9e9591c6ba4652e6212ee7b8c",
+    "2d/white/top_view_1024.webp": "77a454a9f0ac95f3d46bac739fd2a04fb8f792b010c14c864de9aa8671df0191",
+    "2d/black/top_view_1024.webp": "33c32fe5ffaf91dd3407f7729009a428855ea545baeaddf733ad14604937c8c7",
+    "2d/grey/top_view_1024.webp": "3ddf69a74d37de705d5864a9267a1018a5def8e9339315196a31d776f22cf785"
+  }
+}

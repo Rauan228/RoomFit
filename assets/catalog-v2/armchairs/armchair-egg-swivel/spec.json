@@ -1,0 +1,69 @@
+{
+ "asset_id": "armchair-egg-swivel",
+ "name": "Кресло-кокон поворотное",
+ "catalog_category": "Кресла",
+ "type": "armchair",
+ "type_proposed": "swivel-chair",
+ "dimensions": {
+  "width_mm": 819,
+  "depth_mm": 756,
+  "height_mm": 1068
+ },
+ "installation": "floor",
+ "elevation_mm": 0,
+ "clearance_mm": 600,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Песочная замша",
+   "color": "#bfa587",
+   "roughness": 0.9
+  },
+  {
+   "id": "camel",
+   "name": "Кэмел",
+   "color": "#a37548",
+   "roughness": 0.88
+  },
+  {
+   "id": "moss",
+   "name": "Мох",
+   "color": "#6e7254",
+   "roughness": 0.9
+  },
+  {
+   "id": "blue_grey",
+   "name": "Сине-серый",
+   "color": "#6b7884",
+   "roughness": 0.9
+  },
+  {
+   "id": "ink",
+   "name": "Чернильный",
+   "color": "#2f3138",
+   "roughness": 0.88
+  }
+ ],
+ "tags": [
+  "кокон",
+  "поворотное",
+  "яйцо",
+  "высокая спинка"
+ ],
+ "style": "contemporary",
+ "description_ru": "Поворотное кресло-кокон: обтянутая тканью оболочка с высокой спинкой, подушки сиденья и спинки, круглое основание из стали.",
+ "license": "CC0-1.0",
+ "sources": [
+  "polyhaven:scuba_suede",
+  "procedural"
+ ],
+ "inspiration": "Generic egg / cocoon swivel lounge chair on a round steel pedestal",
+ "tris": 51998,
+ "bytes": 801292,
+ "nodes": [
+  "base",
+  "cushion_back",
+  "cushion_seat",
+  "shell"
+ ]
+}

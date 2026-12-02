@@ -1,0 +1,68 @@
+{
+ "asset_id": "dishwasher-60",
+ "name": "Посудомоечная машина отдельностоящая 60 см, нерж.",
+ "catalog_category": "Техника",
+ "type": "washer",
+ "type_proposed": "dishwasher",
+ "dimensions": {
+  "width_mm": 600,
+  "depth_mm": 603,
+  "height_mm": 845
+ },
+ "installation": "floor",
+ "elevation_mm": 0,
+ "clearance_mm": 700,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Нержавеющая сталь",
+   "color": "#c6c8ca",
+   "roughness": 0.32
+  },
+  {
+   "id": "white",
+   "name": "Белый",
+   "color": "#f3f3f1",
+   "roughness": 0.25
+  }
+ ],
+ "tags": [
+  "посудомоечная машина",
+  "полноразмерная",
+  "60 см",
+  "отдельностоящая",
+  "нержавеющая сталь",
+  "Bosch"
+ ],
+ "style": "modern",
+ "description_ru": "Полноразмерная посудомоечная машина 60×60×84,5 см на 13 комплектов: дверца из матовой нержавеющей стали с защитой от отпечатков, панель управления с дисплеем, ручка-выемка.",
+ "license": "CC0-1.0",
+ "sources": [
+  "procedural"
+ ],
+ "inspiration": "Bosch Serie 2 SMS2HVI66: brushed anti-fingerprint steel door, control strip with display on top of the door, recessed grip, white worktop and sides.",
+ "tris": 1210,
+ "bytes": 59640,
+ "nodes": [
+  "door"
+ ],
+ "reference": {
+  "brand": "Bosch",
+  "model": "SMS2HVI66 (G/E)",
+  "url": "https://www.bosch-home.co.uk/"
+ },
+ "mounting": "freestanding",
+ "materials": [
+  "cabinet",
+  "worktop",
+  "plinth",
+  "dark",
+  "primary",
+  "control_strip",
+  "panel_print",
+  "disp_glass",
+  "display"
+ ],
+ "notes": "",
+ "generator": "asset_factory/catalog_v2/appliances/build.py"
+}

@@ -1,0 +1,85 @@
+{
+  "asset_id": "wardrobe-sliding-180",
+  "name": "Шкаф-купе двухдверный, 180 см",
+  "category": "storage",
+  "catalog_category": "Шкафы",
+  "type": "wardrobe",
+  "dimensions": {
+    "width_mm": 1800.0,
+    "depth_mm": 600.0,
+    "height_mm": 2400.0
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 300,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Оригинальный",
+      "color": "#c9a57c",
+      "roughness": 0.55
+    },
+    {
+      "id": "white",
+      "name": "Белый матовый",
+      "color": "#ebe8e1",
+      "roughness": 0.6
+    },
+    {
+      "id": "sonoma",
+      "name": "Дуб сонома",
+      "color": "#c7a073",
+      "roughness": 0.55
+    },
+    {
+      "id": "walnut",
+      "name": "Тёплый орех",
+      "color": "#7b5639",
+      "roughness": 0.5
+    },
+    {
+      "id": "graphite",
+      "name": "Графит",
+      "color": "#4b4d50",
+      "roughness": 0.55
+    },
+    {
+      "id": "cashmere",
+      "name": "Кашемир",
+      "color": "#d3c5b3",
+      "roughness": 0.6
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-441a12f024d4",
+  "tags": [
+    "шкаф-купе",
+    "раздвижные двери",
+    "зеркало",
+    "180 см",
+    "до потолка"
+  ],
+  "style": "modern",
+  "description_ru": "Шкаф-купе 180×60×240 см: две раздвижные двери на алюминиевом профиле (зеркало и древесная панель), полки и штанга внутри.",
+  "sources": [
+    "polyhaven:oak_veneer_01",
+    "polyhaven:white_oak_veneer",
+    "procedural"
+  ],
+  "nodes": [
+    "door_1",
+    "door_2"
+  ]
+}

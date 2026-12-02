@@ -1,0 +1,10 @@
+{
+  "asset_id": "hood-chimney-90",
+  "generation_version": "v1-9defe27a80f4",
+  "files": {
+    "3d/model.glb": "9bfaee34bc24fa559455e373e728a540cdc5f248b056805d8308bae92972dac9",
+    "validation/coordinates.png": "b4310b19ccf36345747f123035bec58aa0366736f6758e4029fc599048f6ce4b",
+    "2d/original/top_view_1024.webp": "cca58e3820f1d904ac91367df1a15340b460c5dd6bac024ef8d14e7afd6e57ac",
+    "2d/black/top_view_1024.webp": "2cc121d29bbf71c5acd6ace98ce5825128dd5d2adc302a74ee229589ab2edcda"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "asset_id": "table-tv-stand-160",
+  "generation_version": "v1-6cb68ea4c4a0",
+  "files": {
+    "3d/model.glb": "d83bf49312c8438e70d46d610a91cbf7cba6a880af6e3d21bf837530800a1231",
+    "validation/coordinates.png": "fb1d963cf99c66ea119782970235db1f75479f4160c40edc99be6a526b78befd",
+    "2d/original/top_view_1024.webp": "27f18def7731ada284cc326436617d4610d673214610a03bbd15eb7f94c157f0",
+    "2d/walnut/top_view_1024.webp": "6cd2bdaf6dff4d3b9bb6f0bbd22995b7bbbd337a2a2e8cf8db41c8333127fd79",
+    "2d/white/top_view_1024.webp": "75c8df95d9ed45804d997aae42dce156abc459fd6ba8c61df152311fca0a9bac",
+    "2d/black/top_view_1024.webp": "9d0773d392812f8c2757143019053cde641c2b40149ca00d0aee99afd1871f22",
+    "2d/bleached/top_view_1024.webp": "a097a25e9763884858e889c38acc53ead63b0cd5de90ed7fd511cf52bd34fdc3"
+  }
+}

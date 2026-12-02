@@ -1,0 +1,70 @@
+{
+ "asset_id": "side-table-round-45",
+ "name": "Стол приставной круглый Ø45",
+ "catalog_category": "Столы",
+ "type": "coffee",
+ "type_proposed": "side-table",
+ "dimensions": {
+  "width_mm": 450,
+  "depth_mm": 450,
+  "height_mm": 551
+ },
+ "installation": "floor",
+ "elevation_mm": 0,
+ "clearance_mm": 300,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Светлый дуб",
+   "color": "#cfae84",
+   "roughness": 0.55
+  },
+  {
+   "id": "walnut",
+   "name": "Орех",
+   "color": "#6b4a33",
+   "roughness": 0.5
+  },
+  {
+   "id": "white",
+   "name": "Белый матовый",
+   "color": "#ebe8e2",
+   "roughness": 0.45
+  },
+  {
+   "id": "black",
+   "name": "Чёрный",
+   "color": "#2a2826",
+   "roughness": 0.45
+  },
+  {
+   "id": "bleached",
+   "name": "Беленый дуб",
+   "color": "#d9c9ae",
+   "roughness": 0.55
+  }
+ ],
+ "tags": [
+  "приставной",
+  "круглый",
+  "с полкой",
+  "прикроватный"
+ ],
+ "style": "scandinavian",
+ "description_ru": "Небольшой круглый приставной столик на трёх разведённых ножках с нижней полкой — к дивану или кровати.",
+ "license": "CC0-1.0",
+ "sources": [
+  "polyhaven:oak_veneer_03",
+  "procedural"
+ ],
+ "inspiration": "Generic tripod side table with tapered splayed legs and a lower round shelf.",
+ "tris": 3160,
+ "bytes": 198220,
+ "nodes": [],
+ "materials": [
+  "primary"
+ ],
+ "pivot": "bottom_center",
+ "front": "+Z",
+ "generator": "asset_factory/catalog_v2/tables/build.py"
+}

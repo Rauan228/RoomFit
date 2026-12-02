@@ -1,0 +1,63 @@
+{
+ "asset_id": "hood-chimney-90",
+ "name": "Вытяжка купольная Т-образная 90 см, нерж.",
+ "catalog_category": "Техника",
+ "type": "stove",
+ "type_proposed": "hood",
+ "dimensions": {
+  "width_mm": 900,
+  "depth_mm": 504,
+  "height_mm": 802
+ },
+ "installation": "wall",
+ "elevation_mm": 1550,
+ "clearance_mm": 0,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Нержавеющая сталь",
+   "color": "#c9cbcd",
+   "roughness": 0.3
+  },
+  {
+   "id": "black",
+   "name": "Чёрный",
+   "color": "#222325",
+   "roughness": 0.35
+  }
+ ],
+ "tags": [
+  "вытяжка",
+  "Т-образная",
+  "каминная",
+  "90 см",
+  "нержавеющая сталь",
+  "Bosch"
+ ],
+ "style": "modern",
+ "description_ru": "Настенная Т-образная вытяжка 90×50 см для широких плит: плоский стальной козырёк с кнопками, три жировых фильтра, прямоугольный короб (в модели высота 80 см).",
+ "license": "CC0-1.0",
+ "sources": [
+  "procedural"
+ ],
+ "inspiration": "Bosch Serie 4 DWB96DM50: 90 cm version of the slim box hood.",
+ "tris": 1012,
+ "bytes": 254736,
+ "nodes": [],
+ "reference": {
+  "brand": "Bosch",
+  "model": "DWB96DM50",
+  "url": "https://www.bosch-home.com/"
+ },
+ "mounting": "freestanding",
+ "materials": [
+  "primary",
+  "buttons",
+  "led",
+  "filter",
+  "lamp",
+  "lamp.001"
+ ],
+ "notes": "",
+ "generator": "asset_factory/catalog_v2/appliances/build.py"
+}

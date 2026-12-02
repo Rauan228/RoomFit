@@ -1,0 +1,77 @@
+{
+ "asset_id": "rug-berber-160x230",
+ "name": "Ковёр берберский 160×230",
+ "catalog_category": "Декор",
+ "type": "rug",
+ "type_proposed": null,
+ "dimensions": {
+  "width_mm": 2449,
+  "depth_mm": 1600,
+  "height_mm": 22
+ },
+ "installation": "floor",
+ "elevation_mm": 0,
+ "clearance_mm": 0,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Кремовый",
+   "color": "#dcd3c4",
+   "roughness": 0.95
+  },
+  {
+   "id": "oat",
+   "name": "Овсяный",
+   "color": "#cbbca4",
+   "roughness": 0.95
+  },
+  {
+   "id": "grey",
+   "name": "Светло-серый",
+   "color": "#bdbbb6",
+   "roughness": 0.95
+  },
+  {
+   "id": "blush",
+   "name": "Пудровый",
+   "color": "#d8bcae",
+   "roughness": 0.95
+  }
+ ],
+ "tags": [
+  "ковёр",
+  "бербер",
+  "ромбы",
+  "бахрома",
+  "160x230"
+ ],
+ "style": "boho",
+ "description_ru": "Ковёр 160×230 в берберском стиле: кремовый ворс 20 мм с неровной ромбической сеткой и бахромой.",
+ "license": "CC0-1.0",
+ "sources": [
+  "procedural"
+ ],
+ "inspiration": "Berber-style wool rug, cream field with a hand-drawn diamond lattice, fringe on the short ends",
+ "tris": 17314,
+ "bytes": 265584,
+ "nodes": [
+  "rug"
+ ],
+ "pivot": "bottom_center",
+ "bounds_mm": {
+  "min": [
+   -1224,
+   0,
+   -800
+  ],
+  "max": [
+   1224,
+   22,
+   800
+  ]
+ },
+ "materials": [
+  "primary",
+  "fringe"
+ ]
+}

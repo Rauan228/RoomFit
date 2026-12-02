@@ -1,0 +1,13 @@
+{
+  "asset_id": "chair-office-task",
+  "generation_version": "v1-49389fef5c6c",
+  "files": {
+    "3d/model.glb": "93331e086937530c05d900678069a6e3f3d28460e0a2fb7f81465a9fc83a8bd6",
+    "validation/coordinates.png": "b6f41764b7c2db89c92e635e678db7879cc066731279320112e3c1e2b36912ec",
+    "2d/original/top_view_1024.webp": "7dd30069cc21b9fb11db6aee012aac9374837b6ac9e3e4430469d0ca8963d4ea",
+    "2d/light_grey/top_view_1024.webp": "073579e561c4fc9954e364137f09780661a029bfe8e585f6509b7e9981a8da99",
+    "2d/blue/top_view_1024.webp": "f31e72d22c4f27f9ba2b7dce287e5a19350cd76acf6cab2dec0850c01a18406c",
+    "2d/sage/top_view_1024.webp": "18906ecb4a1c828aa7e60a93452ebce72e8827133369526961cea247e0fc9bbe",
+    "2d/black/top_view_1024.webp": "2099ab307648abcbbb5c218e6cc6430baa6dca4a6cc2bb043968b9f4e4e5ee5a"
+  }
+}

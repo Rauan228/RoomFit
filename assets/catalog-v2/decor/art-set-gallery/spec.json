@@ -1,0 +1,95 @@
+{
+ "asset_id": "art-set-gallery",
+ "name": "Набор постеров в рамах (3 шт.)",
+ "catalog_category": "Декор",
+ "type": "wall-shelf",
+ "type_proposed": "art",
+ "dimensions": {
+  "width_mm": 1560,
+  "depth_mm": 25,
+  "height_mm": 800
+ },
+ "installation": "wall",
+ "elevation_mm": 1200,
+ "clearance_mm": 0,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Дуб",
+   "color": "#b58e64",
+   "roughness": 0.6
+  },
+  {
+   "id": "black",
+   "name": "Чёрный",
+   "color": "#262628",
+   "roughness": 0.5
+  },
+  {
+   "id": "white",
+   "name": "Белый",
+   "color": "#eceae5",
+   "roughness": 0.5
+  },
+  {
+   "id": "walnut",
+   "name": "Орех",
+   "color": "#6b4a33",
+   "roughness": 0.55
+  }
+ ],
+ "tags": [
+  "картины",
+  "постеры",
+  "галерея",
+  "рамы",
+  "набор"
+ ],
+ "style": "scandinavian",
+ "description_ru": "Галерея из трёх оригинальных абстрактных постеров в деревянных рамах с паспарту: 60×80 и 2×40×50 см.",
+ "license": "CC0-1.0",
+ "sources": [
+  "polyhaven:oak_veneer_01",
+  "procedural"
+ ],
+ "inspiration": "Gallery wall of three framed abstract prints (mid-century arcs, single-line drawing, colour blocks) with white mounts",
+ "tris": 324,
+ "bytes": 125148,
+ "nodes": [
+  "art_a_back",
+  "art_a_frame",
+  "art_a_mat",
+  "art_a_print",
+  "art_b_back",
+  "art_b_mat",
+  "art_b_print",
+  "art_c_back",
+  "art_c_mat",
+  "art_c_print"
+ ],
+ "pivot": "wall_bottom_center",
+ "bounds_mm": {
+  "min": [
+   -780,
+   0,
+   0
+  ],
+  "max": [
+   780,
+   800,
+   25
+  ]
+ },
+ "materials": [
+  "felt_back",
+  "primary",
+  "art_a_mount",
+  "art_a_print",
+  "felt_back.001",
+  "art_b_mount",
+  "art_b_print",
+  "felt_back.002",
+  "art_c_mount",
+  "art_c_print"
+ ]
+}

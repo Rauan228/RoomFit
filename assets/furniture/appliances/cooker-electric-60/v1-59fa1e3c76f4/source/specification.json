@@ -1,0 +1,74 @@
+{
+  "asset_id": "cooker-electric-60",
+  "name": "Плита электрическая 60 см, стеклокерамика, нерж., с таймером",
+  "category": "appliances",
+  "catalog_category": "Техника",
+  "type": "stove",
+  "dimensions": {
+    "width_mm": 600.0,
+    "depth_mm": 647.5,
+    "height_mm": 850.4
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 900,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Нержавеющая сталь",
+      "color": "#c4c6c8",
+      "roughness": 0.34
+    },
+    {
+      "id": "white",
+      "name": "Белый",
+      "color": "#f1f0ed",
+      "roughness": 0.25
+    },
+    {
+      "id": "black",
+      "name": "Чёрный",
+      "color": "#232426",
+      "roughness": 0.3
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-59fa1e3c76f4",
+  "tags": [
+    "плита",
+    "электрическая",
+    "стеклокерамика",
+    "60 см",
+    "таймер",
+    "конвекция",
+    "Beko"
+  ],
+  "style": "modern",
+  "description_ru": "Электроплита 60×60×85 см из нержавеющей стали: стеклокерамика с 4 конфорками, стальная панель управления с цифровым таймером, полностью стеклянная дверь духовки с трубчатой ручкой, ящик.",
+  "sources": [
+    "procedural"
+  ],
+  "nodes": [
+    "door",
+    "drawer"
+  ],
+  "reference": {
+    "brand": "Beko",
+    "model": "FSE67310GX",
+    "url": "https://www.beko.com/"
+  },
+  "notes": "",
+  "mounting": "freestanding"
+}

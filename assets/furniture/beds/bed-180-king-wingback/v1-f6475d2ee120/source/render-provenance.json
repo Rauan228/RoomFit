@@ -1,0 +1,14 @@
+{
+  "asset_id": "bed-180-king-wingback",
+  "generation_version": "v1-f6475d2ee120",
+  "files": {
+    "3d/model.glb": "34a30e8bc9bb58e3934887fbd1d708c35a619206473f9dbf829f983ee38f28b1",
+    "validation/coordinates.png": "d511bff8298d38987228540f270c4e8ca210c6182245a4ecc955d1518aaf9b8c",
+    "2d/original/top_view_1024.webp": "64f60142e24c9ed86f5da8e5407cedcd11fe9da381eb7e4411b1ad4ed16f5ee7",
+    "2d/graphite/top_view_1024.webp": "b81d691c7e212305a2556f0bcaaca2a4e1443e163430277ef0a1fb12fc872be8",
+    "2d/sand/top_view_1024.webp": "51ed7ca37939cdbd6d55c5850460e10466b1270d0a770b5a1cbeee3e0a56da2c",
+    "2d/emerald/top_view_1024.webp": "bfba0d8c207c06150c1475becb4fa4fac2c7c9280ff2dff69715386847421f4f",
+    "2d/mustard/top_view_1024.webp": "3a43b34b200eaf8643b485d4d8acbb13a7e733194c467ff268256ad6a7ef3c0c",
+    "2d/ivory/top_view_1024.webp": "c8c1f71da4d2aa0658c4ad30f8b219c0a172ca0c4262523754233f542a9d904a"
+  }
+}

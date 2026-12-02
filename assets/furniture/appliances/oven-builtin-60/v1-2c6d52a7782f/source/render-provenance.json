@@ -1,0 +1,9 @@
+{
+  "asset_id": "oven-builtin-60",
+  "generation_version": "v1-2c6d52a7782f",
+  "files": {
+    "3d/model.glb": "2148ee4cb064e80b53b958b381854cdf52cee7fe170b5d7039ab0b5811c28f37",
+    "validation/coordinates.png": "d4495d46c7cb260a7c394f527bd691bff6091425fb70d22318a8318391e88caf",
+    "2d/original/top_view_1024.webp": "7d85d77141197fbb08e42f970c657c86212c950ade0b40fdfa4e44edbe0e2af3"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "asset_id": "shoe-cabinet",
+  "generation_version": "v1-fc58d7fbbe41",
+  "files": {
+    "3d/model.glb": "21a418066ce56e461c321707c7231a71cc7440545abe13e057d373fc7f9fc1d1",
+    "validation/coordinates.png": "835a97edcbf86c54bafd8b1d35588d9c3b52badf0e384abd98fa18dac9cc8a1e",
+    "2d/original/top_view_1024.webp": "db0f46893588c5c969354270166a81ca64b34ae6b499cc422c3b50d81953c13d",
+    "2d/cashmere/top_view_1024.webp": "29305fd16e2c2fd8af99bd2576287e147b7ad0a8f7e82cfb7ce5c05d3ea058b0",
+    "2d/graphite/top_view_1024.webp": "f11f16d74361126031ff35eaf87566b397f1d40e70603291c15427f0700fe85c",
+    "2d/sage/top_view_1024.webp": "f9165ec8fd2aed572336903ca25e0e23e11bea6d2f05128f56b025ecfd9fc5eb",
+    "2d/oak/top_view_1024.webp": "38095fb11ce3c1735086e3e711d836223fd4cea9ab950ef12e49a4328b5290cf"
+  }
+}

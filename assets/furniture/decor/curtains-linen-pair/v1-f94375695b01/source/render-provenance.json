@@ -1,0 +1,14 @@
+{
+  "asset_id": "curtains-linen-pair",
+  "generation_version": "v1-f94375695b01",
+  "files": {
+    "3d/model.glb": "06c18b7886e35390c8b8ce3f6432078cf1e8867e2508c365b3030a67a40371c9",
+    "validation/coordinates.png": "09c772a8669ecde65843b6a9ecf1202b631f5db451edffb2287252785f2eb1fe",
+    "2d/original/top_view_1024.webp": "4a6da62b8efb66a12670a51f7cac1a83efcc0d0c090e48360f873b86995091fd",
+    "2d/white/top_view_1024.webp": "6d9bb03f4830410920a3ccd7008deb4ecdd291635e101cf866072ba50d68fb5a",
+    "2d/grey/top_view_1024.webp": "07d1a8056b1ab3f4bb033379dae23ed42dde9194aacb5a4b6bd9101daef156c1",
+    "2d/sage/top_view_1024.webp": "166360e9dd3182c333de5a4a634d90806039d1c7cbefb109c31de698cde1a123",
+    "2d/terracotta/top_view_1024.webp": "cf57200c571dce247564d738c77a3c512b4cc70c09a4e78c9d93c2360f309427",
+    "2d/navy/top_view_1024.webp": "a23bd8d63c84693a1dd025d930b9f8dcb35f53226d496a2394c6fdad4bcc825e"
+  }
+}

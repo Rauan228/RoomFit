@@ -1,0 +1,14 @@
+{
+  "asset_id": "wardrobe-sliding-180",
+  "generation_version": "v1-441a12f024d4",
+  "files": {
+    "3d/model.glb": "3ef79e9f5d42a6b37b08168ff12e212cccf1ab40eb4733697068ec6b2c4be2db",
+    "validation/coordinates.png": "a97e89006479135700a60a5763cf3bb4a02f3669c019cb8ae7ccc04b805cf2df",
+    "2d/original/top_view_1024.webp": "14951bac244b7cf301b3f634eadd97950824fa08925175c84ae7af6c6278ceca",
+    "2d/white/top_view_1024.webp": "1b36d84beaa61dc6452b9688c4421634afbabca217d74473db514b3201353075",
+    "2d/sonoma/top_view_1024.webp": "66396ddb2f58af87fff774e82a8e59b5718da3333dd225f2c66264a83f4a7740",
+    "2d/walnut/top_view_1024.webp": "a8936511dafe5088bb8f04a97c0434f2a44859c139e1c4516f3c104071c1f55b",
+    "2d/graphite/top_view_1024.webp": "9ef6dd2d31ff8f351950ff6192e5af4eb149f5cb489dc6f5bde68fd9f1af6c39",
+    "2d/cashmere/top_view_1024.webp": "6121104c683b26df9197ec7cab66000aac119e7d7a0a7f7943d22c491fb01439"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "asset_id": "fridge-bottom-60-185",
+  "name": "Холодильник двухкамерный 60 см, 185 см, No Frost, серебристый",
+  "category": "appliances",
+  "catalog_category": "Техника",
+  "type": "fridge",
+  "dimensions": {
+    "width_mm": 595.0,
+    "depth_mm": 675.0,
+    "height_mm": 1850.0
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 1000,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Серебристый (нерж.)",
+      "color": "#bcbfc1",
+      "roughness": 0.34
+    },
+    {
+      "id": "white",
+      "name": "Белый",
+      "color": "#eeeeeb",
+      "roughness": 0.3
+    },
+    {
+      "id": "beige",
+      "name": "Бежевый",
+      "color": "#d8cdb8",
+      "roughness": 0.32
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-260cd62ba320",
+  "tags": [
+    "холодильник",
+    "двухкамерный",
+    "нижняя морозилка",
+    "No Frost",
+    "60 см",
+    "Samsung"
+  ],
+  "style": "modern",
+  "description_ru": "Двухкамерный холодильник 59,5×67,5×185 см с нижней морозильной камерой и системой No Frost: плоские металлические двери, утопленные ручки-ниши в торцах дверей.",
+  "sources": [
+    "procedural"
+  ],
+  "nodes": [
+    "door_freezer",
+    "door_fridge"
+  ],
+  "reference": {
+    "brand": "Samsung",
+    "model": "RB33A3240SA",
+    "url": "https://www.samsung.com/kz_ru/refrigerators/bottom-mount-freezer/"
+  },
+  "notes": "",
+  "mounting": "freestanding"
+}

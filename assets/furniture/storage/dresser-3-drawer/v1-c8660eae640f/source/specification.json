@@ -1,0 +1,85 @@
+{
+  "asset_id": "dresser-3-drawer",
+  "name": "Комод с тремя ящиками, 80 см",
+  "category": "storage",
+  "catalog_category": "Шкафы",
+  "type": "dresser",
+  "dimensions": {
+    "width_mm": 800.0,
+    "depth_mm": 450.0,
+    "height_mm": 800.0
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 800,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Оригинальный",
+      "color": "#e3dcd0",
+      "roughness": 0.6
+    },
+    {
+      "id": "cashmere",
+      "name": "Кашемир",
+      "color": "#d3c5b3",
+      "roughness": 0.6
+    },
+    {
+      "id": "sage",
+      "name": "Шалфей",
+      "color": "#9aa38c",
+      "roughness": 0.6
+    },
+    {
+      "id": "oak",
+      "name": "Светлый дуб",
+      "color": "#d2b48c",
+      "roughness": 0.55
+    },
+    {
+      "id": "graphite",
+      "name": "Графит",
+      "color": "#4b4d50",
+      "roughness": 0.55
+    },
+    {
+      "id": "clay",
+      "name": "Терракота",
+      "color": "#b9785a",
+      "roughness": 0.6
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-c8660eae640f",
+  "tags": [
+    "комод",
+    "3 ящика",
+    "без ручек",
+    "интегрированная ручка"
+  ],
+  "style": "minimal",
+  "description_ru": "Лаконичный комод 80 см с тремя глубокими ящиками и интегрированными ручками-пазами, на утопленном цоколе.",
+  "sources": [
+    "polyhaven:oak_veneer_01",
+    "polyhaven:white_oak_veneer",
+    "procedural"
+  ],
+  "nodes": [
+    "drawer_1",
+    "drawer_2",
+    "drawer_3"
+  ]
+}

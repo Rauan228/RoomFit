@@ -1,0 +1,68 @@
+{
+ "asset_id": "pouf-ottoman-tufted",
+ "name": "Пуф-оттоманка прямоугольная",
+ "catalog_category": "Кресла",
+ "type": "armchair",
+ "type_proposed": "ottoman",
+ "dimensions": {
+  "width_mm": 917,
+  "depth_mm": 517,
+  "height_mm": 464
+ },
+ "installation": "floor",
+ "elevation_mm": 0,
+ "clearance_mm": 400,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Изумрудный бархат",
+   "color": "#2f5a45",
+   "roughness": 0.78
+  },
+  {
+   "id": "mustard",
+   "name": "Горчичный",
+   "color": "#b98a2e",
+   "roughness": 0.78
+  },
+  {
+   "id": "dusty_rose",
+   "name": "Пыльная роза",
+   "color": "#b88482",
+   "roughness": 0.8
+  },
+  {
+   "id": "navy",
+   "name": "Тёмно-синий",
+   "color": "#2e3a56",
+   "roughness": 0.78
+  },
+  {
+   "id": "grey",
+   "name": "Серый",
+   "color": "#7d7f82",
+   "roughness": 0.8
+  }
+ ],
+ "tags": [
+  "оттоманка",
+  "пуф",
+  "банкетка",
+  "стяжка"
+ ],
+ "style": "modern-classic",
+ "description_ru": "Прямоугольная мягкая оттоманка с каретной стяжкой и кантом на конических деревянных ножках: к креслу, в прихожую или к изножью кровати.",
+ "license": "CC0-1.0",
+ "sources": [
+  "polyhaven:velour_velvet",
+  "polyhaven:walnut_veneer",
+  "procedural"
+ ],
+ "inspiration": "Generic upholstered rectangular footstool / ottoman with button tufting",
+ "tris": 52000,
+ "bytes": 870660,
+ "nodes": [
+  "body",
+  "legs"
+ ]
+}

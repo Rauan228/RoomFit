@@ -1,0 +1,14 @@
+{
+  "asset_id": "kitchen-oven-tall-60",
+  "generation_version": "v1-e8841b366404",
+  "files": {
+    "3d/model.glb": "7e219ddfa016b1f42da4534db521c57ff169dca42c61962384829e9662d4a361",
+    "validation/coordinates.png": "947f09d89e42ef244aa9f571af3625e68457e0b382e4feb192242eac1d6cccac",
+    "2d/original/top_view_1024.webp": "c0b1f6128a6134cdad5d11db87418dc55a925e4e27cc21c27cd69e28609f549a",
+    "2d/graphite/top_view_1024.webp": "a754c04e730722331e5efe235c3fb898b2171e622fba5782fb34e4651e57357a",
+    "2d/oak/top_view_1024.webp": "e1ad88400010d11132dadd2734eefde14f204b41ee12b3e80eb5fc942320418c",
+    "2d/sage/top_view_1024.webp": "12125a2ff4413e8d12e89a83b6a26789a943d6d98ac8dfbeeb3c1b0f0cb7f95c",
+    "2d/navy/top_view_1024.webp": "ad58c6f9fa9c3b00ab5c1f9d2a92857835592e55784c0e065c256d0ec5c88bff",
+    "2d/cashmere/top_view_1024.webp": "3597f4e01c6bb18c3fd9046682128c70cde5d519aa64c345049d3576f779adf8"
+  }
+}

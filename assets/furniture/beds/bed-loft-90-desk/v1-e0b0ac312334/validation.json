@@ -1,0 +1,87 @@
+{
+  "asset_id": "bed-loft-90-desk",
+  "generation_version": "v1-e0b0ac312334",
+  "status": "approved",
+  "checks": {
+    "renderer_provenance": true,
+    "dimensions": true,
+    "pivot": true,
+    "silhouettes": true,
+    "variant_geometry": true,
+    "orientation_not_mirrored": true,
+    "material": true,
+    "rotation": true,
+    "geometry_budget": true,
+    "valid_footprints": true,
+    "structural_parts_connected": true
+  },
+  "dimension_error_mm": 0.030819,
+  "pivot_error_mm": 8e-06,
+  "material_error": 0.0,
+  "coordinate_pass_max_error": 0.004368,
+  "triangles": 35584,
+  "glb_bytes": 555852,
+  "model_sha256": "f3c6e5c25b501ab64eb532ee4a8181acfa7f48e2a5e07b6d3a5150fe1db0e48b",
+  "variants": [
+    {
+      "id": "original",
+      "silhouette_iou": 0.99352,
+      "transparent_background": true,
+      "geometry_mask_sha256": "56b53f8b17bc61a284e19440c999a01ac80e6c550b80ee75f91ac05b086be218"
+    },
+    {
+      "id": "oak",
+      "silhouette_iou": 0.99352,
+      "transparent_background": true,
+      "geometry_mask_sha256": "56b53f8b17bc61a284e19440c999a01ac80e6c550b80ee75f91ac05b086be218"
+    },
+    {
+      "id": "grey",
+      "silhouette_iou": 0.99352,
+      "transparent_background": true,
+      "geometry_mask_sha256": "56b53f8b17bc61a284e19440c999a01ac80e6c550b80ee75f91ac05b086be218"
+    },
+    {
+      "id": "black",
+      "silhouette_iou": 0.99352,
+      "transparent_background": true,
+      "geometry_mask_sha256": "56b53f8b17bc61a284e19440c999a01ac80e6c550b80ee75f91ac05b086be218"
+    },
+    {
+      "id": "sage",
+      "silhouette_iou": 0.99352,
+      "transparent_background": true,
+      "geometry_mask_sha256": "56b53f8b17bc61a284e19440c999a01ac80e6c550b80ee75f91ac05b086be218"
+    },
+    {
+      "id": "walnut",
+      "silhouette_iou": 0.99352,
+      "transparent_background": true,
+      "geometry_mask_sha256": "56b53f8b17bc61a284e19440c999a01ac80e6c550b80ee75f91ac05b086be218"
+    }
+  ],
+  "rotations": [
+    {
+      "angle": 0,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 45,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 90,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 180,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 270,
+      "max_error_mm": 0.0
+    }
+  ],
+  "renderer": "Blender orthographic / transparent / no ground shadow",
+  "blender_version": "4.5.14 LTS"
+}

@@ -1,0 +1,13 @@
+{
+  "asset_id": "vase-floor-eucalyptus",
+  "generation_version": "v1-b30c41a2faab",
+  "files": {
+    "3d/model.glb": "c9a76c00dc11c0ced05a9d36951b506289ab0fc9f8ddc8576db641295d999855",
+    "validation/coordinates.png": "c2b5b11fa94345ad2a7410f8052b1e1d2aa77809746bdce9ae94ba01135671a7",
+    "2d/original/top_view_1024.webp": "02be5c19a8305809c87cfb56ba2546e0936263e4082a2d04d97b802a1da10ef2",
+    "2d/white/top_view_1024.webp": "dc4eca07f4cd8cddec168280b20122e7748b42ef449ec995b6b39c07ed603a89",
+    "2d/terracotta/top_view_1024.webp": "991ac3157b0e178d7d158977d54a0220848ce2271598630c4d54312dca0d4bac",
+    "2d/black/top_view_1024.webp": "c2c08d92ba5b09dc503fc365e323e0b226652b224a17ea5d758867b7d7f5b106",
+    "2d/sage/top_view_1024.webp": "ad64e8fe5e7bce87e4a1ce28b981746d3c4676865122884ee182fee62c1c6190"
+  }
+}

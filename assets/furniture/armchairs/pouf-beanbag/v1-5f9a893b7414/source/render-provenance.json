@@ -1,0 +1,13 @@
+{
+  "asset_id": "pouf-beanbag",
+  "generation_version": "v1-5f9a893b7414",
+  "files": {
+    "3d/model.glb": "24f2b18463bfb5863b4a2de3e5e4e2f192a92564c8759545707205d957849506",
+    "validation/coordinates.png": "0eaff46fb4bcce1aba6de57fa9280a1e939a75787a4064cb5f4a0f92e9621424",
+    "2d/original/top_view_1024.webp": "416359298d4ba9140e383fb915f731819f158ae0b5d0ed2e1b090cff26d57024",
+    "2d/grey/top_view_1024.webp": "789e8439e34a738b5fe08ee95776a2ead65ce6a6af066aa1136c7ff2b02bc157",
+    "2d/forest/top_view_1024.webp": "8cc5b2a385761e93c45180f85f411755ef0cc785fef1370568bf9eb87967c416",
+    "2d/cream/top_view_1024.webp": "5954637e5bb4ec6ff428debf75027f704807ebc03010ad9ed4b11093dfae4f05",
+    "2d/brick/top_view_1024.webp": "ad5c497530c010861bb08b7b9c390a1a44b63feff093065a75d9985413ef1a92"
+  }
+}

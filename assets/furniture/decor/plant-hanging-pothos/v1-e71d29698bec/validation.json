@@ -1,0 +1,78 @@
+{
+  "asset_id": "plant-hanging-pothos",
+  "generation_version": "v1-e71d29698bec",
+  "status": "approved",
+  "checks": {
+    "renderer_provenance": true,
+    "dimensions": true,
+    "pivot": true,
+    "silhouettes": true,
+    "variant_geometry": true,
+    "orientation_not_mirrored": true,
+    "material": true,
+    "rotation": true,
+    "geometry_budget": true,
+    "valid_footprints": true,
+    "structural_parts_connected": true
+  },
+  "dimension_error_mm": 0.034547,
+  "pivot_error_mm": 0.0,
+  "material_error": 0.0,
+  "coordinate_pass_max_error": 0.004388,
+  "triangles": 5980,
+  "glb_bytes": 384180,
+  "model_sha256": "4eaa96a62830e5b4d99aa39f40bffda8e5c7396fcd6ed7dac2961ed32c9cc1ea",
+  "variants": [
+    {
+      "id": "original",
+      "silhouette_iou": 0.83432,
+      "transparent_background": true,
+      "geometry_mask_sha256": "77fe68c43e537771475560cbd40fe6b26578f2181fe181600eb2af18805b64d5"
+    },
+    {
+      "id": "terracotta",
+      "silhouette_iou": 0.83432,
+      "transparent_background": true,
+      "geometry_mask_sha256": "77fe68c43e537771475560cbd40fe6b26578f2181fe181600eb2af18805b64d5"
+    },
+    {
+      "id": "white",
+      "silhouette_iou": 0.83432,
+      "transparent_background": true,
+      "geometry_mask_sha256": "77fe68c43e537771475560cbd40fe6b26578f2181fe181600eb2af18805b64d5"
+    },
+    {
+      "id": "charcoal",
+      "silhouette_iou": 0.83432,
+      "transparent_background": true,
+      "geometry_mask_sha256": "77fe68c43e537771475560cbd40fe6b26578f2181fe181600eb2af18805b64d5"
+    }
+  ],
+  "rotations": [
+    {
+      "angle": 0,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 45,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 90,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 180,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 270,
+      "max_error_mm": 0.0
+    }
+  ],
+  "renderer": "Blender orthographic / transparent / no ground shadow",
+  "blender_version": "4.5.14 LTS",
+  "waived": {
+    "min_iou": 0.8
+  }
+}

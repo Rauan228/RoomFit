@@ -1,0 +1,91 @@
+{
+ "asset_id": "plant-medium-stand",
+ "name": "Растение среднее на подставке",
+ "catalog_category": "Декор",
+ "type": "plant",
+ "type_proposed": null,
+ "dimensions": {
+  "width_mm": 417,
+  "depth_mm": 394,
+  "height_mm": 799
+ },
+ "installation": "floor",
+ "elevation_mm": 0,
+ "clearance_mm": 0,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Слоновая кость",
+   "color": "#d9d3c7",
+   "roughness": 0.5
+  },
+  {
+   "id": "black",
+   "name": "Чёрный матовый",
+   "color": "#2c2c2e",
+   "roughness": 0.6
+  },
+  {
+   "id": "terracotta",
+   "name": "Терракота",
+   "color": "#b5694a",
+   "roughness": 0.7
+  },
+  {
+   "id": "blue",
+   "name": "Синий глазурь",
+   "color": "#4a6080",
+   "roughness": 0.35
+  },
+  {
+   "id": "olive",
+   "name": "Олива",
+   "color": "#7c7d58",
+   "roughness": 0.55
+  }
+ ],
+ "tags": [
+  "растение",
+  "среднее",
+  "подставка",
+  "сингониум"
+ ],
+ "style": "mid-century",
+ "description_ru": "Сингониум в рифлёном керамическом горшке на дубовой подставке на ножках; высота около 1 м.",
+ "license": "CC0-1.0",
+ "sources": [
+  "polyhaven:oak_veneer_01",
+  "polyhaven:plaster_grey_04",
+  "polyhaven:potted_plant_02",
+  "procedural"
+ ],
+ "inspiration": "Medium leafy houseplant in a fluted ceramic pot on a four-legged wooden plant stand",
+ "tris": 16958,
+ "bytes": 515472,
+ "nodes": [
+  "leg_0",
+  "pot",
+  "potted_plant_02_dirt",
+  "potted_plant_02_leaves"
+ ],
+ "pivot": "bottom_center",
+ "bounds_mm": {
+  "min": [
+   -208,
+   0,
+   -197
+  ],
+  "max": [
+   208,
+   799,
+   197
+  ]
+ },
+ "materials": [
+  "oak",
+  "primary",
+  "potted_plant_02_pot",
+  "potted_plant_02_leaves"
+ ],
+ "notes": "Poly Haven foliage scaled x0.59"
+}

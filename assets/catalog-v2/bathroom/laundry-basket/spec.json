@@ -1,0 +1,82 @@
+{
+ "asset_id": "laundry-basket",
+ "name": "Корзина для белья тканевая",
+ "catalog_category": "Ванная",
+ "type": "shelf",
+ "type_proposed": "laundry-basket",
+ "dimensions": {
+  "width_mm": 461,
+  "depth_mm": 342,
+  "height_mm": 609
+ },
+ "installation": "floor",
+ "elevation_mm": 0,
+ "clearance_mm": 300,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Натуральный джут",
+   "color": "#a88f6c",
+   "roughness": 0.95
+  },
+  {
+   "id": "light-grey",
+   "name": "Светло-серый",
+   "color": "#bdbab3",
+   "roughness": 0.95
+  },
+  {
+   "id": "graphite",
+   "name": "Графит",
+   "color": "#4d4f52",
+   "roughness": 0.95
+  },
+  {
+   "id": "cream",
+   "name": "Молочный",
+   "color": "#e6dfd1",
+   "roughness": 0.95
+  },
+  {
+   "id": "olive",
+   "name": "Оливковый",
+   "color": "#7b7a5a",
+   "roughness": 0.95
+  }
+ ],
+ "tags": [
+  "корзина для белья",
+  "текстиль",
+  "джут",
+  "ручки"
+ ],
+ "style": "scandinavian",
+ "description_ru": "Мягкая корзина для белья из джутовой ткани с отворотом и кожаными ручками, внутри — бельё.",
+ "license": "CC0-1.0",
+ "sources": [
+  "polyhaven:cotton_jersey",
+  "polyhaven:fabric_leather_02",
+  "polyhaven:hessian_380",
+  "polyhaven:rough_linen",
+  "procedural"
+ ],
+ "inspiration": "Generic soft fabric laundry hamper with folded cuff and leather handles.",
+ "tris": 22384,
+ "bytes": 503628,
+ "nodes": [],
+ "materials": [
+  "primary",
+  "cuff",
+  "leather",
+  "rivet",
+  "rivet.001",
+  "rivet.002",
+  "rivet.003",
+  "cloth0",
+  "cloth1",
+  "cloth2",
+  "cloth3"
+ ],
+ "notes": "Soft fabric laundry basket: jute body `primary` (recolourable), folded linen cuff, leather handles with rivets, laundry inside.",
+ "generator": "asset_factory/catalog_v2/bathroom/build.py"
+}

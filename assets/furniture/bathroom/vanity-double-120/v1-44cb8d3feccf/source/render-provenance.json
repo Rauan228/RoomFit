@@ -1,0 +1,14 @@
+{
+  "asset_id": "vanity-double-120",
+  "generation_version": "v1-44cb8d3feccf",
+  "files": {
+    "3d/model.glb": "b14df7b509fe6b62031c4acd28a3ac4dffc24c719e4311992bc26667d6181ba2",
+    "validation/coordinates.png": "8c2aa9c669df44409aea6a857b773c31f0389e6571cf301d401361d3f0241312",
+    "2d/original/top_view_1024.webp": "1b396eb33e4e361c0b22f540bb3d8f43dca87a86e310db04885f1391e8c12e8b",
+    "2d/white/top_view_1024.webp": "a93145937046536b993f2e2b50c3a0c82a466a5bbb4981d16c39a10a7947b012",
+    "2d/graphite/top_view_1024.webp": "aa82862ded4435c42c2d75bd9955d055ad83536fe64e3dded914aef07622fb14",
+    "2d/sand/top_view_1024.webp": "d6bb094b31368cf15f16a0c5b341a4227921c11c92a7ff82f369cee78842e564",
+    "2d/walnut/top_view_1024.webp": "4da6dff1a6d3375db1a47127e648316025697d59bb34b179f21e8669b8c79ad1",
+    "2d/sage/top_view_1024.webp": "04f95820120947f50c93cc93f162e327eb91ff5705ee9f2de748381a27f12a4a"
+  }
+}

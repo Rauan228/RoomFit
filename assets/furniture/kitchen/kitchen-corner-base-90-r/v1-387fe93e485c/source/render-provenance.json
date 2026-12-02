@@ -1,0 +1,14 @@
+{
+  "asset_id": "kitchen-corner-base-90-r",
+  "generation_version": "v1-387fe93e485c",
+  "files": {
+    "3d/model.glb": "3f86105c10b15693261d0353306bbab3b209be37a4e197e1823adfccbedce659",
+    "validation/coordinates.png": "67ecf05938009c3a9dd065edb7f29d1fe0d7836bec0cab6c2be147e28116266a",
+    "2d/original/top_view_1024.webp": "255161b2b4bd79decabcc6b5444b02014a534261758edeb5c979a0d7c3e989dd",
+    "2d/graphite/top_view_1024.webp": "d1bcaa415573c86d94d5e9afa2df6ced4d9f500ee172763ff4fb14ac77e4c007",
+    "2d/oak/top_view_1024.webp": "c8f64d2f03b0843923838dc0155b2296399eb7c6fffbd67ac683e8185d561af7",
+    "2d/sage/top_view_1024.webp": "e8327a869d6f306b5eb1ad8e19751beebcd741d4f53ec1a1954e2ea5d4bfec5f",
+    "2d/navy/top_view_1024.webp": "16df16fc7539546e73b552355f130d5bbb0d947ca9ac160bb42efb9b82942b86",
+    "2d/cashmere/top_view_1024.webp": "b23df451571bc5a799024ebb9755c7519ef2ed6166aca14025d403ff95192cdd"
+  }
+}

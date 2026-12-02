@@ -1,0 +1,65 @@
+{
+ "asset_id": "pouf-round-knit",
+ "name": "Пуф круглый вязаный",
+ "catalog_category": "Кресла",
+ "type": "armchair",
+ "type_proposed": "pouf",
+ "dimensions": {
+  "width_mm": 550,
+  "depth_mm": 550,
+  "height_mm": 420
+ },
+ "installation": "floor",
+ "elevation_mm": 0,
+ "clearance_mm": 300,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Песочный",
+   "color": "#cbb79a",
+   "roughness": 0.95
+  },
+  {
+   "id": "ivory",
+   "name": "Слоновая кость",
+   "color": "#ece6da",
+   "roughness": 0.96
+  },
+  {
+   "id": "grey",
+   "name": "Серый меланж",
+   "color": "#9a9894",
+   "roughness": 0.95
+  },
+  {
+   "id": "mustard",
+   "name": "Горчичный",
+   "color": "#c49a42",
+   "roughness": 0.94
+  },
+  {
+   "id": "blush",
+   "name": "Пудровый",
+   "color": "#d8aea2",
+   "roughness": 0.95
+  }
+ ],
+ "tags": [
+  "пуф",
+  "вязаный",
+  "круглый",
+  "подставка для ног"
+ ],
+ "style": "scandinavian",
+ "description_ru": "Круглый мягкий пуф с вязаным чехлом крупной косой: сиденье, подставка для ног или столик.",
+ "license": "CC0-1.0",
+ "sources": [
+  "procedural"
+ ],
+ "inspiration": "Generic chunky cable-knit round pouf",
+ "tris": 52000,
+ "bytes": 345056,
+ "nodes": [
+  "pouf"
+ ]
+}

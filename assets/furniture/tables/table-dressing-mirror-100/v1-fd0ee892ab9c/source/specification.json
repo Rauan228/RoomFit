@@ -1,0 +1,81 @@
+{
+  "asset_id": "table-dressing-mirror-100",
+  "name": "Туалетный столик с зеркалом 100×45",
+  "category": "tables",
+  "catalog_category": "Столы",
+  "type": "desk",
+  "dimensions": {
+    "width_mm": 1000,
+    "depth_mm": 458.5,
+    "height_mm": 1449.8
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 700,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Белый + дуб",
+      "color": "#eeeae3",
+      "roughness": 0.45
+    },
+    {
+      "id": "cream",
+      "name": "Кремовый",
+      "color": "#e6dccb",
+      "roughness": 0.45
+    },
+    {
+      "id": "sage",
+      "name": "Шалфей",
+      "color": "#a7b39f",
+      "roughness": 0.45
+    },
+    {
+      "id": "grey",
+      "name": "Серый",
+      "color": "#9c9a96",
+      "roughness": 0.45
+    },
+    {
+      "id": "black",
+      "name": "Чёрный",
+      "color": "#2a2826",
+      "roughness": 0.45
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-fd0ee892ab9c",
+  "tags": [
+    "туалетный",
+    "с зеркалом",
+    "3 ящика",
+    "спальня"
+  ],
+  "style": "modern-classic",
+  "description_ru": "Туалетный столик: столешница на высоте 76 см, три ящика с латунными кнопками, арочное зеркало в дубовой раме.",
+  "type_proposed": "dressing-table",
+  "sources": [
+    "polyhaven:oak_veneer_03",
+    "polyhaven:oak_veneer_05",
+    "procedural"
+  ],
+  "nodes": [
+    "body",
+    "drawer_centre",
+    "drawer_left",
+    "drawer_right"
+  ]
+}

@@ -1,0 +1,63 @@
+{
+ "asset_id": "dryer-heatpump-60",
+ "name": "Сушильная машина с тепловым насосом 9 кг",
+ "catalog_category": "Техника",
+ "type": "washer",
+ "type_proposed": "dryer",
+ "dimensions": {
+  "width_mm": 600,
+  "depth_mm": 650,
+  "height_mm": 850
+ },
+ "installation": "floor",
+ "elevation_mm": 0,
+ "clearance_mm": 900,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Белый",
+   "color": "#f3f3f1",
+   "roughness": 0.22
+  }
+ ],
+ "tags": [
+  "сушильная машина",
+  "тепловой насос",
+  "9 кг",
+  "60 см",
+  "Samsung"
+ ],
+ "style": "modern",
+ "description_ru": "Сушильная машина с тепловым насосом 60×65×85 см (с дверцей) на 9 кг: чёрная рамка люка с дымчатым стеклом, навеска справа, бак для конденсата слева сверху, решётка теплообменника внизу.",
+ "license": "CC0-1.0",
+ "sources": [
+  "procedural"
+ ],
+ "inspiration": "Samsung DV90T5240AW heat-pump dryer: white body, black door frame hinged on the right, condensate tank drawer top-left, knob and LCD, lower heat-exchanger grille.",
+ "tris": 4850,
+ "bytes": 177832,
+ "nodes": [
+  "door"
+ ],
+ "reference": {
+  "brand": "Samsung",
+  "model": "DV90T5240AW",
+  "url": "https://www.samsung.com/kz_ru/washers-and-dryers/"
+ },
+ "mounting": "freestanding",
+ "materials": [
+  "door_ring",
+  "door_glass",
+  "primary",
+  "dark",
+  "panel_print",
+  "knob",
+  "disp_glass",
+  "display",
+  "bezel",
+  "bellows",
+  "drum"
+ ],
+ "notes": "",
+ "generator": "asset_factory/catalog_v2/appliances/build.py"
+}

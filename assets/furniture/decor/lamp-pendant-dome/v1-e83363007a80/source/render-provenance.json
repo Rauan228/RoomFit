@@ -1,0 +1,13 @@
+{
+  "asset_id": "lamp-pendant-dome",
+  "generation_version": "v1-e83363007a80",
+  "files": {
+    "3d/model.glb": "af985a20bd1a3c76d1fe8ca0cdff9a821d34cc9a82f5d98819e10107c6d3e122",
+    "validation/coordinates.png": "de05a8a27146202e5c2a608dc3feb51024a5d853733b966dee5feea421048b3f",
+    "2d/original/top_view_1024.webp": "b8cc5b0437b29c2b618b070280c24fe1652a673f9ff3e8e5e18b43a98dc32e92",
+    "2d/white/top_view_1024.webp": "cf8a419324645a4325d8aa8ce8c57ac3c5900aba30fde59e79b865c05ce591dd",
+    "2d/brass/top_view_1024.webp": "8726f910402f49463280fa7f987795b54fbab2db193a6c8a1c40354f39c56c70",
+    "2d/sage/top_view_1024.webp": "38cb76f85232f953909f7e56f72f97f0cf6dcfc976c8510673961d0d9c79ca56",
+    "2d/terracotta/top_view_1024.webp": "a915ca2413fc33b95669c85f029e0a9761ca85a36f2e24c4e4aa7f80433e5e2e"
+  }
+}

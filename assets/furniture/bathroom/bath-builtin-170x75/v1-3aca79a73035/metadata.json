@@ -1,0 +1,604 @@
+{
+  "asset_id": "bath-builtin-170x75",
+  "name": "Ванна встраиваемая 170×75 с экраном",
+  "category": "bathroom",
+  "catalog_category": "Ванная",
+  "type": "bath",
+  "dimensions": {
+    "width_mm": 1700.0,
+    "depth_mm": 750.0,
+    "height_mm": 600.0
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 700,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Белый глянец",
+      "color": "#f2f1ed",
+      "roughness": 0.15,
+      "top_2d": "2d/original/top_view_512.webp",
+      "top_128": "2d/original/top_view_128.webp",
+      "top_256": "2d/original/top_view_256.webp",
+      "top_1024": "2d/original/top_view_1024.webp"
+    },
+    {
+      "id": "light-grey",
+      "name": "Светло-серый",
+      "color": "#c9c8c4",
+      "roughness": 0.4,
+      "top_2d": "2d/light-grey/top_view_512.webp",
+      "top_128": "2d/light-grey/top_view_128.webp",
+      "top_256": "2d/light-grey/top_view_256.webp",
+      "top_1024": "2d/light-grey/top_view_1024.webp"
+    },
+    {
+      "id": "graphite",
+      "name": "Графит",
+      "color": "#4a4c50",
+      "roughness": 0.45,
+      "top_2d": "2d/graphite/top_view_512.webp",
+      "top_128": "2d/graphite/top_view_128.webp",
+      "top_256": "2d/graphite/top_view_256.webp",
+      "top_1024": "2d/graphite/top_view_1024.webp"
+    },
+    {
+      "id": "sand",
+      "name": "Песочный",
+      "color": "#d3c3a7",
+      "roughness": 0.45,
+      "top_2d": "2d/sand/top_view_512.webp",
+      "top_128": "2d/sand/top_view_128.webp",
+      "top_256": "2d/sand/top_view_256.webp",
+      "top_1024": "2d/sand/top_view_1024.webp"
+    },
+    {
+      "id": "oak",
+      "name": "Под дуб",
+      "color": "#b48a5e",
+      "roughness": 0.6,
+      "top_2d": "2d/oak/top_view_512.webp",
+      "top_128": "2d/oak/top_view_128.webp",
+      "top_256": "2d/oak/top_view_256.webp",
+      "top_1024": "2d/oak/top_view_1024.webp"
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-3aca79a73035",
+  "tags": [
+    "прямоугольная",
+    "встраиваемая",
+    "акрил",
+    "экран",
+    "170×75"
+  ],
+  "style": "modern",
+  "description_ru": "Прямоугольная акриловая ванна 170×75 см для установки в нишу, с фронтальным экраном и цоколем; хромированные слив и перелив.",
+  "sources": [
+    "procedural"
+  ],
+  "nodes": [
+    "panel_front"
+  ],
+  "notes": "Built-in rectangular acrylic bath 170x75 (outer acrylic shell to the floor) with a removable front screen node `panel_front` (`primary`, recolourable) and recessed plinth; chrome drain + overflow. Install against the back wall; mixer is wall-mounted (not part of the model).",
+  "assets": {
+    "model_3d": "3d/model.glb",
+    "top_2d": "2d/original/top_view_512.webp",
+    "technical_2d": "2d/technical.svg",
+    "preview": "previews/isometric.webp",
+    "comparison": "comparison.jpg"
+  },
+  "top_frame_mm": {
+    "frame_width_mm": 1713.6000394821167,
+    "frame_depth_mm": 756.3937902450562
+  },
+  "footprints": {
+    "visual": [
+      {
+        "outer": [
+          {
+            "x": 1e-05,
+            "y": 0.02617
+          },
+          {
+            "x": 8e-05,
+            "y": 0.97622
+          },
+          {
+            "x": 0.0016,
+            "y": 0.98673
+          },
+          {
+            "x": 0.00915,
+            "y": 0.99928
+          },
+          {
+            "x": 0.98187,
+            "y": 1
+          },
+          {
+            "x": 0.99196,
+            "y": 0.99857
+          },
+          {
+            "x": 0.99892,
+            "y": 0.98439
+          },
+          {
+            "x": 0.99992,
+            "y": 0.02378
+          },
+          {
+            "x": 0.9984,
+            "y": 0.01327
+          },
+          {
+            "x": 0.99085,
+            "y": 0.00072
+          },
+          {
+            "x": 0.01813,
+            "y": 0
+          },
+          {
+            "x": 0.00804,
+            "y": 0.00143
+          },
+          {
+            "x": 0.00391,
+            "y": 0.00689
+          }
+        ],
+        "holes": []
+      }
+    ],
+    "collision": [
+      {
+        "outer": [
+          {
+            "x": 1e-05,
+            "y": 0.02617
+          },
+          {
+            "x": 8e-05,
+            "y": 0.97622
+          },
+          {
+            "x": 0.0016,
+            "y": 0.98673
+          },
+          {
+            "x": 0.00915,
+            "y": 0.99928
+          },
+          {
+            "x": 0.98187,
+            "y": 1
+          },
+          {
+            "x": 0.99196,
+            "y": 0.99857
+          },
+          {
+            "x": 0.99892,
+            "y": 0.98439
+          },
+          {
+            "x": 0.99992,
+            "y": 0.02378
+          },
+          {
+            "x": 0.9984,
+            "y": 0.01327
+          },
+          {
+            "x": 0.99085,
+            "y": 0.00072
+          },
+          {
+            "x": 0.01813,
+            "y": 0
+          },
+          {
+            "x": 0.00804,
+            "y": 0.00143
+          },
+          {
+            "x": 0.00391,
+            "y": 0.00689
+          }
+        ],
+        "holes": []
+      }
+    ],
+    "volumes": [
+      {
+        "min_height_mm": 0.0,
+        "max_height_mm": 600.0,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 1e-05,
+                "y": 0.02617
+              },
+              {
+                "x": 8e-05,
+                "y": 0.97622
+              },
+              {
+                "x": 0.0016,
+                "y": 0.98673
+              },
+              {
+                "x": 0.00915,
+                "y": 0.99928
+              },
+              {
+                "x": 0.98187,
+                "y": 1
+              },
+              {
+                "x": 0.99196,
+                "y": 0.99857
+              },
+              {
+                "x": 0.99892,
+                "y": 0.98439
+              },
+              {
+                "x": 0.99992,
+                "y": 0.02378
+              },
+              {
+                "x": 0.9984,
+                "y": 0.01327
+              },
+              {
+                "x": 0.99085,
+                "y": 0.00072
+              },
+              {
+                "x": 0.01813,
+                "y": 0
+              },
+              {
+                "x": 0.00804,
+                "y": 0.00143
+              },
+              {
+                "x": 0.00391,
+                "y": 0.00689
+              }
+            ],
+            "holes": []
+          }
+        ]
+      },
+      {
+        "min_height_mm": 174.0,
+        "max_height_mm": 499.067,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.76583,
+                "y": 0.49291
+              },
+              {
+                "x": 0.76777,
+                "y": 0.52058
+              },
+              {
+                "x": 0.77383,
+                "y": 0.53668
+              },
+              {
+                "x": 0.77941,
+                "y": 0.54311
+              },
+              {
+                "x": 0.79177,
+                "y": 0.54311
+              },
+              {
+                "x": 0.79734,
+                "y": 0.53668
+              },
+              {
+                "x": 0.80341,
+                "y": 0.52058
+              },
+              {
+                "x": 0.80534,
+                "y": 0.50709
+              },
+              {
+                "x": 0.80341,
+                "y": 0.47942
+              },
+              {
+                "x": 0.79973,
+                "y": 0.46794
+              },
+              {
+                "x": 0.79177,
+                "y": 0.45689
+              },
+              {
+                "x": 0.77941,
+                "y": 0.45689
+              },
+              {
+                "x": 0.77383,
+                "y": 0.46332
+              },
+              {
+                "x": 0.76777,
+                "y": 0.47942
+              }
+            ],
+            "holes": []
+          },
+          {
+            "outer": [
+              {
+                "x": 0.9251,
+                "y": 0.51137
+              },
+              {
+                "x": 0.92768,
+                "y": 0.535
+              },
+              {
+                "x": 0.9296,
+                "y": 0.53951
+              },
+              {
+                "x": 0.93302,
+                "y": 0.53951
+              },
+              {
+                "x": 0.93542,
+                "y": 0.52828
+              },
+              {
+                "x": 0.9367,
+                "y": 0.5
+              },
+              {
+                "x": 0.93542,
+                "y": 0.47172
+              },
+              {
+                "x": 0.93302,
+                "y": 0.46049
+              },
+              {
+                "x": 0.9296,
+                "y": 0.46049
+              },
+              {
+                "x": 0.92656,
+                "y": 0.47023
+              }
+            ],
+            "holes": []
+          }
+        ]
+      },
+      {
+        "min_height_mm": 178.6,
+        "max_height_mm": 179.2,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.77476,
+                "y": 0.502
+              },
+              {
+                "x": 0.79642,
+                "y": 0.502
+              },
+              {
+                "x": 0.79659,
+                "y": 0.49839
+              },
+              {
+                "x": 0.77476,
+                "y": 0.498
+              }
+            ],
+            "holes": []
+          },
+          {
+            "outer": [
+              {
+                "x": 0.77726,
+                "y": 0.4844
+              },
+              {
+                "x": 0.77726,
+                "y": 0.4884
+              },
+              {
+                "x": 0.79409,
+                "y": 0.48801
+              },
+              {
+                "x": 0.79392,
+                "y": 0.4844
+              }
+            ],
+            "holes": []
+          },
+          {
+            "outer": [
+              {
+                "x": 0.77714,
+                "y": 0.51549
+              },
+              {
+                "x": 0.79392,
+                "y": 0.5156
+              },
+              {
+                "x": 0.79409,
+                "y": 0.51199
+              },
+              {
+                "x": 0.77726,
+                "y": 0.5116
+              }
+            ],
+            "holes": []
+          },
+          {
+            "outer": [
+              {
+                "x": 0.77976,
+                "y": 0.5292
+              },
+              {
+                "x": 0.79142,
+                "y": 0.5292
+              },
+              {
+                "x": 0.79159,
+                "y": 0.52559
+              },
+              {
+                "x": 0.77976,
+                "y": 0.5252
+              }
+            ],
+            "holes": []
+          },
+          {
+            "outer": [
+              {
+                "x": 0.77964,
+                "y": 0.47469
+              },
+              {
+                "x": 0.79142,
+                "y": 0.4748
+              },
+              {
+                "x": 0.79159,
+                "y": 0.47119
+              },
+              {
+                "x": 0.77976,
+                "y": 0.4708
+              }
+            ],
+            "holes": []
+          }
+        ]
+      },
+      {
+        "min_height_mm": 0.0,
+        "max_height_mm": 565.0,
+        "footprints": [
+          {
+            "outer": [
+              {
+                "x": 0.00294,
+                "y": 0.98595
+              },
+              {
+                "x": 0.99588,
+                "y": 0.98667
+              },
+              {
+                "x": 0.99792,
+                "y": 0.984
+              },
+              {
+                "x": 0.99824,
+                "y": 0.968
+              },
+              {
+                "x": 0.99588,
+                "y": 0.96267
+              },
+              {
+                "x": 0.00412,
+                "y": 0.96267
+              },
+              {
+                "x": 0.00176,
+                "y": 0.968
+              }
+            ],
+            "holes": []
+          },
+          {
+            "outer": [
+              {
+                "x": 0.00898,
+                "y": 0.92134
+              },
+              {
+                "x": 0.01,
+                "y": 0.94133
+              },
+              {
+                "x": 0.99118,
+                "y": 0.93867
+              },
+              {
+                "x": 0.99,
+                "y": 0.92
+              }
+            ],
+            "holes": []
+          }
+        ]
+      }
+    ],
+    "technical_features": [],
+    "clearance_zones": [
+      {
+        "kind": "front_access",
+        "depth_mm": 700,
+        "points": [
+          {
+            "x": 0,
+            "y": 1
+          },
+          {
+            "x": 1,
+            "y": 1
+          },
+          {
+            "x": 1,
+            "y": 1.9333333333333333
+          },
+          {
+            "x": 0,
+            "y": 1.9333333333333333
+          }
+        ]
+      }
+    ]
+  },
+  "validation_status": "approved",
+  "triangles": 19956,
+  "glb_bytes": 93548
+}

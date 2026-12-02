@@ -1,0 +1,63 @@
+{
+  "asset_id": "hob-gas-60",
+  "generation_version": "v1-892f421abe4d",
+  "status": "approved",
+  "checks": {
+    "renderer_provenance": true,
+    "dimensions": true,
+    "pivot": true,
+    "silhouettes": true,
+    "variant_geometry": true,
+    "orientation_not_mirrored": true,
+    "material": true,
+    "rotation": true,
+    "geometry_budget": true,
+    "valid_footprints": true,
+    "structural_parts_connected": true
+  },
+  "dimension_error_mm": 0.026685,
+  "pivot_error_mm": 1e-06,
+  "material_error": 0.0,
+  "coordinate_pass_max_error": 0.004368,
+  "triangles": 9592,
+  "glb_bytes": 125088,
+  "model_sha256": "c224ff4ed55faed092f2b167db50b6f8eb249b7a9c795e59aa0032e0b655dcd4",
+  "variants": [
+    {
+      "id": "original",
+      "silhouette_iou": 0.99791,
+      "transparent_background": true,
+      "geometry_mask_sha256": "dea78c2788e435b5eed3008c83ef180f34c2ceb9f1ec680d19e6b6fe9f81d46c"
+    },
+    {
+      "id": "white-glass",
+      "silhouette_iou": 0.99791,
+      "transparent_background": true,
+      "geometry_mask_sha256": "dea78c2788e435b5eed3008c83ef180f34c2ceb9f1ec680d19e6b6fe9f81d46c"
+    }
+  ],
+  "rotations": [
+    {
+      "angle": 0,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 45,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 90,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 180,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 270,
+      "max_error_mm": 0.0
+    }
+  ],
+  "renderer": "Blender orthographic / transparent / no ground shadow",
+  "blender_version": "4.5.14 LTS"
+}

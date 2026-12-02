@@ -1,0 +1,85 @@
+{
+  "asset_id": "lamp-table-ceramic",
+  "name": "Лампа настольная керамическая",
+  "category": "decor",
+  "catalog_category": "Декор",
+  "type": "lamp",
+  "dimensions": {
+    "width_mm": 384.4,
+    "depth_mm": 384.4,
+    "height_mm": 570.0
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 0,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Слоновая кость",
+      "color": "#ded6c8",
+      "roughness": 0.4
+    },
+    {
+      "id": "sage",
+      "name": "Шалфей",
+      "color": "#9caa94",
+      "roughness": 0.45
+    },
+    {
+      "id": "terracotta",
+      "name": "Терракота",
+      "color": "#bb7352",
+      "roughness": 0.5
+    },
+    {
+      "id": "black",
+      "name": "Чёрный глянец",
+      "color": "#262628",
+      "roughness": 0.25
+    },
+    {
+      "id": "blue",
+      "name": "Синий",
+      "color": "#56708c",
+      "roughness": 0.35
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-f0b2efaa363b",
+  "tags": [
+    "настольная лампа",
+    "керамика",
+    "абажур",
+    "прикроватная"
+  ],
+  "style": "modern",
+  "description_ru": "Настольная лампа 57 см: рифлёное керамическое основание-ваза и плиссированный льняной абажур-конус.",
+  "sources": [
+    "polyhaven:plaster_grey_04",
+    "polyhaven:rough_linen",
+    "procedural"
+  ],
+  "nodes": [
+    "base",
+    "bulb",
+    "harp",
+    "shade"
+  ],
+  "light_mm": [
+    0,
+    430,
+    0
+  ]
+}

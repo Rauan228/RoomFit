@@ -1,0 +1,66 @@
+{
+ "asset_id": "dishwasher-45",
+ "name": "Посудомоечная машина отдельностоящая 45 см",
+ "catalog_category": "Техника",
+ "type": "washer",
+ "type_proposed": "dishwasher",
+ "dimensions": {
+  "width_mm": 450,
+  "depth_mm": 603,
+  "height_mm": 845
+ },
+ "installation": "floor",
+ "elevation_mm": 0,
+ "clearance_mm": 700,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Белый",
+   "color": "#f3f3f1",
+   "roughness": 0.25
+  },
+  {
+   "id": "silver",
+   "name": "Серебристый",
+   "color": "#c0c2c4",
+   "roughness": 0.3
+  }
+ ],
+ "tags": [
+  "посудомоечная машина",
+  "узкая",
+  "45 см",
+  "отдельностоящая",
+  "Bosch"
+ ],
+ "style": "modern",
+ "description_ru": "Узкая отдельностоящая посудомоечная машина 45×60×84,5 см на 10 комплектов: столешница, дверца с панелью управления и дисплеем по верхнему краю, ручка-выемка, цоколь.",
+ "license": "CC0-1.0",
+ "sources": [
+  "procedural"
+ ],
+ "inspiration": "Bosch Serie 2 SPS2HKW1DR: white, worktop lid, control strip with display along the top of the door, recessed grip, grey plinth.",
+ "tris": 1210,
+ "bytes": 41588,
+ "nodes": [
+  "door"
+ ],
+ "reference": {
+  "brand": "Bosch",
+  "model": "SPS2HKW1DR",
+  "url": "https://formulatv.ru/"
+ },
+ "mounting": "freestanding",
+ "materials": [
+  "primary",
+  "worktop",
+  "plinth",
+  "dark",
+  "control_strip",
+  "panel_print",
+  "disp_glass",
+  "display"
+ ],
+ "notes": "",
+ "generator": "asset_factory/catalog_v2/appliances/build.py"
+}

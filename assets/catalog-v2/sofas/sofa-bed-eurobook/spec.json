@@ -1,0 +1,82 @@
+{
+ "asset_id": "sofa-bed-eurobook",
+ "name": "Диван-кровать «еврокнижка»",
+ "catalog_category": "Диваны",
+ "type": "sofa",
+ "type_proposed": "sofa-bed",
+ "dimensions": {
+  "width_mm": 2254,
+  "depth_mm": 1004,
+  "height_mm": 927
+ },
+ "installation": "floor",
+ "elevation_mm": 0,
+ "clearance_mm": 1100,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Графитовый велюр",
+   "color": "#5a5c60",
+   "roughness": 0.85
+  },
+  {
+   "id": "beige",
+   "name": "Бежевый",
+   "color": "#b9a78e",
+   "roughness": 0.88
+  },
+  {
+   "id": "mocha",
+   "name": "Мокко",
+   "color": "#6f5848",
+   "roughness": 0.86
+  },
+  {
+   "id": "emerald",
+   "name": "Изумрудный",
+   "color": "#2f5446",
+   "roughness": 0.85
+  },
+  {
+   "id": "light_grey",
+   "name": "Светло-серый",
+   "color": "#a8a7a3",
+   "roughness": 0.88
+  },
+  {
+   "id": "blue",
+   "name": "Синий",
+   "color": "#344863",
+   "roughness": 0.85
+  }
+ ],
+ "tags": [
+  "диван-кровать",
+  "еврокнижка",
+  "раскладной",
+  "велюр",
+  "на цоколе"
+ ],
+ "style": "contemporary",
+ "description_ru": "Прямой диван-кровать с механизмом «еврокнижка»: выкатное сиденье с видимым швом, три большие подушки спинки, прямые подлокотники, цоколь. Спальное место ≈ 190×140 см.",
+ "license": "CC0-1.0",
+ "sources": [
+  "polyhaven:knitted_fleece",
+  "polyhaven:velour_velvet",
+  "procedural"
+ ],
+ "inspiration": "Straight eurobook-mechanism sofa bed: sliding seat with a visible split line, large back pillows, box arms, plinth",
+ "tris": 58494,
+ "bytes": 499736,
+ "nodes": [
+  "cushion_back_1",
+  "cushion_back_2",
+  "cushion_back_3",
+  "cushion_seat_1",
+  "cushion_seat_2",
+  "frame",
+  "pillow_1",
+  "pillow_2",
+  "plinth"
+ ]
+}

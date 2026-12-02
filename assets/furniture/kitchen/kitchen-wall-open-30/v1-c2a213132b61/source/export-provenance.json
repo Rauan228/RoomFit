@@ -1,0 +1,24 @@
+{
+  "files": {
+    "2d/technical.svg": "bfb3bffc1c5c1e6601dac1527e11acc0993aa1b82b6c6c7c0fa1e4161c93ae0d",
+    "2d/original/top_view_512.webp": "2495046acc2661db482aed3964d8391bcffa4ff34132d7ef0bc889b1dcfbe8a8",
+    "2d/original/top_view_256.webp": "218f7b52396b224098d0634946b819063041f53b8551b33d0c21f2503f7c892f",
+    "2d/original/top_view_128.webp": "28d00b8596672294b794214dff633a831518155361a84abb0dd049eefe510731",
+    "2d/original/top_view_1024.webp": "f762dcf8fbdd3ea24e1e4cc9a43506beb7cbda2703f807114de824f8ff45f915",
+    "2d/white/top_view_512.webp": "75b168573f5987013745930a0509781218e96f16b3ba1b579fa383840725dd76",
+    "2d/white/top_view_256.webp": "030b559c5f6bbe6052b0d60b23ebb8670f14577615714b11973fae0a828dd987",
+    "2d/white/top_view_128.webp": "1e446f26275115e0b8c0252f461aec7b59da087be3fcb44aa8691d5dbea73873",
+    "2d/white/top_view_1024.webp": "97b3af4640b91b12922dd6ed0e7a6169d1e34e68d0498ca0060b7cafe6bba35e",
+    "2d/walnut/top_view_512.webp": "a4215fecdfd2e50b590afbd0e8c29937c464190eb0ff64338c877d79c573de23",
+    "2d/walnut/top_view_256.webp": "9d271f97259bedf4aa338f3b1976567829737bec1e6fdd48ceb9d976d337da16",
+    "2d/walnut/top_view_128.webp": "87ee86e3e9fefeb90518c879c0f00718ce735fd77e929db29acf30de8e497396",
+    "2d/walnut/top_view_1024.webp": "43600429c9bf0c85bbc4161d37e0de036662b0e5106fb05b9343c64b00519b44",
+    "2d/black/top_view_512.webp": "a6b3233ac4e3d3e8195ecafa11f6d2ff3184b9f7df29f6babb387f47810c652c",
+    "2d/black/top_view_256.webp": "e8f1aed66ec0a257053b9cacd5346d8d8cf4f2aeb89026580807c8f0cedff185",
+    "2d/black/top_view_128.webp": "9aa96b00374157b36216b6f6e00f688fb0b528b2039e0491ccbe4553111db815",
+    "2d/black/top_view_1024.webp": "554584cb54fa7594f7b885894e70b711d187758229b26ec1664cc4813899ec85",
+    "3d/model.glb": "bafd60bd3e7de0e09bdc7ed00e3f4b5d3c58e29e5303d747fe650172c73446ee",
+    "previews/isometric.webp": "27e95b89cf4845d293984b30c8f33065acba3f4c6caa1ea70715632f68c441cb",
+    "comparison.jpg": "4d77cdf5943abd1bd263aa1c5bcc5d9c45131786b156336609bb6c98454cc10a"
+  }
+}

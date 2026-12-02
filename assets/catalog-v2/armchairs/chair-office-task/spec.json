@@ -1,0 +1,69 @@
+{
+ "asset_id": "chair-office-task",
+ "name": "Офисное кресло",
+ "catalog_category": "Кресла",
+ "type": "chair",
+ "type_proposed": "office-chair",
+ "dimensions": {
+  "width_mm": 658,
+  "depth_mm": 626,
+  "height_mm": 1067
+ },
+ "installation": "floor",
+ "elevation_mm": 0,
+ "clearance_mm": 700,
+ "material_variants": [
+  {
+   "id": "original",
+   "name": "Графит",
+   "color": "#45484d",
+   "roughness": 0.85
+  },
+  {
+   "id": "light_grey",
+   "name": "Светло-серый",
+   "color": "#a9abac",
+   "roughness": 0.88
+  },
+  {
+   "id": "blue",
+   "name": "Синий",
+   "color": "#3b5578",
+   "roughness": 0.85
+  },
+  {
+   "id": "sage",
+   "name": "Шалфей",
+   "color": "#7f8c78",
+   "roughness": 0.88
+  },
+  {
+   "id": "black",
+   "name": "Чёрный",
+   "color": "#252628",
+   "roughness": 0.85
+  }
+ ],
+ "tags": [
+  "офисное",
+  "компьютерное",
+  "сетка",
+  "на колёсиках"
+ ],
+ "style": "modern",
+ "description_ru": "Рабочее кресло: сетчатая спинка с поясничной поддержкой, мягкое сиденье, подлокотники, газлифт и пятилучье с колёсиками.",
+ "license": "CC0-1.0",
+ "sources": [
+  "polyhaven:waffle_pique_cotton",
+  "procedural"
+ ],
+ "inspiration": "Generic ergonomic task chair: mesh back, upholstered seat, 5-star base on casters",
+ "tris": 51994,
+ "bytes": 796624,
+ "nodes": [
+  "arms",
+  "back",
+  "base",
+  "cushion_seat"
+ ]
+}

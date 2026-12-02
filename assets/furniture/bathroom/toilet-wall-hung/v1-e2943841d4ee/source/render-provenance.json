@@ -1,0 +1,13 @@
+{
+  "asset_id": "toilet-wall-hung",
+  "generation_version": "v1-e2943841d4ee",
+  "files": {
+    "3d/model.glb": "36044e9e2a06752171879fcd9b7805ea2c5384ab9cd3ce8f51a2be863ee18b46",
+    "validation/coordinates.png": "853147821d5df398355ad5bf13786896d37aaca2ecc34d17e4b38659646170c4",
+    "2d/original/top_view_1024.webp": "8ca0fee5f0f2e347fcdabaff3188ffe91c12c13bddb99c3ef11ab9748b23e92f",
+    "2d/light-grey/top_view_1024.webp": "8ac47d8437b3e373a6a7198c63b45d05d9c4fb84fdf85b995bc1e36741029ba1",
+    "2d/graphite/top_view_1024.webp": "5efe83bc05194acb78c0021aa4b4d5d355b864db2f875315942351cf5ef63c8d",
+    "2d/sand/top_view_1024.webp": "a2a1a76e0973a09ddee39b32afbb96d2ede7c6e9cf519db60d55f1c4b671d77b",
+    "2d/oak/top_view_1024.webp": "7aa4a08f085cbc6c64b1d41081eaf89313d518270ba41af2f3d905b240a0338d"
+  }
+}

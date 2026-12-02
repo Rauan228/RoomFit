@@ -1,0 +1,83 @@
+{
+  "asset_id": "sofa-loveseat-compact",
+  "name": "Диванчик компактный (лавсит)",
+  "category": "sofas",
+  "catalog_category": "Диваны",
+  "type": "sofa",
+  "dimensions": {
+    "width_mm": 1432.7,
+    "depth_mm": 866.6,
+    "height_mm": 830.8
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 550,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Терракотовый вельвет",
+      "color": "#a8613f",
+      "roughness": 0.88
+    },
+    {
+      "id": "rust",
+      "name": "Ржавчина",
+      "color": "#8c4a2c",
+      "roughness": 0.88
+    },
+    {
+      "id": "moss",
+      "name": "Мох",
+      "color": "#6b7046",
+      "roughness": 0.88
+    },
+    {
+      "id": "caramel",
+      "name": "Карамель",
+      "color": "#b98a52",
+      "roughness": 0.88
+    },
+    {
+      "id": "stone",
+      "name": "Камень",
+      "color": "#9c958a",
+      "roughness": 0.9
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-1db5e46b5417",
+  "tags": [
+    "двухместный",
+    "компактный",
+    "вельвет",
+    "на ножках"
+  ],
+  "style": "retro",
+  "description_ru": "Небольшой двухместный диванчик с цельной подушкой сиденья, на конических ножках с латунными наконечниками. Обивка — вельвет в рубчик.",
+  "sources": [
+    "polyhaven:curly_teddy_natural",
+    "polyhaven:ribbed_corduroy",
+    "polyhaven:walnut_veneer",
+    "procedural"
+  ],
+  "nodes": [
+    "cushion_back_1",
+    "cushion_back_2",
+    "cushion_seat_1",
+    "frame",
+    "legs",
+    "pillow_1"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "asset_id": "kitchen-wall-80",
+  "generation_version": "v1-9065da011601",
+  "files": {
+    "3d/model.glb": "2bafb6f4a64f8f99039f7e127533bd0a653098921d9e0dd5e71c8f3d33b0312e",
+    "validation/coordinates.png": "30e8a5e1b161d971e739a067c7af6a90cb8b7e6cdba88898a06f42e1fc97f8ad",
+    "2d/original/top_view_1024.webp": "69b57ed43d2ee531859781af678f61183c1bd3ceca8d471ec68da1b05f1e9501",
+    "2d/graphite/top_view_1024.webp": "5265e5a919b8bf2dbb7f67b86bcb5fff7ccfe9ce40ceb9aa41385d82081f420d",
+    "2d/oak/top_view_1024.webp": "3a048da63677993f62ac5fd15885d01a7c4d077d5f09d3a12dbce9b0fbd31a37",
+    "2d/sage/top_view_1024.webp": "2637b131435b60af6c2689d0c6c92bfb6ead91ef8d3c0abbf7bc6ce64d3bff80",
+    "2d/navy/top_view_1024.webp": "b060cc02ce34d1d7cbc4c76cf91c2fdf3362189371812736c4cc9dcba9349c7e",
+    "2d/cashmere/top_view_1024.webp": "385147df864bdd9e7cf998bc738ce1b0cf0257302411cdd19d96dce19627ab27"
+  }
+}

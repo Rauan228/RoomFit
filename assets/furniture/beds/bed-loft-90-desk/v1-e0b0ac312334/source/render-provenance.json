@@ -1,0 +1,14 @@
+{
+  "asset_id": "bed-loft-90-desk",
+  "generation_version": "v1-e0b0ac312334",
+  "files": {
+    "3d/model.glb": "f3c6e5c25b501ab64eb532ee4a8181acfa7f48e2a5e07b6d3a5150fe1db0e48b",
+    "validation/coordinates.png": "d8955a44a8be71eb062f674900369904d7331a628f241857a1f953e9b6dfb343",
+    "2d/original/top_view_1024.webp": "72a02ad0c6ce6f56b349e9ba34b9fb066322ae448d6333a2ee95d9cde3724a96",
+    "2d/oak/top_view_1024.webp": "d3d24e9c35062f2014a96ae533834e21154f95dc32f4a7194af714cb596e7b01",
+    "2d/grey/top_view_1024.webp": "a1ff83c84e5ce875a1562e04a2eae8bb2e76459dd22195931c787a4c73911b55",
+    "2d/black/top_view_1024.webp": "d5e9a7d174688bc7268c2f62043e5dc6a3d4bad38151ef055a779ef677f4464b",
+    "2d/sage/top_view_1024.webp": "f7bb57b6790f3699599a1bf4d81803ed41f527262be51c19a4f96dfcc0cd4d9a",
+    "2d/walnut/top_view_1024.webp": "d5e293c642b3e8eaa3d7ee876075ad91cfbe37d5e9960f36aef98a4abc78ef90"
+  }
+}

@@ -23,7 +23,8 @@ export default function AssetArtwork({
       : thumbnail
         ? variant.top_128
         : highResolution
-          ? variant.top_2d.replace("top_view_512.webp", "top_view_1024.png")
+          ? (variant.top_1024 ??
+            variant.top_2d.replace("top_view_512.webp", "top_view_1024.png"))
           : variant.top_2d);
   const frame =
     mode === "technical"

@@ -1,0 +1,81 @@
+{
+  "asset_id": "chair-dining-upholstered",
+  "generation_version": "v1-df6ff0f6c55e",
+  "status": "approved",
+  "checks": {
+    "renderer_provenance": true,
+    "dimensions": true,
+    "pivot": true,
+    "silhouettes": true,
+    "variant_geometry": true,
+    "orientation_not_mirrored": true,
+    "material": true,
+    "rotation": true,
+    "geometry_budget": true,
+    "valid_footprints": true,
+    "structural_parts_connected": true
+  },
+  "dimension_error_mm": 0.033268,
+  "pivot_error_mm": 0.001557,
+  "material_error": 0.0,
+  "coordinate_pass_max_error": 0.004394,
+  "triangles": 51996,
+  "glb_bytes": 890988,
+  "model_sha256": "f68e39887ce0ae810d810d8d5c99fcf9c23da4a2f8bd13dba1950e26e973362a",
+  "variants": [
+    {
+      "id": "navy",
+      "silhouette_iou": 0.99741,
+      "transparent_background": true,
+      "geometry_mask_sha256": "89f467f29ac0f259f9a156efc8b255bfb8c98154da4831d909e85229f5cc8a12"
+    },
+    {
+      "id": "grey",
+      "silhouette_iou": 0.99741,
+      "transparent_background": true,
+      "geometry_mask_sha256": "89f467f29ac0f259f9a156efc8b255bfb8c98154da4831d909e85229f5cc8a12"
+    },
+    {
+      "id": "mustard",
+      "silhouette_iou": 0.99741,
+      "transparent_background": true,
+      "geometry_mask_sha256": "89f467f29ac0f259f9a156efc8b255bfb8c98154da4831d909e85229f5cc8a12"
+    },
+    {
+      "id": "dusty_rose",
+      "silhouette_iou": 0.99741,
+      "transparent_background": true,
+      "geometry_mask_sha256": "89f467f29ac0f259f9a156efc8b255bfb8c98154da4831d909e85229f5cc8a12"
+    },
+    {
+      "id": "original",
+      "silhouette_iou": 0.99741,
+      "transparent_background": true,
+      "geometry_mask_sha256": "89f467f29ac0f259f9a156efc8b255bfb8c98154da4831d909e85229f5cc8a12"
+    }
+  ],
+  "rotations": [
+    {
+      "angle": 0,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 45,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 90,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 180,
+      "max_error_mm": 0.0
+    },
+    {
+      "angle": 270,
+      "max_error_mm": 0.0
+    }
+  ],
+  "renderer": "Blender orthographic / transparent / no ground shadow",
+  "blender_version": "4.5.14 LTS"
+}

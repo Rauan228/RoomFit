@@ -1,0 +1,14 @@
+{
+  "asset_id": "sofa-chesterfield",
+  "generation_version": "v1-ff858c9c3d36",
+  "files": {
+    "3d/model.glb": "0a7d8fb84df2979a4d902d5d8cc126750e7212e2ee28dad86480a1befd61e192",
+    "validation/coordinates.png": "cb792a24a25eb48b6e5a3056090e5d2c5009d554bd5328cda2fb937c6429a3f7",
+    "2d/original/top_view_1024.webp": "238477b026d3bbffed377597bb9ae907ca78fbd46461d2173b176744bf51660c",
+    "2d/oxblood/top_view_1024.webp": "db51e2a58e9ae6c7a7ed2b7f60cd84133262d4ef899b76ea3ce728067c3eab1b",
+    "2d/black/top_view_1024.webp": "646e777670ae5014d1e4e774489b47521879dbf307daaed79a87282ad479e54c",
+    "2d/tan/top_view_1024.webp": "5a3c0149f5c5573e71f4f35b70a2eba200cf77bf29748fc8c101006927ad1c86",
+    "2d/bottle/top_view_1024.webp": "5b81ebd89bb9eac9b23c86009024b7e9a14024db7eb46ace50707a30dd5cd8cf",
+    "2d/ivory/top_view_1024.webp": "95b9a64420731287012872058cc5dc47d5a63236ffc09accdf7490152f7420c3"
+  }
+}

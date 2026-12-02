@@ -1,0 +1,13 @@
+{
+  "asset_id": "rug-runner-80x250",
+  "generation_version": "v1-bf2087499ee1",
+  "files": {
+    "3d/model.glb": "d23fca55037f10a6f981d95dddfa3fd201ef47333734fff9faffb59b69a72ca4",
+    "validation/coordinates.png": "cdc75d8d65411733ed8225a4aea82ddc7ecdf840c0e90a87a8a60f041f015d6c",
+    "2d/original/top_view_1024.webp": "12255ff385b525fcc63e0eb985c95cf67b9927a7fa2b95dcd6c496c29e7bfe88",
+    "2d/grey/top_view_1024.webp": "85dd0e38d97636362d4ed1731b3c91bbea4394402bced17485e8ec45a96e0bd2",
+    "2d/blue/top_view_1024.webp": "d79fcb5fa01bae2450bc511a2cda652d4e0923d3f2d7748838a988dbe37920be",
+    "2d/rust/top_view_1024.webp": "51f6b503752e10e97dba403a50fb4e72806a6dd17e5b3c57acf1473832e3eacb",
+    "2d/olive/top_view_1024.webp": "3a4c18cea9fdc2317040d7f4b3a8c056e1abf4936530666febe779e4d4301427"
+  }
+}

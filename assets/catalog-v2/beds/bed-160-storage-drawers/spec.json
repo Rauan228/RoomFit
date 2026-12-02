@@ -1,0 +1,88 @@
+{
+  "asset_id": "bed-160-storage-drawers",
+  "name": "Кровать 160×200 с ящиками для хранения",
+  "catalog_category": "Кровати",
+  "type": "bed",
+  "type_proposed": null,
+  "dimensions": {
+    "width_mm": 1834,
+    "depth_mm": 2196,
+    "height_mm": 1099
+  },
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 800,
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Оригинальный",
+      "color": "#b9ad9b",
+      "roughness": 0.95
+    },
+    {
+      "id": "sand",
+      "name": "Песочный",
+      "color": "#c9b696",
+      "roughness": 0.95
+    },
+    {
+      "id": "graphite",
+      "name": "Графит",
+      "color": "#55585c",
+      "roughness": 0.92
+    },
+    {
+      "id": "sage",
+      "name": "Шалфей",
+      "color": "#8d9a80",
+      "roughness": 0.93
+    },
+    {
+      "id": "terracotta",
+      "name": "Терракота",
+      "color": "#a2593a",
+      "roughness": 0.92
+    },
+    {
+      "id": "navy",
+      "name": "Тёмно-синий",
+      "color": "#2f3a4f",
+      "roughness": 0.9
+    }
+  ],
+  "tags": [
+    "двуспальная",
+    "160×200",
+    "мягкая",
+    "с ящиками",
+    "система хранения"
+  ],
+  "style": "modern",
+  "description_ru": "Мягкая кровать 160×200 со стёганым изголовьем и четырьмя выдвижными ящиками по бокам для белья.",
+  "license": "CC0-1.0",
+  "sources": [
+    "polyhaven:cotton_jersey",
+    "polyhaven:oak_veneer_01",
+    "polyhaven:rough_linen",
+    "polyhaven:waffle_pique_cotton",
+    "procedural"
+  ],
+  "inspiration": "upholstered storage bed with pull-out side drawers and a horizontally quilted headboard",
+  "tris": 33266,
+  "bytes": 799312,
+  "nodes": [
+    "bed",
+    "drawer_left_1",
+    "drawer_left_2",
+    "drawer_right_1",
+    "drawer_right_2"
+  ],
+  "materials": [
+    "inner_dark",
+    "primary",
+    "sheet",
+    "cover",
+    "drawer_wood",
+    "brass"
+  ]
+}

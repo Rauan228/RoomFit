@@ -1,0 +1,83 @@
+{
+  "asset_id": "rug-wool-200x300",
+  "name": "Ковёр шерстяной 200×300",
+  "category": "decor",
+  "catalog_category": "Декор",
+  "type": "rug",
+  "dimensions": {
+    "width_mm": 3000.0,
+    "depth_mm": 2000.1,
+    "height_mm": 12.8
+  },
+  "orientation": {
+    "front": "+Z",
+    "back": "-Z",
+    "left": "-X",
+    "right": "+X",
+    "up": "+Y",
+    "pivot": "bottom_center",
+    "units": "meters"
+  },
+  "resizing": "scalable",
+  "installation": "floor",
+  "elevation_mm": 0,
+  "clearance_mm": 0,
+  "license": "CC0-1.0",
+  "author": "RoomFit Asset Factory",
+  "material_variants": [
+    {
+      "id": "original",
+      "name": "Натуральный",
+      "color": "#d8ccb8",
+      "roughness": 0.95
+    },
+    {
+      "id": "grey",
+      "name": "Серый меланж",
+      "color": "#a9a7a2",
+      "roughness": 0.95
+    },
+    {
+      "id": "sand",
+      "name": "Песок",
+      "color": "#cdb48f",
+      "roughness": 0.95
+    },
+    {
+      "id": "charcoal",
+      "name": "Уголь",
+      "color": "#55575a",
+      "roughness": 0.95
+    },
+    {
+      "id": "terracotta",
+      "name": "Терракота",
+      "color": "#b67a5e",
+      "roughness": 0.95
+    },
+    {
+      "id": "sage",
+      "name": "Шалфей",
+      "color": "#a3ad98",
+      "roughness": 0.95
+    }
+  ],
+  "generator": "catalog-v2",
+  "generation_version": "v1-f9d54b400a22",
+  "tags": [
+    "ковёр",
+    "шерсть",
+    "короткий ворс",
+    "200x300",
+    "кайма"
+  ],
+  "style": "modern",
+  "description_ru": "Шерстяной ковёр с коротким ворсом 12 мм, вырезанной тональной двойной каймой и обшитым краем.",
+  "sources": [
+    "polyhaven:cotton_jersey",
+    "procedural"
+  ],
+  "nodes": [
+    "rug"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "asset_id": "shelving-cube-4x4",
+  "generation_version": "v1-c72c6b2e1b5d",
+  "files": {
+    "3d/model.glb": "b4bd641802bf37bffc108ed64770accc0199a9d3ed6f9914e6f1c88197afdaa3",
+    "validation/coordinates.png": "a8f20feb6bc2db14adce5bbe54c940b50a78ae90cad8c218e3f57a57185337bb",
+    "2d/original/top_view_1024.webp": "f74b8a6a292384f82fbe64898977553d4548770b7eb117733a45a8ee24137e0d",
+    "2d/white/top_view_1024.webp": "fa4bc98361db871b74ee16af800d5b3c9210ad35bf2ea83eeb5d4740d8333986",
+    "2d/black/top_view_1024.webp": "c33885ee3b25d6ad7221013e3cecc68f9931bac885f22945056b33fcf24d8046",
+    "2d/walnut/top_view_1024.webp": "933b993b65467c47014b2bc3750b1f77818564f6d5d738b0f4fa17a8a250fe8f",
+    "2d/sage/top_view_1024.webp": "3b4b76212b2fe55f788437f783270d4030f72253c61809298bc60010d3c80b14",
+    "2d/cashmere/top_view_1024.webp": "6ae3cc6f551eb78a01b63077bc3e179acfe82dae005a585d5cfed4e971a808b9"
+  }
+}

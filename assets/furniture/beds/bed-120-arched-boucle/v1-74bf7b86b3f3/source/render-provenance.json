@@ -1,0 +1,14 @@
+{
+  "asset_id": "bed-120-arched-boucle",
+  "generation_version": "v1-74bf7b86b3f3",
+  "files": {
+    "3d/model.glb": "0d104802c8fe6a79855a2ec257e6fdff9b350f012c49e552df1dc5864847a4fe",
+    "validation/coordinates.png": "97d11c03102521b361274b303d0c2e540e9aad61a2341c3de097df8e0decbaea",
+    "2d/original/top_view_1024.webp": "5162095b6802d9b3da39cef8e7b24c674316bb556d700ad2bd520ac4a3757fd0",
+    "2d/sand/top_view_1024.webp": "f609100174e1f68ce905adba5b5a533cdee28a2f45594aa2d3710873a95a0fdd",
+    "2d/graphite/top_view_1024.webp": "95067f578e9fda335b79b016708d33ec14642c597596ddc82ca43b3a3c0276c0",
+    "2d/sage/top_view_1024.webp": "68bd9cba216a2bf2336edde0e824d6fae1adf064c94da88cc7d1a245dd1952f1",
+    "2d/terracotta/top_view_1024.webp": "79636b4def0bec842d5fefaf2f77ca8f444b8147d8c017bf44e09b161e235d74",
+    "2d/navy/top_view_1024.webp": "a5b5c2f37a44c8903c332360aeb735c9fba1ba816983dc0bafe1ce36202e172e"
+  }
+}
